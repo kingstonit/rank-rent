@@ -101,6 +101,19 @@ function finalCta(ctx, override) {
 </section>`;
 }
 
+// Breadcrumb from ctx.crumbs ([{ name, href }]); last item is the current page.
+function breadcrumb(ctx) {
+  const { esc, crumbs } = ctx;
+  if (!crumbs || !crumbs.length) return '';
+  const parts = crumbs.map((c, i) =>
+    i === crumbs.length - 1
+      ? `<span aria-current="page">${esc(c.name)}</span>`
+      : `<a href="${esc(c.href)}">${esc(c.name)}</a>`
+  );
+  return `
+      <nav class="breadcrumb" aria-label="Breadcrumb">${parts.join('<span class="sep">›</span>')}</nav>`;
+}
+
 // Compact "Areas we serve" strip (plain tags; area pages come later).
 function areasStrip(ctx, { label, titleHtml }) {
   const { cfg, t, raw, esc } = ctx;
@@ -117,4 +130,4 @@ ${cfg.serviceAreas.map((a) => `      <span class="neighborhood-tag">${esc(a)}</s
 </section>`;
 }
 
-module.exports = { hero, trustBar, serviceCards, coverage, finalCta, areasStrip };
+module.exports = { hero, trustBar, serviceCards, coverage, finalCta, areasStrip, breadcrumb };

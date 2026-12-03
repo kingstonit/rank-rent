@@ -1,0 +1,337 @@
+{
+  "_comment": "DRAFT, not built. Topics and URL structure come from the archived hvacwesternpa.com; all copy is new. Tokens: {city} {state} {region} {phone} {phoneHref} {businessName} {niche}.",
+
+  "_status": {
+    "draftOnly": true,
+    "operator": null,
+    "beforeLaunch": [
+      "Confirm which services the operator actually offers (plumbing, geothermal and boilers especially). Delete the rest.",
+      "Confirm the towns the operator covers. Delete area pages outside that territory.",
+      "Replace the placeholder phone with the CallRail number and set leadFormEndpoint."
+    ]
+  },
+
+  "domain": "hvacwesternpa.com",
+  "businessName": "HVAC Western PA",
+  "niche": "Heating & Air Conditioning",
+  "city": "Butler",
+  "state": "PA",
+  "tokens": { "region": "Butler County and the North Hills" },
+  "phone": "(724) 555-0199",
+  "phoneHref": "+17245550199",
+  "responseTimePromise": "",
+  "leadFormEndpoint": "",
+  "noindex": false,
+
+  "theme": {
+    "brandDark": "#111827",
+    "brandMid": "#1f2937",
+    "brandEnd": "#334155",
+    "brandShadow": "rgba(17,24,39,0.25)",
+    "accent": "#1d4ed8",
+    "accentDark": "#1e3a8a",
+    "accentLight": "#60a5fa",
+    "accentGlow": "rgba(29,78,216,0.45)",
+    "accentSoft": "rgba(29,78,216,0.3)",
+    "highlight": "#f59e0b",
+    "offWhite": "#f4f5f7",
+    "border": "#e2e5ea"
+  },
+
+  "brand": {
+    "logoMain": "HVAC Western PA",
+    "logoSub": "Heating · Cooling · Home Energy",
+    "footerName": "{businessName}"
+  },
+
+  "topBar": { "enabled": false, "text": "", "linkText": "" },
+  "header": { "phoneLabel": "Call to Schedule Service" },
+  "mobileCta": { "text": "📞 Call for Service — {phone}" },
+
+  "serviceAreas": ["Butler", "Cranberry Township", "Gibsonia", "Wexford", "Allison Park", "Mars", "Valencia"],
+
+  "_servicesNote": "slug = served path without slashes at the ends. parent = hub page it sits under. legacyPath = old URL, 301-redirected to the new one. showOnHome = card on the homepage grid.",
+  "services": [
+    {
+      "slug": "heating",
+      "legacyPath": "/heating.html",
+      "showOnHome": true,
+      "icon": "🔥",
+      "title": "Heating",
+      "headline": "Heating Repair & Installation",
+      "shortDesc": "Furnaces, boilers and heat pumps repaired, maintained and replaced, so your home stays warm through a Western PA winter.",
+      "faqs": []
+    },
+    {
+      "slug": "heating/furnace-repair",
+      "parent": "heating",
+      "legacyPath": "/heating/furnace-repair.html",
+      "icon": "🔧",
+      "title": "Furnace Repair",
+      "shortDesc": "Gas and electric furnaces diagnosed and fixed: no heat, short cycling, odd noises, ignition and blower problems.",
+      "faqs": []
+    },
+    {
+      "slug": "heating/boiler-repair-service",
+      "parent": "heating",
+      "legacyPath": "/heating/boiler-repair-service.html",
+      "icon": "♨️",
+      "title": "Boiler Repair & Service",
+      "shortDesc": "Hot-water and steam boilers kept running, from annual tune-ups to leaks, pressure problems and cold radiators.",
+      "faqs": []
+    },
+    {
+      "slug": "air-conditioning",
+      "legacyPath": "/air-conditioning.html",
+      "showOnHome": true,
+      "icon": "❄️",
+      "title": "Air Conditioning",
+      "headline": "Air Conditioning Installation & Service",
+      "shortDesc": "Central air and ductless systems installed, tuned up and repaired for cool, dry rooms through humid summers.",
+      "faqs": []
+    },
+    {
+      "slug": "air-conditioning/air-conditioning-repair",
+      "parent": "air-conditioning",
+      "legacyPath": "/air-conditioning/air-conditioning-repair.html",
+      "icon": "🛠️",
+      "title": "AC Repair",
+      "headline": "Air Conditioning Repair",
+      "shortDesc": "Warm air from the vents, a frozen coil, water around the unit or a system that won't start. We find the cause and fix it.",
+      "faqs": []
+    },
+    {
+      "slug": "geothermal-heat-pumps",
+      "legacyPath": "/geothermal-heat-pumps.html",
+      "showOnHome": true,
+      "icon": "🌍",
+      "title": "Geothermal Heat Pumps",
+      "shortDesc": "Heating and cooling that draws on the steady temperature underground. Design, installation and service of ground-source systems.",
+      "faqs": []
+    },
+    {
+      "slug": "water-heater",
+      "legacyPath": "/water-heater.html",
+      "showOnHome": true,
+      "icon": "🚿",
+      "title": "Water Heaters",
+      "headline": "Water Heater Repair & Replacement",
+      "shortDesc": "Tank and tankless water heaters repaired or replaced when the hot water runs out, runs rusty or the tank starts to leak.",
+      "faqs": []
+    },
+    {
+      "slug": "plumbing",
+      "legacyPath": "/plumbing.html",
+      "showOnHome": true,
+      "icon": "🚰",
+      "title": "Plumbing",
+      "headline": "Plumbing Services",
+      "shortDesc": "Leaks, drains, fixtures and piping handled alongside your heating and cooling, so one call covers the mechanical systems in your home.",
+      "faqs": []
+    },
+    {
+      "slug": "insulation",
+      "legacyPath": "/insulation.html",
+      "showOnHome": true,
+      "icon": "🏠",
+      "title": "Insulation",
+      "headline": "Home Insulation",
+      "shortDesc": "Attic, wall and basement insulation plus air sealing that keeps warm air in during winter and lets your system work less.",
+      "faqs": []
+    },
+    {
+      "slug": "home-energy-audit",
+      "legacyPath": "/home-energy-audit.html",
+      "showOnHome": true,
+      "icon": "📊",
+      "title": "Home Energy Audits",
+      "headline": "Home Energy Audit",
+      "shortDesc": "Find out where your home loses heat and money before you spend on upgrades, with a room-by-room look at air leaks and insulation.",
+      "faqs": []
+    }
+  ],
+
+  "_areaPagesNote": "New page type (not built yet). One hub at /service-area/ plus one page per core town. The old Butler and Cranberry paths were long keyword strings; they get the same short pattern as Gibsonia and Wexford, with 301s from the old URLs.",
+  "areaHub": {
+    "slug": "service-area",
+    "legacyPath": "/service-area.html",
+    "title": "Service Area",
+    "intro": "Heating, cooling and home-energy service across {region}."
+  },
+  "areaPages": [
+    { "slug": "service-area/butler-pa", "town": "Butler", "county": "Butler County", "legacyPath": "/service-area/butler-pa-heater-air-conditioner-repair.html" },
+    { "slug": "service-area/cranberry-township-pa", "town": "Cranberry Township", "county": "Butler County", "legacyPath": "/service-area/cranberry_twp-pa-hvac-repair-contractor.html" },
+    { "slug": "service-area/gibsonia-pa", "town": "Gibsonia", "county": "Allegheny County", "legacyPath": "/service-area/gibsonia-pa.html" },
+    { "slug": "service-area/wexford-pa", "town": "Wexford", "county": "Allegheny County", "legacyPath": "/service-area/wexford-pa.html" }
+  ],
+
+  "_legacyPending": {
+    "note": "Old paths with no page yet. Left as 404s (not redirected to the homepage, which search engines treat as a soft 404) until the operator confirms they offer these.",
+    "paths": ["/electrical.html", "/indoor-air-quality.html", "/service-area/pittsburgh-pa.html", "/service-area/new-castle-pa-home-insulation-hvac-company.html"]
+  },
+
+  "reviews": [],
+  "reviewSummary": { "rating": "", "count": "" },
+  "team": [],
+  "certifications": [],
+
+  "home": {
+    "heroBadge": "Serving {region}",
+    "heroBadgeLive": false,
+    "heroHeadlineHtml": "Warm Winters.<br/><span>Cool Summers.</span><br/>Lower Energy Bills.",
+    "heroSub": "Heating, air conditioning and home-energy service for {city}, Cranberry Township and the North Hills. Repairs, replacements and upgrades, explained clearly and priced up front.",
+    "heroFeatures": [
+      "Furnace, boiler and heat pump service",
+      "Central air repair and installation",
+      "Water heaters and plumbing",
+      "Insulation and home energy audits",
+      "Free estimates on new equipment"
+    ],
+    "heroCta": "☎ Call to Schedule Service",
+
+    "trustItems": [
+      { "icon": "🔥", "label": "Heating & Cooling" },
+      { "icon": "📋", "label": "Up-Front Pricing" },
+      { "icon": "🏠", "label": "Residential Specialists" },
+      { "icon": "🌍", "label": "Geothermal & Heat Pumps" },
+      { "icon": "📍", "label": "{city} & the North Hills" }
+    ],
+
+    "why": {
+      "label": "Why Call Us",
+      "titleHtml": "Built for Western PA<br/>Weather.",
+      "sub": "Cold, snowy winters and muggy summers put real demands on a home's heating and cooling. We look at the whole house, not just the box in the basement.",
+      "cards": [
+        { "icon": "🔥", "number": "Heat", "label": "Furnaces & Boilers", "desc": "Repairs, tune-ups and replacements for the systems that carry you through winter." },
+        { "icon": "❄️", "number": "Cool", "label": "Central Air", "desc": "Keep upstairs bedrooms comfortable and humidity down when summer arrives." },
+        { "icon": "📊", "number": "Save", "label": "Home Energy", "desc": "Audits, insulation and air sealing that cut wasted heat before you replace equipment." },
+        { "icon": "📋", "number": "Free", "label": "Estimates", "desc": "Written quotes on new equipment and upgrades, with options explained in plain language." }
+      ]
+    },
+
+    "services": {
+      "label": "Our Services",
+      "titleHtml": "Heating, Cooling and<br/>Everything in Between.",
+      "sub": "One local team for the systems that keep your home comfortable and efficient.",
+      "linkText": "Learn More →",
+      "columns": 4
+    },
+
+    "process": {
+      "label": "How It Works",
+      "title": "Straightforward Service, Start to Finish.",
+      "sub": "No guesswork about what's wrong or what it will cost.",
+      "steps": [
+        { "title": "Call or Book Online", "desc": "Tell us what's happening and pick a time that works for you." },
+        { "title": "Diagnosis", "desc": "A technician inspects the system and finds the actual cause of the problem." },
+        { "title": "Clear Options", "desc": "You get the repair or replacement options and the price before any work starts." },
+        { "title": "The Work", "desc": "Repairs or installation done carefully, with your home protected and tidied afterward." },
+        { "title": "Follow-Up", "desc": "We make sure everything is running properly and answer any questions." }
+      ]
+    },
+
+    "reviewsSection": { "label": "What Customers Say", "titleHtml": "Real {region} Homeowners.", "sub": "" },
+
+    "coverage": {
+      "label": "Service Area",
+      "titleHtml": "Serving {city}<br/>and the North Hills",
+      "sub": "Heating, cooling and home-energy service across {region}. Don't see your town? Call and ask."
+    },
+
+    "finalCta": {
+      "titleHtml": "Comfortable Home,<br/>Every Season.",
+      "text": "Call to book a repair or get a free estimate on new heating, cooling or insulation.",
+      "buttonText": "Or Request a Call Back →"
+    }
+  },
+
+  "servicePage": {
+    "breadcrumbHome": "Home",
+    "breadcrumbServices": "Services",
+    "servicesHref": "/#services",
+    "defaultH1Html": "{serviceTitle}<br/><span>in {city}, {state}</span>",
+    "sidebarServicesTitle": "Other Services",
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "{serviceTitle}<br/>Questions, Answered.",
+    "areasLabel": "Areas We Serve",
+    "areasTitleHtml": "Serving {city}<br/>and the North Hills",
+    "relatedLabel": "Related Services",
+    "relatedTitleHtml": "You May Also Need",
+    "finalCta": {
+      "titleHtml": "Book Service or<br/>Get a Free Estimate",
+      "text": "Call now or send a request and we'll get back to you to set up a time.",
+      "buttonText": "Or Request a Call Back →"
+    }
+  },
+
+  "leadForm": {
+    "title": "Request Service",
+    "subtitle": "Tell us what's going on — we'll call you back to schedule",
+    "labels": { "name": "Your Name", "phone": "Phone Number", "address": "Property Address", "type": "What Do You Need?", "notes": "Details" },
+    "namePlaceholder": "Jane Smith",
+    "phonePlaceholder": "(724) 555-0000",
+    "addressPlaceholder": "Street address or zip code",
+    "serviceTypes": [
+      "Heating repair", "Furnace or boiler replacement", "AC repair", "New AC / heat pump",
+      "Geothermal", "Water heater", "Plumbing", "Insulation / energy audit", "Other"
+    ],
+    "notesPlaceholder": "System type and age, what it's doing, best time to call...",
+    "submitText": "Request Service →",
+    "note": "🔒 Your info is private. No spam, ever.",
+    "successText": "✅ Thanks! We'll call you shortly to set up a time.",
+    "errorText": "Sorry, we couldn't send your request. Please call us:"
+  },
+
+  "footer": {
+    "serviceLine": "Serving {region}, {state}",
+    "disclaimers": [
+      "This site is a free service to assist homeowners in connecting with local service contractors. All contractors are independent and this site does not warrant or guarantee any work performed.",
+      "It is the responsibility of the homeowner to verify that the hired contractor furnishes the necessary license and insurance required for the work being performed. All persons depicted in a photo or video are actors or models and not contractors listed on this site."
+    ]
+  },
+
+  "seo": {
+    "pages": {
+      "home": {
+        "title": "HVAC {city} & North Hills, {state} | {phone}",
+        "description": "Heating and air conditioning repair, installation and home-energy upgrades in {city}, Cranberry Township and the North Hills. Call {phone}."
+      },
+      "service": {
+        "title": "{seoName} {city}, {state} | {phone}",
+        "description": "{serviceTitle} in {city} and the North Hills. Call {phone} to book service or get a free estimate."
+      },
+      "area": {
+        "title": "HVAC Service {town}, {state} | {phone}",
+        "description": "Heating, air conditioning and home-energy service in {town}, {state}. Call {phone} to book."
+      },
+      "service-area": { "title": "Service Area | {businessName}", "description": "Heating and cooling service across {region}, {state}." },
+      "privacy": { "title": "Privacy Policy | {businessName}", "description": "" }
+    },
+    "schema": {
+      "type": "HVACBusiness",
+      "name": "{businessName}",
+      "description": "Heating, air conditioning and home-energy service in {region}, {state}.",
+      "priceRange": "",
+      "openingHours": "",
+      "streetAddress": "",
+      "postalCode": "",
+      "geo": { "latitude": "", "longitude": "" }
+    }
+  },
+
+  "contentRules": {
+    "bannedWords": [
+      "24/7", "emergency", "same-day", "same day", "certified", "certification", "NATE", "licensed", "license",
+      "insured", "guarantee", "guaranteed", "years in business", "family-owned", "award-winning", "top-rated", "best-rated"
+    ],
+    "bannedPatterns": [
+      "\\d+\\s?%",
+      "\\$\\s?\\d",
+      "\\bSEER2?\\s?\\d",
+      "\\d+\\+?\\s+years",
+      "\\d[\\d,]*\\+?\\s+(jobs|homes|customers|projects|installs)",
+      "\\b(reviews?|stars?|rating)\\b"
+    ],
+    "linkCheck": { "strict": true, "allowMissing": ["/privacy/"] }
+  }
+}

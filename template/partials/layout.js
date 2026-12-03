@@ -13,7 +13,7 @@ module.exports = (ctx, { title, description, body }) => `<!DOCTYPE html>
 <title>${title}</title>
 <meta name="description" content="${description}"/>
 <link rel="canonical" href="${ctx.canonical}"/>
-<link rel="preload" href="/fonts/barlow-condensed-900.woff2" as="font" type="font/woff2" crossorigin/>
+${ctx.cfg.noindex ? '<meta name="robots" content="noindex"/>\n' : ''}<link rel="preload" href="/fonts/barlow-condensed-900.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin/>
 <style>
 ${ctx.css}

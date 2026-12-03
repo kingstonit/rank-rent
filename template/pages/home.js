@@ -74,7 +74,7 @@ ${whyCards}
     <h2 class="section-title">${raw(h.services.titleHtml)}</h2>
     <p class="section-sub">${t(h.services.sub)}</p>
     <div class="services-grid${h.services.columns === 4 ? ' services-grid--4' : ''}">
-${serviceCards(ctx, cfg.services)}
+${serviceCards(ctx, cfg.services.some((s) => 'showOnHome' in s) ? cfg.services.filter((s) => s.showOnHome) : cfg.services)}
     </div>
   </div>
 </section>

@@ -3,16 +3,31 @@
 // sidebar (quote form + other services) → FAQ accordion → areas strip →
 // related services → closing quote band.
 // On mobile the sidebar stacks under the body copy.
-const { hero, trustBar, serviceCards, finalCta, areasStrip } = require('../partials/sections');
+// Hub pages (services that other services name as "parent") also list their
+// sub-services; sub-pages show Home › Services › Parent › Page.
+const { hero, trustBar, serviceCards, finalCta, areasStrip, breadcrumb } = require('../partials/sections');
 const leadForm = require('../partials/lead-form');
 
 module.exports = (ctx) => {
   const { cfg, t, raw, esc, service: s } = ctx;
   const sp = cfg.servicePage;
   const others = cfg.services.filter((o) => o.slug !== s.slug);
+  const children = cfg.services.filter((o) => o.parent === s.slug);
 
-  const breadcrumb = `
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">${t(sp.breadcrumbHome)}</a><span class="sep">›</span><a href="${esc(sp.servicesHref)}">${t(sp.breadcrumbServices)}</a><span class="sep">›</span><span aria-current="page">${t('{serviceTitle}')}</span></nav>`;
+  const subServices = children.length
+    ? `
+
+<!-- SUB-SERVICES -->
+<section class="section services-section">
+  <div class="section-inner">
+    <div class="section-label">${t(sp.childrenLabel || '{serviceTitle}')}</div>
+    <h2 class="section-title">${raw(sp.childrenTitleHtml || 'What We Handle')}</h2>
+    <div class="services-grid">
+${serviceCards(ctx, children)}
+    </div>
+  </div>
+</section>`
+    : '';
 
   const sidebarLinks = others
     .map((o) => `          <li><a href="/${o.slug}/">${esc(o.icon || '')} ${t(o.title)}</a></li>`)
@@ -39,15 +54,18 @@ ${s.faqs
 </section>`
     : '';
 
-  // Related: config list of slugs, else the next three services in order.
+  // Related: config list of slugs; else, for a sub-page, its parent and
+  // siblings first; else the next three services in order.
   const bySlug = Object.fromEntries(cfg.services.map((o) => [o.slug, o]));
-  const related = (s.related && s.related.length
-    ? s.related.map((slug) => bySlug[slug])
-    : others.slice(0, 3)
-  ).slice(0, 3);
+  let pool = others.filter((o) => o.parent !== s.slug); // a hub's children are already listed above
+  if (s.parent) {
+    const family = [bySlug[s.parent], ...others.filter((o) => o.parent === s.parent)];
+    pool = [...family, ...others.filter((o) => !family.includes(o))];
+  }
+  const related = (s.related && s.related.length ? s.related.map((slug) => bySlug[slug]) : pool).slice(0, 3);
 
   return `${hero(ctx, {
-    breadcrumbHtml: breadcrumb,
+    breadcrumbHtml: breadcrumb(ctx),
     headlineHtml: s.h1Html || sp.defaultH1Html,
     sub: s.heroSub || s.shortDesc,
     withForm: false,
@@ -70,7 +88,7 @@ ${sidebarLinks}
       </div>
     </aside>
   </div>
-</section>
+</section>${subServices}
 ${faqs}
 ${areasStrip(ctx, { label: sp.areasLabel, titleHtml: sp.areasTitleHtml })}
 

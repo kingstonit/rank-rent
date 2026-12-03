@@ -23,8 +23,9 @@ if (!fs.existsSync(configPath)) fail(`No config at ${path.relative(ROOT, configP
 const cfg = JSON.parse(fs.readFileSync(configPath, 'utf8'));
 // Service body copy comes from sites/<site>/content/<slug>.html if that file
 // exists; otherwise from bodyHtml in config (a string or an array of lines).
+// Nested slugs map to nested files: heating/furnace-repair -> content/heating/furnace-repair.html.
 const CONTENT_DIR = path.join(ROOT, 'sites', site, 'content');
-for (const s of cfg.services || []) {
+for (const s of [...(cfg.services || []), ...(cfg.areaPages || []), ...(cfg.areaHub ? [cfg.areaHub] : [])]) {
   const file = path.join(CONTENT_DIR, `${s.slug}.html`);
   if (fs.existsSync(file)) s.bodyHtml = fs.readFileSync(file, 'utf8').trim();
   else if (Array.isArray(s.bodyHtml)) s.bodyHtml = s.bodyHtml.join('\n');
@@ -39,9 +40,10 @@ const css = baseCss + themeCss(cfg.theme);
 const layout = require(path.join(TEMPLATE, 'partials', 'layout.js'));
 
 // ── Pages to build ─────────────────────────────────────────────
-// Built page by page. A service page is built once its bodyHtml is written;
-// about / reviews / service-area / contact / privacy get added here once
-// each template is approved.
+// Built page by page: a service or area page is built once its body copy
+// exists (content/<slug>.html or bodyHtml). The area hub (/service-area/) is
+// built once at least one area page is. Slugs may be nested
+// ("heating/furnace-repair"); a service with "parent" sits under that hub.
 const pages = [{ type: 'home', template: 'home', path: '/' }];
 const skipped = [];
 for (const s of cfg.services) {
@@ -50,9 +52,28 @@ for (const s of cfg.services) {
     type: 'service',
     template: 'service',
     path: `/${s.slug}/`,
+    legacyPath: s.legacyPath,
     service: s,
     tokens: { serviceTitle: s.headline || s.title, seoName: s.seoName || s.headline || s.title },
   });
+}
+for (const a of cfg.areaPages || []) {
+  if (!a.bodyHtml) { skipped.push(a.slug); continue; }
+  pages.push({
+    type: 'area',
+    template: 'area',
+    path: `/${a.slug}/`,
+    legacyPath: a.legacyPath,
+    area: a,
+    tokens: { town: a.town, county: a.county || '' },
+  });
+}
+if (cfg.areaHub) {
+  if (pages.some((p) => p.type === 'area')) {
+    pages.push({ type: 'service-area', template: 'area-hub', path: `/${cfg.areaHub.slug}/`, legacyPath: cfg.areaHub.legacyPath, hub: cfg.areaHub });
+  } else {
+    skipped.push(cfg.areaHub.slug);
+  }
 }
 
 // ── Helpers ────────────────────────────────────────────────────
@@ -103,16 +124,47 @@ function validateConfig(c) {
   for (const k of ['serviceAreas', 'services', 'reviews', 'team', 'certifications']) {
     if (!Array.isArray(c[k])) fail(`config.json: "${k}" must be an array (use [] to hide the section)`);
   }
+  // Slugs: lowercase words joined by dashes, optionally nested with "/".
+  const SLUG_RE = /^[a-z0-9-]+(\/[a-z0-9-]+)*$/;
   const slugs = new Set();
+  const legacy = new Set();
+  const checkSlug = (kind, item) => {
+    if (!SLUG_RE.test(item.slug || '')) fail(`${kind} slug "${item.slug}" must be lowercase letters, digits and dashes, nested with "/"`);
+    if (slugs.has(item.slug)) fail(`duplicate slug "${item.slug}"`);
+    slugs.add(item.slug);
+    if (item.legacyPath) {
+      if (!item.legacyPath.startsWith('/')) fail(`${kind} "${item.slug}": legacyPath must start with "/"`);
+      if (legacy.has(item.legacyPath)) fail(`legacyPath "${item.legacyPath}" is used twice`);
+      legacy.add(item.legacyPath);
+    }
+  };
   for (const s of c.services) {
-    if (!/^[a-z0-9-]+$/.test(s.slug || '')) fail(`service slug "${s.slug}" must be lowercase letters, digits and dashes`);
-    if (slugs.has(s.slug)) fail(`duplicate service slug "${s.slug}"`);
-    slugs.add(s.slug);
+    checkSlug('service', s);
     if (!Array.isArray(s.faqs)) fail(`service "${s.slug}": faqs must be an array`);
     if (s.formServiceType && !c.leadForm.serviceTypes.includes(s.formServiceType)) {
       fail(`service "${s.slug}": formServiceType "${s.formServiceType}" is not in leadForm.serviceTypes`);
     }
   }
+  for (const s of c.services) {
+    if (s.parent && !c.services.some((p) => p.slug === s.parent)) fail(`service "${s.slug}": parent "${s.parent}" is not a service slug`);
+  }
+  if (c.areaPages) {
+    if (!Array.isArray(c.areaPages)) fail('config.json: "areaPages" must be an array');
+    if (!c.areaHub) fail('config.json: areaPages needs an areaHub (the /service-area/ page)');
+    for (const a of c.areaPages) {
+      checkSlug('area', a);
+      if (!a.town) fail(`area "${a.slug}": town is required`);
+    }
+  }
+  if (c.areaHub) checkSlug('areaHub', c.areaHub);
+  // Site-specific tokens, e.g. "tokens": { "region": "Butler County" }
+  for (const [k, v] of Object.entries(c.tokens || {})) {
+    if (!/^[a-zA-Z]+$/.test(k)) fail(`tokens.${k}: token names must be letters only`);
+    if (['city', 'state', 'phone', 'phoneHref', 'businessName', 'niche', 'domain', 'responseTime', 'responseMinutes',
+      'serviceTitle', 'seoName', 'town', 'county'].includes(k)) fail(`tokens.${k}: "${k}" is a built-in token and can't be redefined`);
+    if (typeof v !== 'string') fail(`tokens.${k}: value must be a string`);
+  }
+  if (c.noindex) console.warn('⚠ noindex is on: pages get a robots noindex tag and robots.txt blocks crawling.');
   if (/555-01\d\d/.test(c.phone)) console.warn(`⚠ Using placeholder phone ${c.phone}. Swap in the CallRail number before launch.`);
   if (!c.leadFormEndpoint) console.warn('⚠ leadFormEndpoint is empty. The form will tell visitors to call instead of submitting.');
 }
@@ -130,6 +182,7 @@ function makeTokens(extra = {}) {
     niche: cfg.niche,
     domain: cfg.domain,
     ...(promise ? { responseTime: promise, responseMinutes: minutes } : {}),
+    ...(cfg.tokens || {}),
     ...extra,
   };
 }
@@ -178,8 +231,37 @@ function businessSchema(fill) {
 
 // One JSON-LD @graph per page: the business everywhere, plus Service,
 // BreadcrumbList and FAQPage on service pages.
-function buildJsonLd(page, fill, description) {
+// Breadcrumb trail for a page: [{ name, href }], last item = the page itself.
+// Used for both the visible breadcrumb and the BreadcrumbList JSON-LD.
+function crumbsFor(page, fill) {
+  if (page.type === 'home') return [];
+  const sp = cfg.servicePage || {};
+  const home = { name: fill(sp.breadcrumbHome || 'Home'), href: '/' };
+  if (page.type === 'service') {
+    const s = page.service;
+    const trail = [home];
+    if (sp.breadcrumbServices) trail.push({ name: fill(sp.breadcrumbServices), href: sp.servicesHref || '/' });
+    if (s.parent) {
+      const parent = cfg.services.find((p) => p.slug === s.parent);
+      trail.push({ name: fill(parent.title), href: `/${parent.slug}/` });
+    }
+    trail.push({ name: fill('{serviceTitle}'), href: page.path });
+    return trail;
+  }
+  const hub = { name: fill(cfg.areaHub.title), href: `/${cfg.areaHub.slug}/` };
+  if (page.type === 'service-area') return [home, hub];
+  if (page.type === 'area') return [home, hub, { name: fill(page.area.title || '{town}'), href: page.path }];
+  return [home];
+}
+
+function buildJsonLd(page, fill, description, crumbs) {
   const graph = [businessSchema(fill)];
+  if (crumbs.length && page.type !== 'service') {
+    graph.push({
+      '@type': 'BreadcrumbList',
+      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.href, BASE_URL).href })),
+    });
+  }
   if (page.type === 'service') {
     const name = fill('{serviceTitle}');
     const url = canonicalFor(page.path);
@@ -193,15 +275,10 @@ function buildJsonLd(page, fill, description) {
       provider: { '@id': BUSINESS_ID },
       areaServed: { '@type': 'City', name: `${cfg.city}, ${cfg.state}` },
     });
-    const sp = cfg.servicePage || {};
-    const crumbs = [{ name: fill(sp.breadcrumbHome || 'Home'), item: BASE_URL + '/' }];
-    if (sp.breadcrumbServices) {
-      crumbs.push({ name: fill(sp.breadcrumbServices), item: new URL(sp.servicesHref || '/', BASE_URL).href });
-    }
-    crumbs.push({ name, item: url });
+    // Kept after Service (not first) so existing service pages' JSON-LD is unchanged.
     graph.push({
       '@type': 'BreadcrumbList',
-      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, ...c })),
+      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.href, BASE_URL).href })),
     });
     if (page.service.faqs.length) {
       graph.push({
@@ -308,10 +385,11 @@ function runContentChecks() {
 
   // 3. No sentence repeated across service pages (body, FAQs, intro, meta).
   const seen = new Map();
-  for (const b of built.filter((x) => x.page.service)) {
-    const s = b.page.service;
+  // Service and area pages: each must say something of its own.
+  for (const b of built.filter((x) => x.page.service || x.page.area)) {
+    const s = b.page.service || b.page.area;
     const fill = replacer(makeTokens(b.page.tokens));
-    const own = [b.bodyText, s.heroSub, s.metaDescription, ...s.faqs.flatMap((f) => [f.q, f.a])]
+    const own = [b.bodyText, s.heroSub || s.intro, s.metaDescription, ...(s.faqs || []).flatMap((f) => [f.q, f.a])]
       .filter(Boolean).map((x) => fill(x)).join(' ');
     for (const sen of new Set(sentences(own))) {
       if (!seen.has(sen)) seen.set(sen, new Set());
@@ -341,7 +419,8 @@ const built = [];
 for (const page of pages) {
   const fill = replacer(makeTokens(page.tokens || {}));
   const pattern = cfg.seo.pages[page.type] || {};
-  const s = page.service || {};
+  const s = page.service || page.area || page.hub || {};
+  const crumbs = crumbsFor(page, fill);
   const title = fill(s.seoTitle || pattern.title);
   const description = fill(s.metaDescription || pattern.description);
   if (!title || !description) fail(`${page.path}: needs an SEO title and description (seo.pages.${page.type})`);
@@ -349,8 +428,11 @@ for (const page of pages) {
     cfg,
     page,
     service: page.service,
+    area: page.area,
+    hub: page.hub,
+    crumbs,
     css,
-    jsonLd: buildJsonLd(page, fill, description),
+    jsonLd: buildJsonLd(page, fill, description, crumbs),
     tel,
     year,
     esc,
@@ -364,10 +446,11 @@ for (const page of pages) {
   const file = outFile(page.path);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
-  built.push({ page, html, title, description, bodyText: page.service ? visibleText(fill(page.service.bodyHtml)) : '' });
+  const own = page.service || page.area || page.hub;
+  built.push({ page, html, title, description, bodyText: own && own.bodyHtml ? visibleText(fill(own.bodyHtml)) : '' });
   const notes = [];
   if (title.length > 60) notes.push(`⚠ title ${title.length} chars`);
-  if (page.service) notes.push(`${wordCount(built[built.length - 1].bodyText)} words`);
+  if (page.service || page.area) notes.push(`${wordCount(built[built.length - 1].bodyText)} words`);
   console.log(`  ✓ ${page.path.padEnd(40)} ${notes.join('  ')}`);
 }
 if (skipped.length) console.log(`  · not built yet (no body copy): ${skipped.join(', ')}`);
@@ -385,6 +468,24 @@ ${pages.map((p) => `  <url><loc>${canonicalFor(p.path)}</loc><lastmod>${today}</
 </urlset>
 `;
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap);
-fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${BASE_URL}/sitemap.xml\n`);
+fs.writeFileSync(
+  path.join(OUT, 'robots.txt'),
+  cfg.noindex
+    ? 'User-agent: *\nDisallow: /\n'
+    : `User-agent: *\nAllow: /\n\nSitemap: ${BASE_URL}/sitemap.xml\n`
+);
+
+// _redirects (read by Netlify and Cloudflare Pages): 301 each old URL to its
+// new page. Only for pages that exist; the rest wait until their page is built.
+const redirects = pages
+  .filter((p) => p.legacyPath && p.legacyPath !== p.path)
+  .map((p) => `${p.legacyPath} ${p.path} 301`);
+const pendingRedirects = [...cfg.services, ...(cfg.areaPages || []), ...(cfg.areaHub ? [cfg.areaHub] : [])]
+  .filter((x) => x.legacyPath && !pages.some((p) => p.path === `/${x.slug}/`));
+if (redirects.length) {
+  fs.writeFileSync(path.join(OUT, '_redirects'), redirects.join('\n') + '\n');
+  console.log(`  ✓ _redirects: ${redirects.length} old URL(s) → new pages`);
+}
+if (pendingRedirects.length) console.log(`  · ${pendingRedirects.length} old URL(s) get 301s once their pages are built`);
 
 console.log(`\nBuilt ${pages.length} page(s) for ${cfg.domain} → ${path.relative(ROOT, OUT)}/`);
