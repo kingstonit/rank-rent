@@ -2,7 +2,7 @@
 // Hero (Home › Service Area › Town) → trust bar → body copy for this town with
 // a sidebar (quote form + other towns) → services offered here → areas strip
 // → closing CTA. Tokens available in copy: {town}, {county}.
-const { hero, trustBar, serviceCards, finalCta, areasStrip, breadcrumb } = require('../partials/sections');
+const { hero, trustBar, serviceCards, finalCta, areasStrip, breadcrumb, faqSection } = require('../partials/sections');
 const leadForm = require('../partials/lead-form');
 
 module.exports = (ctx) => {
@@ -53,6 +53,7 @@ ${serviceCards(ctx, topLevel)}
     </div>
   </div>
 </section>
+${faqSection(ctx, { label: ap.faqLabel || 'Common Questions', titleHtml: ap.faqTitleHtml || '{town}<br/>Questions, Answered.', faqs: a.faqs })}
 ${areasStrip(ctx, { label: sp.areasLabel || 'Areas We Serve', titleHtml: sp.areasTitleHtml || 'Serving {city}' })}
 ${finalCta(ctx, sp.finalCta)}`;
 };

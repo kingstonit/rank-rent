@@ -1,7 +1,7 @@
 // Homepage. Mirrors reference/index.html section by section.
 // Sections backed by reviews / certifications / reviewSummary are hidden
 // when those config values are empty.
-const { hero, trustBar, serviceCards, coverage, finalCta } = require('../partials/sections');
+const { hero, trustBar, serviceCards, coverage, finalCta, faqSection } = require('../partials/sections');
 
 module.exports = (ctx) => {
   const { cfg, t, raw, esc } = ctx;
@@ -90,7 +90,7 @@ ${steps}
     </div>
   </div>
 </section>
-${reviewsSection}
+${reviewsSection}${h.faqs && h.faqs.length ? '\n' + faqSection(ctx, { label: h.faqLabel || 'Common Questions', titleHtml: h.faqTitleHtml || 'Questions, Answered.', faqs: h.faqs }) : ''}
 ${coverage(ctx)}
 ${finalCta(ctx)}`;
 };

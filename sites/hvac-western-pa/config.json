@@ -1,5 +1,5 @@
 {
-  "_comment": "DRAFT, not built. Topics and URL structure come from the archived hvacwesternpa.com; all copy is new. Tokens: {city} {state} {region} {phone} {phoneHref} {businessName} {niche}.",
+  "_comment": "Built site, operator not yet confirmed (see _status). Topics and URL structure come from the archived hvacwesternpa.com; all copy is new. Tokens: {city} {state} {region} {phone} {phoneHref} {businessName} {niche}.",
 
   "_status": {
     "draftOnly": true,
@@ -59,8 +59,19 @@
       "icon": "🔥",
       "title": "Heating",
       "headline": "Heating Repair & Installation",
+      "seoName": "Heating Repair & Installation",
       "shortDesc": "Furnaces, boilers and heat pumps repaired, maintained and replaced, so your home stays warm through a Western PA winter.",
-      "faqs": []
+      "heroSub": "Furnaces, boilers and heat pumps repaired, tuned up and replaced across {region}. We find the real cause, explain your options and give you the price before we start.",
+      "metaDescription": "Heating repair, maintenance and replacement in {city} and the North Hills: furnaces, boilers and heat pumps. Call {phone} to book service.",
+      "formServiceType": "Heating repair",
+      "related": ["air-conditioning", "geothermal-heat-pumps", "insulation"],
+      "faqs": [
+        { "q": "How often should my heating system be serviced?", "a": "Once a year, ideally in early fall before the first cold snap. A tune-up lets a technician clean the burners, check the heat exchanger and safety controls, and catch worn parts while there's still time to replace them calmly instead of on a freezing January night." },
+        { "q": "Should I repair my furnace or replace it?", "a": "It depends on the age of the system, the cost of the repair and how often it has needed work lately. When repairs start stacking up on an older unit, or the heat exchanger is cracked, replacement usually makes more sense. We give you both options in writing so you can decide." },
+        { "q": "What type of heating system do I have?", "a": "Most homes around here have a gas forced-air furnace with ductwork and floor or wall registers. Homes with radiators or baseboard heat have a boiler instead. Some newer and rural homes use heat pumps, propane, oil or geothermal. If you're not sure, a photo of the equipment and its label tells us a lot." },
+        { "q": "Do heat pumps work in a Western Pennsylvania winter?", "a": "Modern cold-climate heat pumps keep heating well into the teens and below, and many homeowners pair one with a gas furnace as backup for the coldest nights. Whether one suits your home depends on your ductwork, insulation and the fuels available at your address." },
+        { "q": "My heat stopped working. What should I check before calling?", "a": "Make sure the thermostat is set to heat and has working batteries, the furnace switch is on, the breaker hasn't tripped and the filter isn't clogged. On high-efficiency furnaces, check that snow or ice isn't blocking the white plastic pipes outside. If none of that helps, call us." }
+      ]
     },
     {
       "slug": "heating/furnace-repair",
@@ -68,8 +79,19 @@
       "legacyPath": "/heating/furnace-repair.html",
       "icon": "🔧",
       "title": "Furnace Repair",
+      "seoName": "Furnace Repair",
       "shortDesc": "Gas and electric furnaces diagnosed and fixed: no heat, short cycling, odd noises, ignition and blower problems.",
-      "faqs": []
+      "heroSub": "Gas, propane and electric furnaces diagnosed and repaired. No heat, short cycling, strange noises or a blower that won't shut off: we track down the cause and fix it properly.",
+      "metaDescription": "Furnace repair in {city}, Cranberry Township and the North Hills. No heat, short cycling, noises or ignition trouble? Call {phone} to book a technician.",
+      "formServiceType": "Heating repair",
+      "related": ["heating/boiler-repair-service", "heating", "home-energy-audit"],
+      "faqs": [
+        { "q": "Why does my furnace keep turning on and off?", "a": "Short cycling usually points to a dirty flame sensor, a clogged filter, an overheating heat exchanger or a furnace that's too large for the house. Each cause has a different fix, so it's worth having it diagnosed rather than living with it, because constant starts wear parts out faster." },
+        { "q": "Why is my furnace blowing cold air?", "a": "Common causes are a thermostat fan set to 'on' instead of 'auto', a failed igniter or flame sensor, a gas supply problem or a safety switch that has shut the burners down. If changing the thermostat setting doesn't fix it, the furnace needs a look." },
+        { "q": "Is a loud or unusual furnace noise a problem?", "a": "Squealing often means a worn blower motor or belt, rattling can be a loose panel or failing part, and a loud bang at startup may mean delayed ignition. Delayed ignition in particular should be checked soon, since it puts stress on the heat exchanger." },
+        { "q": "What should I do if my carbon monoxide alarm goes off?", "a": "Get everyone out of the house into fresh air and call your gas utility or 911 from outside. Don't go back in until the house has been cleared. Once it's safe, have the furnace, venting and other gas appliances inspected before using them again." },
+        { "q": "Can snow cause my furnace to shut off?", "a": "Yes. High-efficiency furnaces draw in air and vent exhaust through plastic pipes on an outside wall or the roof. If drifting snow or ice blocks them, a pressure switch shuts the furnace down for safety. Clear the openings gently, and check them again after big storms." }
+      ]
     },
     {
       "slug": "heating/boiler-repair-service",
@@ -77,8 +99,19 @@
       "legacyPath": "/heating/boiler-repair-service.html",
       "icon": "♨️",
       "title": "Boiler Repair & Service",
+      "seoName": "Boiler Repair & Service",
       "shortDesc": "Hot-water and steam boilers kept running, from annual tune-ups to leaks, pressure problems and cold radiators.",
-      "faqs": []
+      "heroSub": "Hot-water and steam boilers repaired and maintained across {region}: cold radiators, leaks, pressure problems and yearly service for the systems that heat many of the area's older homes.",
+      "metaDescription": "Boiler repair and service in {city} and the North Hills. Hot-water and steam systems, cold radiators, leaks and yearly tune-ups. Call {phone}.",
+      "formServiceType": "Heating repair",
+      "related": ["heating/furnace-repair", "water-heater", "plumbing"],
+      "faqs": [
+        { "q": "Do I have a hot-water or a steam boiler?", "a": "A steam boiler has a sight glass showing the water level and often feeds radiators through a single pipe. A hot-water boiler has a combined pressure and temperature gauge, an expansion tank and supply and return piping to each radiator or baseboard. We work on both." },
+        { "q": "Why are some of my radiators cold?", "a": "On hot-water systems, trapped air is the usual culprit, and bleeding the radiator often fixes it. On steam systems, a stuck air vent or a poorly pitched pipe can stop steam reaching the radiator. If bleeding or vent checks don't help, there may be a circulator, valve or zoning problem." },
+        { "q": "My boiler's relief valve is dripping. Is that serious?", "a": "The relief valve opens when pressure gets too high, so a drip means something is pushing pressure up, often a waterlogged expansion tank or a faulty fill valve. Never cap or plug it. Call to have the cause found and fixed." },
+        { "q": "How often does a boiler need service?", "a": "Every year. A boiler service covers cleaning, combustion and safety checks, the low-water cutoff on steam systems, and the expansion tank and circulator on hot-water systems. Regular service is the best way to keep an older boiler going." },
+        { "q": "Can I add air conditioning to a house with a boiler?", "a": "Yes. Ductless mini-splits are the most common choice because they need no ductwork, just a small line set through the wall to each indoor unit. High-velocity systems with small flexible ducts are another option in some homes." }
+      ]
     },
     {
       "slug": "air-conditioning",
@@ -87,8 +120,19 @@
       "icon": "❄️",
       "title": "Air Conditioning",
       "headline": "Air Conditioning Installation & Service",
+      "seoName": "AC Installation & Service",
       "shortDesc": "Central air and ductless systems installed, tuned up and repaired for cool, dry rooms through humid summers.",
-      "faqs": []
+      "heroSub": "Central air and ductless systems sized, installed and maintained for {region} homes, so upstairs bedrooms stay comfortable and the house stays dry through humid summer weather.",
+      "metaDescription": "Air conditioning installation and service in {city} and the North Hills: central air, ductless mini-splits and heat pumps. Free estimates. Call {phone}.",
+      "formServiceType": "New AC / heat pump",
+      "related": ["heating", "geothermal-heat-pumps", "insulation"],
+      "faqs": [
+        { "q": "How do you decide what size air conditioner I need?", "a": "We work it out from the house itself: floor area, insulation, windows, orientation and ductwork, using a proper load calculation rather than copying the old unit. An oversized system cools quickly but shuts off before it removes much moisture, leaving rooms cold and clammy." },
+        { "q": "Is a ductless mini-split a good option?", "a": "Ductless systems suit homes without ductwork, additions, finished attics and rooms the central system never quite reaches. Each indoor unit has its own control, and most ductless systems also heat, because they're heat pumps." },
+        { "q": "Should I replace my furnace and AC at the same time?", "a": "Not always, but it often makes sense when both are getting old. The indoor coil sits on top of the furnace, so installing matched equipment together simplifies the job and makes sure the parts are designed to work as a set. We'll tell you if one of them still has life left." },
+        { "q": "Why is my upstairs so much hotter than downstairs?", "a": "Heat rises, and upstairs rooms often have undersized ducts, long duct runs through a hot attic and little insulation overhead. Fixes range from balancing dampers and duct sealing to added attic insulation, zoning or a separate ductless unit." },
+        { "q": "How often should I change my air filter?", "a": "Check it monthly during the heaviest heating and cooling seasons. Thin filters usually need changing every month or two; thicker media filters last longer. A clogged filter cuts airflow, makes the system work harder and can cause the indoor coil to freeze." }
+      ]
     },
     {
       "slug": "air-conditioning/air-conditioning-repair",
@@ -97,8 +141,19 @@
       "icon": "🛠️",
       "title": "AC Repair",
       "headline": "Air Conditioning Repair",
+      "seoName": "AC Repair",
       "shortDesc": "Warm air from the vents, a frozen coil, water around the unit or a system that won't start. We find the cause and fix it.",
-      "faqs": []
+      "heroSub": "Air conditioner blowing warm air, freezing up, leaking water or not starting at all? We diagnose central air and ductless systems across {region} and explain the fix before any work begins.",
+      "metaDescription": "AC repair in {city}, Cranberry Township and the North Hills. Warm air, frozen coils, leaks or a unit that won't start. Call {phone} to schedule a repair visit.",
+      "formServiceType": "AC repair",
+      "related": ["air-conditioning", "heating/furnace-repair", "home-energy-audit"],
+      "faqs": [
+        { "q": "Why is my AC running but not cooling?", "a": "Likely causes include a dirty filter, a dirty outdoor coil, a failed capacitor that stops the outdoor fan or compressor, low refrigerant from a leak, or a thermostat problem. Check the filter and make sure the outdoor unit is running, then call if the air still isn't cool." },
+        { "q": "There's ice on my AC lines or indoor coil. What should I do?", "a": "Switch cooling off and run the fan by itself so the ice can melt, and replace the filter if it's dirty. Ice usually means poor airflow or low refrigerant. If it freezes again after thawing, the system needs a technician." },
+        { "q": "Why is water pooling around my indoor unit?", "a": "Air conditioners pull water out of the air, and it drains away through a condensate line. When that line clogs with algae or debris, water backs up into the pan and overflows. Clearing the line usually solves it; a cracked pan or failed condensate pump needs replacing." },
+        { "q": "Is it worth repairing an older air conditioner?", "a": "A simple repair on a sound system is usually worth it. If the unit is old, has a failing compressor or uses R-22 refrigerant, which is no longer produced, replacement is often the better spend. We'll lay out both choices so you can compare them." },
+        { "q": "How can I avoid AC breakdowns?", "a": "Change filters regularly, keep grass, leaves and shrubs clear of the outdoor unit, and have the system serviced in spring. A tune-up cleans the coils, checks the electrical parts and refrigerant, and catches weak capacitors before they fail on a hot afternoon." }
+      ]
     },
     {
       "slug": "geothermal-heat-pumps",
@@ -106,8 +161,19 @@
       "showOnHome": true,
       "icon": "🌍",
       "title": "Geothermal Heat Pumps",
+      "seoName": "Geothermal Heat Pumps",
       "shortDesc": "Heating and cooling that draws on the steady temperature underground. Design, installation and service of ground-source systems.",
-      "faqs": []
+      "heroSub": "Ground-source heat pumps use the steady temperature below your yard to heat and cool your home. We help {region} homeowners decide whether geothermal fits, then design, install and service the system.",
+      "metaDescription": "Geothermal heat pump installation and service in {city} and the North Hills. Ground-source heating and cooling, explained plainly. Call {phone}.",
+      "formServiceType": "Geothermal",
+      "related": ["insulation", "home-energy-audit", "heating"],
+      "faqs": [
+        { "q": "How does a geothermal heat pump work?", "a": "A few feet down, the ground stays at a fairly steady temperature all year. A loop of buried pipe circulates fluid that picks up heat from the ground in winter and gives heat back to it in summer. The heat pump indoors moves that heat into or out of the house." },
+        { "q": "Do I need a big yard for geothermal?", "a": "Not necessarily. Horizontal loops are laid in trenches and need more open land; vertical loops run down drilled boreholes and fit smaller lots. Pond loops and open loops using a well are possible on some properties. A site visit settles which suits yours." },
+        { "q": "Can a geothermal system heat my water too?", "a": "Many geothermal units can preheat domestic hot water with a desuperheater or a dedicated water-heating feature. That takes some of the load off your water heater, especially in summer when the system is cooling the house anyway." },
+        { "q": "Is geothermal expensive to install?", "a": "The upfront cost is higher than a furnace and air conditioner because of the ground loop. Running costs are typically lower, and the buried loop lasts a long time. Incentives come and go, so we check what's available from your utility and other programs when we prepare your estimate." },
+        { "q": "What maintenance does a geothermal system need?", "a": "Less than most systems. Change the air filter regularly and have the heat pump checked yearly, including loop pressure, fluid condition and electrical components. There's no outdoor unit exposed to the weather and no combustion to inspect." }
+      ]
     },
     {
       "slug": "water-heater",
@@ -116,8 +182,19 @@
       "icon": "🚿",
       "title": "Water Heaters",
       "headline": "Water Heater Repair & Replacement",
+      "seoName": "Water Heater Repair",
       "shortDesc": "Tank and tankless water heaters repaired or replaced when the hot water runs out, runs rusty or the tank starts to leak.",
-      "faqs": []
+      "heroSub": "No hot water, not enough hot water, rusty water or a leaking tank? We repair and replace gas, electric, tankless and heat pump water heaters across {region}.",
+      "metaDescription": "Water heater repair and replacement in {city} and the North Hills: gas, electric, tankless and heat pump models. Call {phone} for a quote.",
+      "formServiceType": "Water heater",
+      "related": ["plumbing", "heating/boiler-repair-service", "home-energy-audit"],
+      "faqs": [
+        { "q": "How do I know my water heater is failing?", "a": "Warning signs include rusty or discolored hot water, rumbling or popping sounds, water around the base, hot water that runs out sooner than it used to, and a tank well past its expected life. A leak from the tank itself means replacement; leaks from fittings or valves can often be repaired." },
+        { "q": "Should I switch to a tankless water heater?", "a": "Tankless units heat water on demand, so back-to-back showers don't run you out, and they take up less space. They cost more to install and may need a larger gas line or new venting. They make the most sense in homes with heavy hot-water use or little room for a tank." },
+        { "q": "What is a heat pump water heater?", "a": "It's an electric water heater that moves heat from the surrounding air into the tank instead of relying on heating elements alone, so it uses much less electricity. It needs space around it and works best in a basement or utility room that doesn't get too cold." },
+        { "q": "Why does my water heater make popping noises?", "a": "Minerals from the water settle as sediment in the bottom of the tank, and water trapped under that layer boils and pops as the burner fires. Flushing the tank can help; heavy buildup in an older tank is often a sign it's near the end." },
+        { "q": "What is the valve on the side of my water heater?", "a": "That's the temperature and pressure relief valve. It opens to release water if the tank gets too hot or the pressure too high. If it's dripping or discharging, don't block it; have the water heater checked, because something is making the pressure or temperature climb." }
+      ]
     },
     {
       "slug": "plumbing",
@@ -126,8 +203,19 @@
       "icon": "🚰",
       "title": "Plumbing",
       "headline": "Plumbing Services",
+      "seoName": "Plumbing Services",
       "shortDesc": "Leaks, drains, fixtures and piping handled alongside your heating and cooling, so one call covers the mechanical systems in your home.",
-      "faqs": []
+      "heroSub": "Leaks, clogs, fixtures, sump pumps and piping handled by the same team that looks after your heating and cooling, so the mechanical side of your home is covered with one call.",
+      "metaDescription": "Plumbing repairs in {city} and the North Hills: leaks, drains, fixtures, sump pumps and frozen pipes. Call {phone} to schedule a plumber.",
+      "formServiceType": "Plumbing",
+      "related": ["water-heater", "heating/boiler-repair-service", "insulation"],
+      "faqs": [
+        { "q": "How do I keep pipes from freezing?", "a": "Keep the heat on, and no lower than the mid-fifties when you're away. Open cabinet doors under sinks on outside walls during cold snaps, disconnect garden hoses and shut off outdoor faucets from inside. Pipes in crawl spaces, garages and outside walls benefit from insulation or heat cable." },
+        { "q": "What should I do if a pipe bursts?", "a": "Shut off the main water valve right away, usually where the water line enters the basement, then turn off the water heater. Move belongings out of the way and call us. Knowing where your main shutoff is before anything happens saves a lot of damage." },
+        { "q": "How can I tell if my sump pump works?", "a": "Lift the lid and slowly pour a bucket of water into the pit. The float should rise, the pump should start and the water should drain quickly before the pump shuts off. If it hums without pumping, won't start or runs constantly, it needs attention before the next heavy rain or snowmelt." },
+        { "q": "When is a clog more than a simple drain problem?", "a": "If several drains are slow at once, the toilet gurgles when the washer drains, or water backs up into a basement floor drain, the blockage is likely in the main line. That calls for clearing the main line rather than plunging individual fixtures." },
+        { "q": "Do you install fixtures I've already bought?", "a": "Yes. We install faucets, toilets, sinks, garbage disposals and similar fixtures you've purchased, and we'll point out anything about your existing plumbing that should be fixed while we're there." }
+      ]
     },
     {
       "slug": "insulation",
@@ -136,8 +224,19 @@
       "icon": "🏠",
       "title": "Insulation",
       "headline": "Home Insulation",
+      "seoName": "Home Insulation",
       "shortDesc": "Attic, wall and basement insulation plus air sealing that keeps warm air in during winter and lets your system work less.",
-      "faqs": []
+      "heroSub": "Attic, wall and basement insulation with air sealing that keeps heat in during long Western PA winters, cuts drafts and lets your furnace or heat pump run less.",
+      "metaDescription": "Home insulation and air sealing in {city} and the North Hills: attics, walls, basements and crawl spaces. Free estimates. Call {phone}.",
+      "formServiceType": "Insulation / energy audit",
+      "related": ["home-energy-audit", "heating", "geothermal-heat-pumps"],
+      "faqs": [
+        { "q": "Where should I add insulation first?", "a": "The attic, in most homes. It's usually the easiest place to add a lot of insulation, and it's where much of a home's heat escapes. After that, basement rim joists, crawl spaces and any uninsulated exterior walls are the usual priorities." },
+        { "q": "Why do you seal air leaks before insulating?", "a": "Insulation slows heat moving through materials, but it doesn't stop moving air. Gaps around attic hatches, light fixtures, plumbing stacks and chimneys let warm air pour into the attic. Sealing them first makes the new insulation far more effective." },
+        { "q": "Can you insulate walls without tearing them open?", "a": "Yes. In most existing homes we drill small holes from outside or inside, blow insulation into each wall cavity and then patch the holes. It's a practical way to insulate older houses that were built with little or nothing in the walls." },
+        { "q": "Will more insulation stop ice dams?", "a": "It helps. Ice dams form when warm air leaks into the attic and melts snow on the roof, which refreezes at the cold eaves. Air sealing, more attic insulation and good roof ventilation together keep the roof deck cold and are the lasting fix." },
+        { "q": "Does insulation help in summer too?", "a": "Yes. The same insulation that holds heat in during winter slows the attic heat that bakes upstairs rooms in summer, so your air conditioning runs less and bedrooms stay more comfortable." }
+      ]
     },
     {
       "slug": "home-energy-audit",
@@ -146,24 +245,107 @@
       "icon": "📊",
       "title": "Home Energy Audits",
       "headline": "Home Energy Audit",
+      "seoName": "Home Energy Audit",
       "shortDesc": "Find out where your home loses heat and money before you spend on upgrades, with a room-by-room look at air leaks and insulation.",
-      "faqs": []
+      "heroSub": "Find out where your home loses heat, why some rooms are uncomfortable and which upgrades are worth paying for, before you spend money on new equipment or insulation.",
+      "metaDescription": "Home energy audits in {city} and the North Hills: blower door testing, insulation checks and a clear list of upgrades. Call {phone} to schedule an audit.",
+      "formServiceType": "Insulation / energy audit",
+      "related": ["insulation", "heating", "geothermal-heat-pumps"],
+      "faqs": [
+        { "q": "What happens during a home energy audit?", "a": "We walk through the house with you, inspect the attic, basement and mechanical equipment, check insulation levels and run a blower door test to measure air leakage. Infrared imaging, when the weather allows, shows missing insulation and leaks hidden inside walls and ceilings." },
+        { "q": "What is a blower door test?", "a": "A powerful fan fitted into an exterior doorway pulls air out of the house, so outside air rushes in through every gap. That measures how leaky the house is overall and makes individual leaks easy to find with a smoke pencil or thermal camera." },
+        { "q": "How long does an energy audit take?", "a": "Most take a few hours, depending on the size of the house and how easy the attic and crawl spaces are to reach. You're welcome to follow along and ask questions as we go." },
+        { "q": "What do I get at the end?", "a": "A plain-language report listing what we found and the upgrades we recommend, in order of priority. It separates the inexpensive fixes you can do quickly from bigger projects, so you can plan your spending." },
+        { "q": "Are there rebates for energy audits or upgrades?", "a": "Sometimes. Pennsylvania electric and gas utilities run efficiency programs that change from year to year. Check with your utility, and we'll help you see which of our recommendations might qualify." }
+      ]
     }
   ],
 
-  "_areaPagesNote": "New page type (not built yet). One hub at /service-area/ plus one page per core town. The old Butler and Cranberry paths were long keyword strings; they get the same short pattern as Gibsonia and Wexford, with 301s from the old URLs.",
+  "_areaPagesNote": "One hub at /service-area/ plus one page per core town. The old Butler and Cranberry paths were long keyword strings; they get the same short pattern as Gibsonia and Wexford, with 301s from the old URLs.",
   "areaHub": {
     "slug": "service-area",
     "legacyPath": "/service-area.html",
     "title": "Service Area",
-    "intro": "Heating, cooling and home-energy service across {region}."
+    "h1Html": "Our Service Area<br/><span>{city} & the North Hills</span>",
+    "intro": "Heating, cooling, plumbing and home-energy service across Butler County and the northern Allegheny County suburbs. Pick your town below, or call to check whether we reach your address.",
+    "metaDescription": "Heating and cooling service in Butler, Cranberry Township, Gibsonia, Wexford, Allison Park, Mars and Valencia, {state}. Call {phone} to book.",
+    "faqs": [
+      { "q": "My town isn't listed. Do you still cover it?", "a": "Possibly. The towns listed are where we work most often, but we also serve communities nearby. Give us your address and we'll tell you straight away whether you're in range." },
+      { "q": "How do I book a service visit?", "a": "Call us or send the request form with your name, phone number, address and a short note about the problem. We'll call back to confirm a time that works for you." },
+      { "q": "Do you work on older homes as well as new construction?", "a": "Yes. The area has everything from century-old houses with steam radiators to recent subdivisions with high-efficiency furnaces and heat pumps, and we service the full range." }
+    ]
   },
   "areaPages": [
-    { "slug": "service-area/butler-pa", "town": "Butler", "county": "Butler County", "legacyPath": "/service-area/butler-pa-heater-air-conditioner-repair.html" },
-    { "slug": "service-area/cranberry-township-pa", "town": "Cranberry Township", "county": "Butler County", "legacyPath": "/service-area/cranberry_twp-pa-hvac-repair-contractor.html" },
-    { "slug": "service-area/gibsonia-pa", "town": "Gibsonia", "county": "Allegheny County", "legacyPath": "/service-area/gibsonia-pa.html" },
-    { "slug": "service-area/wexford-pa", "town": "Wexford", "county": "Allegheny County", "legacyPath": "/service-area/wexford-pa.html" }
+    {
+      "slug": "service-area/butler-pa",
+      "town": "Butler",
+      "county": "Butler County",
+      "legacyPath": "/service-area/butler-pa-heater-air-conditioner-repair.html",
+      "intro": "Heating, cooling and plumbing service in the city of Butler and the townships around it, from steam boilers in older homes near downtown to heat pumps in newer neighborhoods.",
+      "cardDesc": "The county seat and the townships around it: boilers, furnaces, central air and water heaters.",
+      "metaDescription": "Heating and air conditioning repair and installation in Butler, {state}: furnaces, boilers, central air and water heaters. Call {phone}.",
+      "faqs": [
+        { "q": "Do you work on the boilers common in Butler's older homes?", "a": "Yes. Many houses in and around the city still heat with boilers and radiators, and we repair, service and replace both steam and hot-water systems." },
+        { "q": "Can I get air conditioning in an older Butler home with no ductwork?", "a": "Ductless mini-splits are usually the simplest route. They need only a small opening through the wall for each indoor unit, so there's no need to open up plaster walls and ceilings to run ducts." },
+        { "q": "Do you cover the townships around Butler?", "a": "Yes, including Butler Township, Center Township and Summit Township, along with other communities close to the city. If you're on the edge of the area, call and we'll confirm." }
+      ]
+    },
+    {
+      "slug": "service-area/cranberry-township-pa",
+      "town": "Cranberry Township",
+      "county": "Butler County",
+      "legacyPath": "/service-area/cranberry_twp-pa-hvac-repair-contractor.html",
+      "intro": "Heating and air conditioning service for Cranberry Township homes, from subdivisions built during the township's rapid growth to newer construction near the I-79 and Turnpike interchange.",
+      "cardDesc": "Replacing original builder equipment, evening out two-story homes and controlling summer humidity.",
+      "metaDescription": "Heating and AC repair, replacement and tune-ups in Cranberry Township, {state}. Furnaces, heat pumps and central air. Call {phone}.",
+      "faqs": [
+        { "q": "My Cranberry home still has its original furnace and AC. Should I replace them?", "a": "If they're running well, regular maintenance may keep them going a while longer. If repairs are becoming frequent or a major component has failed, we'll price repair and replacement side by side so you can choose." },
+        { "q": "Why is one floor of my house always uncomfortable?", "a": "Two-story homes often have a single system with one thermostat, so the upstairs runs warm in summer and the lower level cool in winter. Duct balancing, zoning or a second system can even things out." },
+        { "q": "Our newer house feels humid in summer. Can you help?", "a": "Tightly built homes hold moisture. A correctly sized air conditioner, the right fan settings and, where needed, a whole-house dehumidifier or fresh-air ventilation can bring indoor humidity down." }
+      ]
+    },
+    {
+      "slug": "service-area/gibsonia-pa",
+      "town": "Gibsonia",
+      "county": "Allegheny County",
+      "legacyPath": "/service-area/gibsonia-pa.html",
+      "intro": "Heating, cooling and home-energy service for Gibsonia homeowners, whether your house runs on natural gas, propane, oil or electric heat, on a suburban street or a larger rural lot.",
+      "cardDesc": "Gas, propane, oil and electric homes, larger lots and geothermal options.",
+      "metaDescription": "Heating, air conditioning and geothermal service in Gibsonia, {state}. Furnaces, heat pumps, boilers and water heaters. Call {phone} to arrange a visit.",
+      "faqs": [
+        { "q": "My home isn't on natural gas. Can you still service it?", "a": "Yes. We work on propane furnaces and boilers, oil-fired equipment, electric heat and heat pumps, and we can talk through switching fuels if you're weighing it up." },
+        { "q": "Is geothermal practical in Gibsonia?", "a": "On many properties, yes. Larger lots can suit horizontal ground loops, while vertical loops work on smaller ones. A site visit tells us which fits and what the project would involve." },
+        { "q": "Which communities does the Gibsonia area include?", "a": "Gibsonia isn't a borough of its own. The name covers a mailing area that takes in Richland Township and parts of neighboring townships, and we serve homes across it." }
+      ]
+    },
+    {
+      "slug": "service-area/wexford-pa",
+      "town": "Wexford",
+      "county": "Allegheny County",
+      "legacyPath": "/service-area/wexford-pa.html",
+      "intro": "Heating and air conditioning service across the Wexford area, from established neighborhoods along Route 19 to newer homes with finished basements and multi-zone systems.",
+      "cardDesc": "Route 19 corridor homes in Pine, Franklin Park, Marshall and McCandless.",
+      "metaDescription": "Heating and air conditioning repair and installation in Wexford, {state}: furnaces, central air, heat pumps and zoning. Call {phone}.",
+      "faqs": [
+        { "q": "Do you cover all of Wexford?", "a": "Yes. Wexford has no local government of its own; the name covers parts of Pine, Franklin Park, Marshall and McCandless, and we serve homes in each of them." },
+        { "q": "Can you add zoning to my existing system?", "a": "Often, yes. Motorized dampers in the ductwork and a thermostat for each zone let you heat and cool parts of the house separately. Whether it works well depends on your ductwork and equipment, which we check first." },
+        { "q": "Our finished basement is cold. What are the options?", "a": "Adding or rebalancing supply ducts, insulating the rim joists and walls, or installing a ductless unit are the usual fixes. We look at how the space was finished before recommending one." }
+      ]
+    }
   ],
+
+  "areaPage": {
+    "defaultH1Html": "Heating & Cooling<br/><span>in {town}, {state}</span>",
+    "otherTownsTitle": "Other Areas We Serve",
+    "servicesLabel": "Services in {town}",
+    "servicesTitleHtml": "What We Do in {town}",
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "{town}<br/>Questions, Answered.",
+    "hubTownsLabel": "Areas We Serve",
+    "hubTownsTitleHtml": "Find Your Town",
+    "hubFaqTitleHtml": "Service Area<br/>Questions, Answered.",
+    "cardLinkText": "View Area →"
+  },
 
   "_legacyPending": {
     "note": "Old paths with no page yet. Left as 404s (not redirected to the homepage, which search engines treat as a soft 404) until the operator confirms they offer these.",
@@ -232,6 +414,15 @@
 
     "reviewsSection": { "label": "What Customers Say", "titleHtml": "Real {region} Homeowners.", "sub": "" },
 
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "Before You Call,<br/>Questions, Answered.",
+    "faqs": [
+      { "q": "What areas do you serve?", "a": "{city}, Cranberry Township, Gibsonia, Wexford, Allison Park, Mars, Valencia and nearby communities in Butler and northern Allegheny counties. Call to check your address." },
+      { "q": "Do you give free estimates?", "a": "Yes, on new equipment and upgrades: furnaces, boilers, air conditioners, heat pumps, geothermal systems, water heaters and insulation. Repairs are diagnosed on site and priced before any work starts." },
+      { "q": "Do you work on all brands of equipment?", "a": "We service the major furnace, boiler, air conditioner and heat pump brands. Tell us the make and model when you call and we'll confirm." },
+      { "q": "What should I have ready when I call?", "a": "Your address, a short description of the problem and, if you can, the type and rough age of the equipment. A photo of the unit's label helps us bring the right parts." }
+    ],
+
     "coverage": {
       "label": "Service Area",
       "titleHtml": "Serving {city}<br/>and the North Hills",
@@ -251,6 +442,8 @@
     "servicesHref": "/#services",
     "defaultH1Html": "{serviceTitle}<br/><span>in {city}, {state}</span>",
     "sidebarServicesTitle": "Other Services",
+    "childrenLabel": "{serviceTitle}",
+    "childrenTitleHtml": "Specific Services",
     "faqLabel": "Common Questions",
     "faqTitleHtml": "{serviceTitle}<br/>Questions, Answered.",
     "areasLabel": "Areas We Serve",
@@ -304,7 +497,7 @@
         "title": "HVAC Service {town}, {state} | {phone}",
         "description": "Heating, air conditioning and home-energy service in {town}, {state}. Call {phone} to book."
       },
-      "service-area": { "title": "Service Area | {businessName}", "description": "Heating and cooling service across {region}, {state}." },
+      "service-area": { "title": "Service Area: {city} & North Hills, {state} | {phone}", "description": "Heating and cooling service across {region}, {state}. Call {phone} to book." },
       "privacy": { "title": "Privacy Policy | {businessName}", "description": "" }
     },
     "schema": {

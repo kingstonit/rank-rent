@@ -5,7 +5,7 @@
 // On mobile the sidebar stacks under the body copy.
 // Hub pages (services that other services name as "parent") also list their
 // sub-services; sub-pages show Home › Services › Parent › Page.
-const { hero, trustBar, serviceCards, finalCta, areasStrip, breadcrumb } = require('../partials/sections');
+const { hero, trustBar, serviceCards, finalCta, areasStrip, breadcrumb, faqSection } = require('../partials/sections');
 const leadForm = require('../partials/lead-form');
 
 module.exports = (ctx) => {
@@ -33,26 +33,7 @@ ${serviceCards(ctx, children)}
     .map((o) => `          <li><a href="/${o.slug}/">${esc(o.icon || '')} ${t(o.title)}</a></li>`)
     .join('\n');
 
-  const faqs = s.faqs.length
-    ? `
-<!-- FAQ -->
-<section class="section faq-section">
-  <div class="section-inner">
-    <div class="section-label">${t(sp.faqLabel)}</div>
-    <h2 class="section-title">${raw(sp.faqTitleHtml)}</h2>
-    <div class="faq-list">
-${s.faqs
-  .map(
-    (f) => `      <details class="faq-item">
-        <summary>${t(f.q)}</summary>
-        <div class="faq-answer">${t(f.a)}</div>
-      </details>`
-  )
-  .join('\n')}
-    </div>
-  </div>
-</section>`
-    : '';
+  const faqs = faqSection(ctx, { label: sp.faqLabel, titleHtml: sp.faqTitleHtml, faqs: s.faqs });
 
   // Related: config list of slugs; else, for a sub-page, its parent and
   // siblings first; else the next three services in order.

@@ -1,6 +1,6 @@
 // Service area hub (/service-area/): intro, optional body copy, a card for
 // each built town page, every town served as plain tags, closing CTA.
-const { hero, trustBar, finalCta, breadcrumb } = require('../partials/sections');
+const { hero, trustBar, finalCta, breadcrumb, faqSection } = require('../partials/sections');
 
 module.exports = (ctx) => {
   const { cfg, t, raw, esc, hub } = ctx;
@@ -52,5 +52,6 @@ ${cfg.serviceAreas.map((a) => `      <span class="neighborhood-tag">${esc(a)}</s
     </div>
   </div>
 </section>
+${faqSection(ctx, { label: ap.faqLabel || 'Common Questions', titleHtml: ap.hubFaqTitleHtml || 'Service Area<br/>Questions, Answered.', faqs: hub.faqs })}
 ${finalCta(ctx, sp.finalCta)}`;
 };

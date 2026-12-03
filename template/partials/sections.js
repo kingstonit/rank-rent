@@ -101,6 +101,30 @@ function finalCta(ctx, override) {
 </section>`;
 }
 
+// FAQ accordion. Returns '' when there are no FAQs.
+function faqSection(ctx, { label, titleHtml, faqs }) {
+  const { t, raw } = ctx;
+  if (!faqs || !faqs.length) return '';
+  return `
+<!-- FAQ -->
+<section class="section faq-section">
+  <div class="section-inner">
+    <div class="section-label">${t(label)}</div>
+    <h2 class="section-title">${raw(titleHtml)}</h2>
+    <div class="faq-list">
+${faqs
+  .map(
+    (f) => `      <details class="faq-item">
+        <summary>${t(f.q)}</summary>
+        <div class="faq-answer">${t(f.a)}</div>
+      </details>`
+  )
+  .join('\n')}
+    </div>
+  </div>
+</section>`;
+}
+
 // Breadcrumb from ctx.crumbs ([{ name, href }]); last item is the current page.
 function breadcrumb(ctx) {
   const { esc, crumbs } = ctx;
@@ -130,4 +154,4 @@ ${cfg.serviceAreas.map((a) => `      <span class="neighborhood-tag">${esc(a)}</s
 </section>`;
 }
 
-module.exports = { hero, trustBar, serviceCards, coverage, finalCta, areasStrip, breadcrumb };
+module.exports = { hero, trustBar, serviceCards, coverage, finalCta, areasStrip, breadcrumb, faqSection };

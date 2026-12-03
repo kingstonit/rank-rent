@@ -231,6 +231,17 @@ function businessSchema(fill) {
 
 // One JSON-LD @graph per page: the business everywhere, plus Service,
 // BreadcrumbList and FAQPage on service pages.
+function faqPage(faqs, fill) {
+  return {
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: fill(f.q),
+      acceptedAnswer: { '@type': 'Answer', text: fill(f.a) },
+    })),
+  };
+}
+
 // Breadcrumb trail for a page: [{ name, href }], last item = the page itself.
 // Used for both the visible breadcrumb and the BreadcrumbList JSON-LD.
 function crumbsFor(page, fill) {
@@ -261,7 +272,10 @@ function buildJsonLd(page, fill, description, crumbs) {
       '@type': 'BreadcrumbList',
       itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.href, BASE_URL).href })),
     });
+    const faqs = (page.area || page.hub || {}).faqs || [];
+    if (faqs.length) graph.push(faqPage(faqs, fill));
   }
+  if (page.type === 'home' && cfg.home.faqs && cfg.home.faqs.length) graph.push(faqPage(cfg.home.faqs, fill));
   if (page.type === 'service') {
     const name = fill('{serviceTitle}');
     const url = canonicalFor(page.path);
@@ -280,16 +294,7 @@ function buildJsonLd(page, fill, description, crumbs) {
       '@type': 'BreadcrumbList',
       itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.href, BASE_URL).href })),
     });
-    if (page.service.faqs.length) {
-      graph.push({
-        '@type': 'FAQPage',
-        mainEntity: page.service.faqs.map((f) => ({
-          '@type': 'Question',
-          name: fill(f.q),
-          acceptedAnswer: { '@type': 'Answer', text: fill(f.a) },
-        })),
-      });
-    }
+    if (page.service.faqs.length) graph.push(faqPage(page.service.faqs, fill));
   }
   // JSON.stringify drops undefined keys; escape "<" so "</script>" can't break out.
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2).replace(/</g, '\\u003c');
@@ -386,8 +391,8 @@ function runContentChecks() {
   // 3. No sentence repeated across service pages (body, FAQs, intro, meta).
   const seen = new Map();
   // Service and area pages: each must say something of its own.
-  for (const b of built.filter((x) => x.page.service || x.page.area)) {
-    const s = b.page.service || b.page.area;
+  for (const b of built.filter((x) => x.page.service || x.page.area || x.page.hub)) {
+    const s = b.page.service || b.page.area || b.page.hub;
     const fill = replacer(makeTokens(b.page.tokens));
     const own = [b.bodyText, s.heroSub || s.intro, s.metaDescription, ...(s.faqs || []).flatMap((f) => [f.q, f.a])]
       .filter(Boolean).map((x) => fill(x)).join(' ');
@@ -482,10 +487,23 @@ const redirects = pages
   .map((p) => `${p.legacyPath} ${p.path} 301`);
 const pendingRedirects = [...cfg.services, ...(cfg.areaPages || []), ...(cfg.areaHub ? [cfg.areaHub] : [])]
   .filter((x) => x.legacyPath && !pages.some((p) => p.path === `/${x.slug}/`));
-if (redirects.length) {
-  fs.writeFileSync(path.join(OUT, '_redirects'), redirects.join('\n') + '\n');
-  console.log(`  ✓ _redirects: ${redirects.length} old URL(s) → new pages`);
+if (redirects.length) fs.writeFileSync(path.join(OUT, '_redirects'), redirects.join('\n') + '\n');
+
+// Every redirect must land on a page that was built, and its old path must
+// not exist as a file (Netlify serves an existing file instead of redirecting).
+{
+  const problems = [];
+  for (const line of redirects) {
+    const [from, to] = line.split(' ');
+    if (!fs.existsSync(outFile(to))) problems.push(`${from} → ${to}: target page was not built`);
+    if (fs.existsSync(path.join(OUT, from))) problems.push(`${from}: a file exists at the old path, so the redirect would never run`);
+  }
+  const strict = !!(cfg.contentRules && cfg.contentRules.linkCheck && cfg.contentRules.linkCheck.strict) && !process.argv.includes('--draft');
+  const pendingMsg = `${pendingRedirects.length} old URL(s) have no page yet, so no redirect: ${pendingRedirects.map((x) => x.legacyPath).join(', ')}`;
+  if (pendingRedirects.length && strict) problems.push(pendingMsg);
+  if (problems.length) fail(`_redirects check failed:\n  - ${problems.join('\n  - ')}`);
+  if (redirects.length) console.log(`  ✓ _redirects: ${redirects.length} old URL(s) → built pages, all resolve`);
+  if (pendingRedirects.length) console.log(`  · ${pendingMsg}`);
 }
-if (pendingRedirects.length) console.log(`  · ${pendingRedirects.length} old URL(s) get 301s once their pages are built`);
 
 console.log(`\nBuilt ${pages.length} page(s) for ${cfg.domain} → ${path.relative(ROOT, OUT)}/`);
