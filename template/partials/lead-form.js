@@ -2,9 +2,12 @@
 // If leadFormEndpoint is set, the form POSTs JSON to it. If it is empty, the
 // form shows the "please call" message instead of faking a success, so a
 // lead is never silently dropped.
-module.exports = ({ cfg, t, tel, esc, page }) => {
+// opts.selected: a damageTypes entry to pre-select (used on service pages).
+module.exports = ({ cfg, t, tel, esc, page }, opts = {}) => {
   const f = cfg.leadForm;
-  const options = f.damageTypes.map((d) => `<option>${t(d)}</option>`).join('\n            ');
+  const options = f.damageTypes
+    .map((d) => `<option${d === opts.selected ? ' selected' : ''}>${t(d)}</option>`)
+    .join('\n            ');
   return `
     <div class="form-card">
       <div class="form-card-header">

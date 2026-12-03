@@ -20,18 +20,34 @@ const configPath = path.join(ROOT, 'sites', site, 'config.json');
 if (!fs.existsSync(configPath)) fail(`No config at ${path.relative(ROOT, configPath)}`);
 
 const cfg = JSON.parse(fs.readFileSync(configPath, 'utf8'));
+// bodyHtml may be a string or an array of strings (one block per line, easier to edit).
+for (const s of cfg.services || []) {
+  if (Array.isArray(s.bodyHtml)) s.bodyHtml = s.bodyHtml.join('\n');
+}
 validateConfig(cfg);
 
 const OUT = path.join(ROOT, 'dist', site);
 const BASE_URL = `https://${cfg.domain}`;
+const BUSINESS_ID = `${BASE_URL}/#business`;
 const css = fs.readFileSync(path.join(TEMPLATE, 'styles.css'), 'utf8').trim();
 const layout = require(path.join(TEMPLATE, 'partials', 'layout.js'));
 
 // ── Pages to build ─────────────────────────────────────────────
-// Built page by page: only the homepage is registered for now.
-// service / about / reviews / service-area / contact / privacy get added
-// here once each template is approved.
+// Built page by page. A service page is built once its bodyHtml is written;
+// about / reviews / service-area / contact / privacy get added here once
+// each template is approved.
 const pages = [{ type: 'home', template: 'home', path: '/' }];
+const skipped = [];
+for (const s of cfg.services) {
+  if (!s.bodyHtml) { skipped.push(s.slug); continue; }
+  pages.push({
+    type: 'service',
+    template: 'service',
+    path: `/${s.slug}/`,
+    service: s,
+    tokens: { serviceTitle: s.headline || s.title },
+  });
+}
 
 // ── Helpers ────────────────────────────────────────────────────
 function fail(msg) {
@@ -47,6 +63,10 @@ function esc(s) {
     .replace(/"/g, '&quot;');
 }
 
+function stripTags(s) {
+  return String(s ?? '').replace(/<[^>]*>/g, '');
+}
+
 function validateConfig(c) {
   const required = ['domain', 'businessName', 'niche', 'city', 'state', 'phone', 'phoneHref', 'responseTimePromise'];
   const missing = required.filter((k) => !c[k]);
@@ -59,6 +79,10 @@ function validateConfig(c) {
     if (!/^[a-z0-9-]+$/.test(s.slug || '')) fail(`service slug "${s.slug}" must be lowercase letters, digits and dashes`);
     if (slugs.has(s.slug)) fail(`duplicate service slug "${s.slug}"`);
     slugs.add(s.slug);
+    if (!Array.isArray(s.faqs)) fail(`service "${s.slug}": faqs must be an array`);
+    if (s.formDamageType && !c.leadForm.damageTypes.includes(s.formDamageType)) {
+      fail(`service "${s.slug}": formDamageType "${s.formDamageType}" is not in leadForm.damageTypes`);
+    }
   }
   if (/555-01\d\d/.test(c.phone)) console.warn(`⚠ Using placeholder phone ${c.phone}. Swap in the CallRail number before launch.`);
   if (!c.leadFormEndpoint) console.warn('⚠ leadFormEndpoint is empty. The form will tell visitors to call instead of submitting.');
@@ -71,6 +95,7 @@ function makeTokens(extra = {}) {
     city: cfg.city,
     state: cfg.state,
     phone: cfg.phone,
+    phoneHref: cfg.phoneHref,
     businessName: cfg.businessName,
     niche: cfg.niche,
     domain: cfg.domain,
@@ -83,7 +108,7 @@ function makeTokens(extra = {}) {
 function replacer(tokens) {
   return (s) =>
     String(s ?? '').replace(/\{([a-zA-Z]+)\}/g, (m, name) => {
-      if (!(name in tokens)) fail(`Unknown token ${m} in config text: "${s}"`);
+      if (!(name in tokens)) fail(`Unknown token ${m} in config text: "${String(s).slice(0, 80)}"`);
       return tokens[name];
     });
 }
@@ -92,11 +117,11 @@ function canonicalFor(p) {
   return BASE_URL + p;
 }
 
-function buildJsonLd(fill) {
+function businessSchema(fill) {
   const s = cfg.seo.schema || {};
-  const data = {
-    '@context': 'https://schema.org',
+  return {
     '@type': s.type || 'LocalBusiness',
+    '@id': BUSINESS_ID,
     name: fill(s.name || '{businessName}'),
     url: BASE_URL + '/',
     telephone: cfg.phoneHref,
@@ -117,8 +142,45 @@ function buildJsonLd(fill) {
         : undefined,
     areaServed: [cfg.city, ...cfg.serviceAreas].map((name) => ({ '@type': 'Place', name })),
   };
+}
+
+// One JSON-LD @graph per page: the business everywhere, plus Service,
+// BreadcrumbList and FAQPage on service pages.
+function buildJsonLd(page, fill, description) {
+  const graph = [businessSchema(fill)];
+  if (page.type === 'service') {
+    const name = fill('{serviceTitle}');
+    const url = canonicalFor(page.path);
+    graph.push({
+      '@type': 'Service',
+      '@id': `${url}#service`,
+      name: `${name} in ${cfg.city}, ${cfg.state}`,
+      serviceType: name,
+      description: stripTags(description),
+      url,
+      provider: { '@id': BUSINESS_ID },
+      areaServed: { '@type': 'City', name: `${cfg.city}, ${cfg.state}` },
+    });
+    graph.push({
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: BASE_URL + '/' },
+        { '@type': 'ListItem', position: 2, name, item: url },
+      ],
+    });
+    if (page.service.faqs.length) {
+      graph.push({
+        '@type': 'FAQPage',
+        mainEntity: page.service.faqs.map((f) => ({
+          '@type': 'Question',
+          name: fill(f.q),
+          acceptedAnswer: { '@type': 'Answer', text: fill(f.a) },
+        })),
+      });
+    }
+  }
   // JSON.stringify drops undefined keys; escape "<" so "</script>" can't break out.
-  return JSON.stringify(data, null, 2).replace(/</g, '\\u003c');
+  return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2).replace(/</g, '\\u003c');
 }
 
 function outFile(p) {
@@ -133,6 +195,7 @@ function checkPage(html, p) {
   if (!/<style>[\s\S]+<\/style>/.test(html)) problems.push('has no inline <style>');
   const leftover = html.replace(/<style>[\s\S]*?<\/style>|<script[\s\S]*?<\/script>/g, '').match(/\{[a-zA-Z]+\}/);
   if (leftover) problems.push(`unreplaced token ${leftover[0]}`);
+  if ((html.match(/<h1[\s>]/g) || []).length !== 1) problems.push('must have exactly one <h1>');
   if (problems.length) fail(`${p}: ${problems.join('; ')}`);
 }
 
@@ -142,34 +205,37 @@ fs.mkdirSync(OUT, { recursive: true });
 
 const year = new Date().getFullYear();
 const tel = `tel:${cfg.phoneHref}`;
-const baseFill = replacer(makeTokens());
-const jsonLd = buildJsonLd(baseFill);
 
 for (const page of pages) {
-  const tokens = makeTokens(page.tokens || {});
-  const fill = replacer(tokens);
+  const fill = replacer(makeTokens(page.tokens || {}));
+  const pattern = cfg.seo.pages[page.type] || {};
+  const s = page.service || {};
+  const title = fill(s.seoTitle || pattern.title);
+  const description = fill(s.metaDescription || pattern.description);
+  if (!title || !description) fail(`${page.path}: needs an SEO title and description (seo.pages.${page.type})`);
   const ctx = {
     cfg,
     page,
+    service: page.service,
     css,
-    jsonLd,
+    jsonLd: buildJsonLd(page, fill, description),
     tel,
     year,
     esc,
     raw: fill, // token-replaced, NOT escaped: only for config fields named *Html
-    t: (s) => esc(fill(s)), // token-replaced and escaped: default for text
+    t: (str) => esc(fill(str)), // token-replaced and escaped: default for text
     canonical: canonicalFor(page.path),
   };
-  const seo = cfg.seo.pages[page.type] || {};
-  if (!seo.title || !seo.description) fail(`seo.pages.${page.type} needs title and description`);
   const body = require(path.join(TEMPLATE, 'pages', `${page.template}.js`))(ctx);
-  const html = layout(ctx, { title: ctx.t(seo.title), description: ctx.t(seo.description), body });
+  const html = layout(ctx, { title: esc(title), description: esc(description), body });
   checkPage(html, page.path);
   const file = outFile(page.path);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
-  console.log(`  ✓ ${page.path.padEnd(28)} → ${path.relative(ROOT, file)}`);
+  const warn = title.length > 65 ? `  ⚠ title ${title.length} chars` : '';
+  console.log(`  ✓ ${page.path.padEnd(28)} → ${path.relative(ROOT, file)}${warn}`);
 }
+if (skipped.length) console.log(`  · not built yet (no bodyHtml): ${skipped.join(', ')}`);
 
 // Fonts (self-hosted; referenced by @font-face in the inline CSS)
 fs.cpSync(path.join(TEMPLATE, 'fonts'), path.join(OUT, 'fonts'), { recursive: true });

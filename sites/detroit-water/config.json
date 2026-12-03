@@ -37,9 +37,60 @@
       "slug": "flooded-basement",
       "icon": "🏚️",
       "title": "Flooded Basement",
+      "headline": "Flooded Basement Cleanup",
       "shortDesc": "{city} basements flood — especially after heavy rains or sump pump failure. We remove water, dry the structure, and prevent mold.",
-      "bodyHtml": "",
-      "faqs": []
+      "heroSub": "Every hour water sits in your basement, it soaks deeper into drywall, framing and flooring. We pump it out, dry it out and stop mold before it starts — 24/7 across {city}.",
+      "metaDescription": "Flooded basement in {city}? 24/7 water extraction, drying and cleanup. We respond within {responseTime}. Call {phone} now.",
+      "formDamageType": "Flooded basement",
+      "bodyHtml": [
+        "<h2>Water in Your Basement? Do This Right Now</h2>",
+        "<div class='callout'><ol>",
+        "<li><strong>Stay out if the water is near power.</strong> If water is touching outlets, extension cords, the furnace or the water heater, don't wade in. Only shut off power at the breaker if you can reach the panel from a dry spot.</li>",
+        "<li><strong>Stop the water if it's safe to.</strong> For a burst or leaking pipe, close the main water shutoff — usually where the water line comes through the basement wall.</li>",
+        "<li><strong>Take photos and video before you move anything.</strong> Your insurer will want to see the water level and the damage.</li>",
+        "<li><strong>Get valuables off the floor.</strong> Lift boxes, electronics and furniture onto something dry if you can do it safely.</li>",
+        "<li><strong>Call <a href='tel:{phoneHref}'>{phone}</a>.</strong> We respond within {responseMinutes} minutes, 24/7.</li>",
+        "</ol></div>",
+
+        "<h2>Why {city} Basements Flood</h2>",
+        "<p>Basement flooding is one of the most common water damage calls in {city}. Much of the area's housing is older, with basements built long before modern waterproofing, and many neighborhoods drain into a combined sewer system that can back up through floor drains during heavy summer storms.</p>",
+        "<p>The causes we see most often:</p>",
+        "<ul>",
+        "<li><strong>Heavy rain</strong> overwhelming the sewers and pushing water up through floor drains</li>",
+        "<li><strong>Sump pump failure</strong> — often during a power outage, exactly when you need it most</li>",
+        "<li><strong>Burst or leaking pipes</strong>, especially after a hard freeze</li>",
+        "<li><strong>Foundation cracks and seepage</strong> from saturated soil pressing against basement walls</li>",
+        "<li><strong>Clogged gutters, downspouts and window wells</strong> sending roof water straight to the foundation</li>",
+        "<li><strong>Water heater or washing machine failure</strong></li>",
+        "</ul>",
+
+        "<h2>How We Clean Up a Flooded Basement</h2>",
+        "<ol>",
+        "<li><strong>Water extraction.</strong> Pumps and truck-mounted extractors remove standing water fast. More on <a href='/emergency-water-removal/'>emergency water removal</a>.</li>",
+        "<li><strong>Moisture mapping.</strong> We measure moisture in walls, floors and framing to find where water has wicked — including places you can't see.</li>",
+        "<li><strong>Removing what can't be saved.</strong> Soaked carpet pad, and drywall and insulation below the waterline, usually have to go. We explain what's coming out and why before we start.</li>",
+        "<li><strong>Cleaning and sanitizing.</strong> Floodwater is rarely clean. Affected surfaces are cleaned and treated to cut odor and bacteria.</li>",
+        "<li><strong>Structural drying.</strong> Commercial dehumidifiers and air movers dry the space, and we take readings every day until materials are back to normal. More on <a href='/structural-drying/'>structural drying</a>.</li>",
+        "<li><strong>Documentation for your insurer.</strong> Photos, moisture readings and a scope of work for your claim.</li>",
+        "</ol>",
+
+        "<h2>Sewage in the Water Changes Everything</h2>",
+        "<p>If the water came up through a floor drain or toilet, or it smells like sewage, treat it as contaminated. Don't try to clean it up yourself: sewage carries bacteria and viruses, and porous materials it touched usually have to be removed. Read more about <a href='/sewage-backup-cleanup/'>sewage backup cleanup</a>.</p>",
+
+        "<h2>Mold Can Start in 24–48 Hours</h2>",
+        "<p>A basement that isn't dried properly becomes a mold problem. Mold can begin growing within 24 to 48 hours, often behind drywall and under flooring where you won't see it until you smell it. Fast extraction and thorough drying are the best prevention. If it has already started, see <a href='/mold-remediation/'>mold remediation</a>.</p>",
+
+        "<h2>Will Insurance Cover My Flooded Basement?</h2>",
+        "<p>It depends on what caused the water and what your policy says. Standard homeowners policies often cover sudden water from inside the home, like a burst pipe, but frequently exclude groundwater flooding — and sewer or drain backup usually needs a separate endorsement. We document the damage thoroughly and work directly with your insurance company, so you know where you stand early.</p>"
+      ],
+      "faqs": [
+        { "q": "How fast can you get to my flooded basement?", "a": "We respond within {responseMinutes} minutes, 24 hours a day, 7 days a week, across {city} and the surrounding area. Call {phone} and a team is dispatched right away." },
+        { "q": "Is it safe to go into my flooded basement?", "a": "Not if the water is near outlets, cords, the furnace or the water heater, or if you smell gas or sewage. Stay out and call for help. If your electrical panel is in the basement and you can't reach it from a dry spot, leave the power alone." },
+        { "q": "How long does it take to dry a flooded basement?", "a": "Usually a few days — commonly 3 to 5 — depending on how much water there was, how long it sat and what materials got wet. We take moisture readings daily and only remove equipment once everything is dry." },
+        { "q": "Can I clean it up myself with a shop vac and fans?", "a": "A shop vac can handle a small amount of clean water. But fans alone won't dry water that has soaked into drywall, framing and concrete, and trapped moisture is what leads to mold. If there's more than a little water, or any chance it's sewage, get it professionally extracted and dried." },
+        { "q": "Does homeowners insurance cover a flooded basement?", "a": "Often, but it depends on the cause and your policy. Sudden internal leaks such as burst pipes are commonly covered; groundwater flooding and sewer backup often aren't unless you have the right endorsement. We work directly with your insurer and document everything for the claim." },
+        { "q": "Why does my basement still smell musty after the water is gone?", "a": "That smell usually means moisture is still trapped in materials and mold or bacteria have started to grow. Looking dry isn't the same as being dry — a moisture check will tell you whether water is still in the walls or floor." }
+      ]
     },
     {
       "slug": "burst-pipe-damage",
@@ -152,6 +203,21 @@
       "text": "Every hour of delay increases damage and mold risk. Call now for immediate dispatch — our team is ready.",
       "buttonText": "Or Request a Callback →"
     }
+  },
+
+  "servicePage": {
+    "breadcrumbHome": "Home",
+    "defaultH1Html": "{serviceTitle}<br/><span>in {city}</span>",
+    "sidebar": {
+      "title": "Need Help Right Now?",
+      "text": "Call now and a team is dispatched immediately. We respond within {responseMinutes} minutes, 24/7.",
+      "buttonText": "☎ Call Now",
+      "note": "Free assessment · We work with your insurance"
+    },
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "{serviceTitle}<br/>Questions, Answered.",
+    "otherLabel": "Other Services",
+    "otherTitleHtml": "More Ways We Help<br/>{city} Homeowners."
   },
 
   "leadForm": {

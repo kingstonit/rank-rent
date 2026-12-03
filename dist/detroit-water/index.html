@@ -670,106 +670,291 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
 @media (max-width: 768px) {
   footer { padding-bottom: 120px; }
 }
+
+/* ── SERVICE PAGE (new; built from the reference's tokens) ── */
+.breadcrumb {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 14px;
+}
+.breadcrumb a { color: rgba(255,255,255,0.8); text-decoration: none; }
+.breadcrumb a:hover { color: var(--white); }
+.breadcrumb .sep { margin: 0 6px; }
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 48px;
+  align-items: start;
+}
+
+.prose { max-width: 700px; }
+.prose h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 32px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--navy);
+  line-height: 1.1;
+  margin: 40px 0 14px;
+}
+.prose h2:first-child { margin-top: 0; }
+.prose h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 22px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin: 24px 0 10px;
+}
+.prose p { color: var(--text-mid); line-height: 1.7; margin-bottom: 16px; }
+.prose strong { color: var(--text-dark); font-weight: 600; }
+.prose a { color: var(--red); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid rgba(212,43,43,0.3); }
+.prose a:hover { border-bottom-color: var(--red); }
+.prose ul { list-style: none; margin: 0 0 18px; }
+.prose ul li {
+  position: relative;
+  padding-left: 32px;
+  margin-bottom: 10px;
+  color: var(--text-mid);
+  line-height: 1.6;
+}
+.prose ul li::before {
+  content: '✓';
+  position: absolute;
+  left: 0; top: 2px;
+  width: 20px; height: 20px;
+  background: var(--green);
+  color: var(--white);
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.prose ol { list-style: none; counter-reset: step; margin: 0 0 18px; }
+.prose ol li {
+  position: relative;
+  counter-increment: step;
+  padding-left: 46px;
+  margin-bottom: 14px;
+  min-height: 32px;
+  color: var(--text-mid);
+  line-height: 1.6;
+}
+.prose ol li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0; top: 0;
+  width: 32px; height: 32px;
+  background: var(--red);
+  color: var(--white);
+  border-radius: 50%;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 18px;
+  font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.prose .callout {
+  background: var(--off-white);
+  border-left: 4px solid var(--red);
+  border-radius: 8px;
+  padding: 24px 24px 10px;
+  margin-bottom: 18px;
+}
+
+.sidebar { position: sticky; top: 100px; }
+.sidebar-card {
+  background: var(--navy);
+  border-radius: 8px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 8px 40px rgba(10,22,40,0.25);
+  border-top: 4px solid var(--red);
+}
+.sidebar-card h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 26px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+.sidebar-card p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 18px;
+}
+.sidebar-phone {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 36px;
+  font-weight: 900;
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: 1px;
+  line-height: 1;
+  margin-bottom: 18px;
+}
+.sidebar-card .cta-btn-large {
+  display: block;
+  font-size: 19px;
+  padding: 14px 16px;
+}
+.sidebar-note {
+  font-size: 12px !important;
+  color: rgba(255,255,255,0.55) !important;
+  margin: 14px 0 0 !important;
+}
+
+.faq-section { background: var(--off-white); }
+.faq-list { max-width: 800px; margin-top: 32px; }
+.faq-item {
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.faq-item[open] { border-color: var(--red); }
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 18px 56px 18px 22px;
+  position: relative;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+';
+  position: absolute;
+  right: 20px; top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--red);
+  line-height: 1;
+}
+.faq-item[open] summary::after { content: '−'; }
+.faq-answer {
+  padding: 0 22px 20px;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .content-grid { grid-template-columns: 1fr; gap: 36px; }
+  .sidebar { position: static; }
+  .prose h2 { font-size: 27px; }
+}
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Detroit Water Damage Restoration",
-  "url": "https://waterdamagerestorationdetroit.com/",
-  "telephone": "+13135550199",
-  "description": "24/7 emergency water damage restoration in Detroit, MI.",
-  "openingHours": "Mo-Su 00:00-23:59",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Detroit",
-    "addressRegion": "MI",
-    "addressCountry": "US"
-  },
-  "areaServed": [
+  "@graph": [
     {
-      "@type": "Place",
-      "name": "Detroit"
-    },
-    {
-      "@type": "Place",
-      "name": "Downtown Detroit"
-    },
-    {
-      "@type": "Place",
-      "name": "Midtown"
-    },
-    {
-      "@type": "Place",
-      "name": "Corktown"
-    },
-    {
-      "@type": "Place",
-      "name": "Rivertown"
-    },
-    {
-      "@type": "Place",
-      "name": "East English Village"
-    },
-    {
-      "@type": "Place",
-      "name": "Rosedale Park"
-    },
-    {
-      "@type": "Place",
-      "name": "Sherwood Forest"
-    },
-    {
-      "@type": "Place",
-      "name": "Palmer Woods"
-    },
-    {
-      "@type": "Place",
-      "name": "Indian Village"
-    },
-    {
-      "@type": "Place",
-      "name": "Mexicantown"
-    },
-    {
-      "@type": "Place",
-      "name": "Dearborn"
-    },
-    {
-      "@type": "Place",
-      "name": "Hamtramck"
-    },
-    {
-      "@type": "Place",
-      "name": "Ferndale"
-    },
-    {
-      "@type": "Place",
-      "name": "Royal Oak"
-    },
-    {
-      "@type": "Place",
-      "name": "Warren"
-    },
-    {
-      "@type": "Place",
-      "name": "Grosse Pointe"
-    },
-    {
-      "@type": "Place",
-      "name": "Livonia"
-    },
-    {
-      "@type": "Place",
-      "name": "Westland"
-    },
-    {
-      "@type": "Place",
-      "name": "Lincoln Park"
-    },
-    {
-      "@type": "Place",
-      "name": "Southgate"
+      "@type": "LocalBusiness",
+      "@id": "https://waterdamagerestorationdetroit.com/#business",
+      "name": "Detroit Water Damage Restoration",
+      "url": "https://waterdamagerestorationdetroit.com/",
+      "telephone": "+13135550199",
+      "description": "24/7 emergency water damage restoration in Detroit, MI.",
+      "openingHours": "Mo-Su 00:00-23:59",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Detroit",
+        "addressRegion": "MI",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Detroit"
+        },
+        {
+          "@type": "Place",
+          "name": "Downtown Detroit"
+        },
+        {
+          "@type": "Place",
+          "name": "Midtown"
+        },
+        {
+          "@type": "Place",
+          "name": "Corktown"
+        },
+        {
+          "@type": "Place",
+          "name": "Rivertown"
+        },
+        {
+          "@type": "Place",
+          "name": "East English Village"
+        },
+        {
+          "@type": "Place",
+          "name": "Rosedale Park"
+        },
+        {
+          "@type": "Place",
+          "name": "Sherwood Forest"
+        },
+        {
+          "@type": "Place",
+          "name": "Palmer Woods"
+        },
+        {
+          "@type": "Place",
+          "name": "Indian Village"
+        },
+        {
+          "@type": "Place",
+          "name": "Mexicantown"
+        },
+        {
+          "@type": "Place",
+          "name": "Dearborn"
+        },
+        {
+          "@type": "Place",
+          "name": "Hamtramck"
+        },
+        {
+          "@type": "Place",
+          "name": "Ferndale"
+        },
+        {
+          "@type": "Place",
+          "name": "Royal Oak"
+        },
+        {
+          "@type": "Place",
+          "name": "Warren"
+        },
+        {
+          "@type": "Place",
+          "name": "Grosse Pointe"
+        },
+        {
+          "@type": "Place",
+          "name": "Livonia"
+        },
+        {
+          "@type": "Place",
+          "name": "Westland"
+        },
+        {
+          "@type": "Place",
+          "name": "Lincoln Park"
+        },
+        {
+          "@type": "Place",
+          "name": "Southgate"
+        }
+      ]
     }
   ]
 }
