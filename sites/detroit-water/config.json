@@ -1,0 +1,209 @@
+{
+  "_comment": "Copy strings may use tokens: {city} {state} {phone} {businessName} {responseTime} {responseMinutes}. Empty arrays/strings hide their section.",
+
+  "domain": "waterdamagerestorationdetroit.com",
+  "businessName": "Detroit Water Damage Restoration",
+  "niche": "Water Damage Restoration",
+  "city": "Detroit",
+  "state": "MI",
+  "phone": "(313) 555-0199",
+  "phoneHref": "+13135550199",
+  "responseTimePromise": "60 minutes",
+  "leadFormEndpoint": "",
+
+  "brand": {
+    "logoMain": "{city} Water Damage",
+    "logoSub": "Restoration Specialists",
+    "footerName": "{city} Water Damage Restoration Specialists"
+  },
+
+  "serviceAreas": [
+    "Downtown Detroit", "Midtown", "Corktown", "Rivertown", "East English Village",
+    "Rosedale Park", "Sherwood Forest", "Palmer Woods", "Indian Village", "Mexicantown",
+    "Dearborn", "Hamtramck", "Ferndale", "Royal Oak", "Warren",
+    "Grosse Pointe", "Livonia", "Westland", "Lincoln Park", "Southgate"
+  ],
+
+  "services": [
+    {
+      "slug": "emergency-water-removal",
+      "icon": "🌊",
+      "title": "Emergency Water Extraction",
+      "shortDesc": "Industrial pumps and truck-mounted extractors remove standing water fast. Every minute matters — we move immediately.",
+      "bodyHtml": "",
+      "faqs": []
+    },
+    {
+      "slug": "flooded-basement",
+      "icon": "🏚️",
+      "title": "Flooded Basement",
+      "shortDesc": "{city} basements flood — especially after heavy rains or sump pump failure. We remove water, dry the structure, and prevent mold.",
+      "bodyHtml": "",
+      "faqs": []
+    },
+    {
+      "slug": "burst-pipe-damage",
+      "icon": "💧",
+      "title": "Burst Pipe Damage",
+      "shortDesc": "A burst pipe can dump hundreds of gallons before you find the shutoff. We respond fast to minimize structural damage and warping.",
+      "bodyHtml": "",
+      "faqs": []
+    },
+    {
+      "slug": "sewage-backup-cleanup",
+      "icon": "🚽",
+      "title": "Sewage Backup Cleanup",
+      "shortDesc": "Sewage requires strict biohazard protocols. We safely extract, sanitize, and restore — protecting your family's health.",
+      "bodyHtml": "",
+      "faqs": []
+    },
+    {
+      "slug": "mold-remediation",
+      "icon": "🔬",
+      "title": "Mold Remediation",
+      "shortDesc": "Mold can begin growing within 24–48 hours of water exposure. We test, contain, and remove it — with proper containment protocols.",
+      "bodyHtml": "",
+      "faqs": []
+    },
+    {
+      "slug": "structural-drying",
+      "icon": "🌬️",
+      "title": "Structural Drying",
+      "shortDesc": "Industrial dehumidifiers and air movers dry walls, floors, and framing. We monitor moisture levels daily until the job is done.",
+      "bodyHtml": "",
+      "faqs": []
+    }
+  ],
+
+  "reviews": [],
+  "reviewSummary": { "rating": "", "count": "" },
+  "team": [],
+  "certifications": [],
+
+  "home": {
+    "topbarText": "⚡ Emergency Water Damage? We Respond in {responseMinutes} Minutes or Less —",
+    "topbarLinkText": "Call {phone} Now",
+    "phoneLabel": "Available 24/7 — We Answer Every Call",
+    "heroBadge": "Responding Now in {city}",
+    "heroHeadlineHtml": "Water Damage?<br/><span>We're There</span><br/>in {responseMinutes} Min.",
+    "heroSub": "{city}'s fastest emergency water damage restoration. One call stops the clock on damage — 24 hours a day, 7 days a week, including holidays.",
+    "heroFeatures": [
+      "Response within {responseMinutes} minutes, 24/7",
+      "Free damage assessment, no obligation",
+      "We work directly with your insurance",
+      "Industrial drying equipment on every truck"
+    ],
+    "heroCta": "☎ Call Now — Free Assessment",
+
+    "trustItems": [
+      { "icon": "⚡", "label": "{responseMinutes}-Minute Response" },
+      { "icon": "🕐", "label": "Available 24/7" },
+      { "icon": "📋", "label": "Insurance Billing Handled" },
+      { "icon": "🔍", "label": "Free Damage Assessment" },
+      { "icon": "🚐", "label": "Fleet of Equipped Trucks" }
+    ],
+
+    "why": {
+      "label": "Why Choose Us",
+      "titleHtml": "Speed Saves Your Home.<br/>We Don't Waste a Minute.",
+      "sub": "Every hour of delay means more damage, more mold risk, and higher repair costs. Our systems are built for one thing: getting to you fast.",
+      "cards": [
+        { "icon": "⚡", "number": "{responseMinutes}", "label": "Minute Response", "desc": "Technician on-site within {responseTime} of your call — any time of day or night." },
+        { "icon": "🕐", "number": "24/7", "label": "Always Available", "desc": "Disasters don't follow business hours. Neither do we. Real humans answer every call." },
+        { "icon": "🔍", "number": "Free", "label": "Damage Assessment", "desc": "We inspect, explain exactly what's needed, and document everything — no obligation." },
+        { "icon": "📄", "number": "100%", "label": "Insurance Claims", "desc": "We handle the paperwork and billing directly with your insurer. You focus on your family." }
+      ]
+    },
+
+    "services": {
+      "label": "Our Services",
+      "titleHtml": "Every Water Damage<br/>Situation, Handled.",
+      "sub": "From emergency extraction to full structural drying — the right crew and equipment for every job.",
+      "linkText": "Call Now →"
+    },
+
+    "process": {
+      "label": "How It Works",
+      "title": "One Call. We Handle Everything.",
+      "sub": "From your first call to a fully restored home — here's exactly what happens.",
+      "steps": [
+        { "title": "You Call", "desc": "Follow the voice prompts until you are connected to the right person to tell about the situation." },
+        { "title": "We Dispatch", "desc": "A team with fully equipped trucks is dispatched to your location asap." },
+        { "title": "Free Assessment", "desc": "We assess the damage, explain exactly what's needed, and document everything for your insurance claim." },
+        { "title": "Extraction & Dry", "desc": "Water removed, industrial drying equipment deployed. We monitor and report daily progress." },
+        { "title": "Fully Restored", "desc": "Your home is back to pre-loss condition. We handle insurance billing so you don't have to." }
+      ]
+    },
+
+    "reviewsSection": {
+      "label": "Real {city} Homeowners",
+      "titleHtml": "They Called at 2am.<br/>We Were There by 3.",
+      "sub": ""
+    },
+
+    "coverage": {
+      "label": "Service Area",
+      "titleHtml": "Serving All of {city}<br/>and Surrounding Areas",
+      "sub": "Based in {city}, we serve the metro area and can reach most locations within our {responseMinutes}-minute response window."
+    },
+
+    "finalCta": {
+      "titleHtml": "Water Damage Won't Wait.<br/>Neither Should You.",
+      "text": "Every hour of delay increases damage and mold risk. Call now for immediate dispatch — our team is ready.",
+      "buttonText": "Or Request a Callback →"
+    }
+  },
+
+  "leadForm": {
+    "title": "Get Help Within {responseMinutes} Minutes",
+    "subtitle": "Fill out the form — we'll call you back immediately",
+    "namePlaceholder": "John Smith",
+    "phonePlaceholder": "(313) 555-0000",
+    "addressPlaceholder": "{city} address or zip code",
+    "damageTypes": [
+      "Flooded basement", "Burst pipe", "Sewage backup", "Roof leak / ceiling damage",
+      "Appliance overflow", "Storm damage", "Mold remediation", "Other"
+    ],
+    "notesPlaceholder": "Describe the situation briefly...",
+    "submitText": "⚡ Get Help Now — It's Free",
+    "note": "🔒 Your info is private. No spam, ever.",
+    "successText": "✅ We received your request! Expect a call within 5 minutes.",
+    "errorText": "Sorry, we couldn't send your request. Please call us now:"
+  },
+
+  "footer": {
+    "serviceLine": "Serving {city}, {state} and surrounding communities",
+    "disclaimers": [
+      "This site is a free service to assist homeowners in connecting with local service contractors. All contractors are independent and this site does not warrant or guarantee any work performed.",
+      "It is the responsibility of the homeowner to verify that the hired contractor furnishes the necessary license and insurance required for the work being performed. All persons depicted in a photo or video are actors or models and not contractors listed on this site."
+    ]
+  },
+
+  "seo": {
+    "pages": {
+      "home": {
+        "title": "{niche} {city} | 24/7 Emergency Service | {phone}",
+        "description": "{city}'s fastest water damage restoration. We respond in {responseTime} or less — 24/7. Flooded basement, burst pipe, sewage cleanup. Call now for immediate help."
+      },
+      "service": {
+        "title": "{serviceTitle} {city}, {state} | 24/7 | {phone}",
+        "description": "{serviceTitle} in {city}. On-site in {responseTime} or less, 24/7. Call {phone} for immediate help."
+      },
+      "about":        { "title": "About Us | {businessName}", "description": "" },
+      "reviews":      { "title": "Reviews | {businessName}", "description": "" },
+      "service-area": { "title": "Service Area | {niche} {city}, {state}", "description": "" },
+      "contact":      { "title": "Contact | {businessName} | {phone}", "description": "" },
+      "privacy":      { "title": "Privacy Policy | {businessName}", "description": "" }
+    },
+    "schema": {
+      "type": "LocalBusiness",
+      "name": "{businessName}",
+      "description": "24/7 emergency water damage restoration in {city}, {state}.",
+      "priceRange": "",
+      "openingHours": "Mo-Su 00:00-23:59",
+      "streetAddress": "",
+      "postalCode": "",
+      "geo": { "latitude": "", "longitude": "" }
+    }
+  }
+}
