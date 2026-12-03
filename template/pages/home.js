@@ -75,7 +75,8 @@ ${whyCards}
     <p class="section-sub">${t(h.services.sub)}</p>
     <div class="services-grid${h.services.columns === 4 ? ' services-grid--4' : ''}">
 ${serviceCards(ctx, cfg.services.some((s) => 'showOnHome' in s) ? cfg.services.filter((s) => s.showOnHome) : cfg.services)}
-    </div>
+    </div>${h.services.allLinkText && h.services.allHref ? `
+    <p class="section-sub"><a class="service-link" href="${esc(h.services.allHref)}">${t(h.services.allLinkText)}</a></p>` : ''}
   </div>
 </section>
 

@@ -1,0 +1,530 @@
+{
+  "_comment": "houstonsidingcompany.net. No Wayback history, so no legacy paths or redirects; planned from scratch. Tokens: {city} {state} {phone} {phoneHref} {businessName} {niche} {town} {county}.",
+
+  "_status": {
+    "operator": null,
+    "beforeLaunch": [
+      "Confirm the services the operator offers (wood siding, termite-damage repair and soffit/fascia especially). Delete the rest.",
+      "Confirm the operator covers all eight towns. Delete town pages outside the territory.",
+      "Replace the placeholder phone with the tracking number and set leadFormEndpoint."
+    ]
+  },
+
+  "domain": "houstonsidingcompany.net",
+  "businessName": "Houston Siding Company",
+  "niche": "Siding Installation & Repair",
+  "city": "Houston",
+  "state": "TX",
+  "phone": "(713) 555-0199",
+  "phoneHref": "+17135550199",
+  "responseTimePromise": "",
+  "leadFormEndpoint": "",
+  "noindex": false,
+
+  "_themeNote": "Deep slate-teal brand with a teal accent (buttons, header) and warm sand highlights. White text on all brand and accent colors passes WCAG AA.",
+  "theme": {
+    "brandDark": "#102a2d",
+    "brandMid": "#173a3e",
+    "brandEnd": "#21504f",
+    "brandShadow": "rgba(16,42,45,0.25)",
+    "accent": "#0f766e",
+    "accentDark": "#115e59",
+    "accentLight": "#f2cf98",
+    "accentGlow": "rgba(15,118,110,0.45)",
+    "accentSoft": "rgba(15,118,110,0.3)",
+    "highlight": "#e3b778",
+    "offWhite": "#f6f3ee",
+    "border": "#e2ddd5"
+  },
+
+  "brand": {
+    "logoMain": "Houston Siding Company",
+    "logoSub": "Siding · Soffit · Fascia",
+    "footerName": "{businessName}"
+  },
+
+  "topBar": { "enabled": false, "text": "", "linkText": "" },
+  "header": { "phoneLabel": "Free Siding Estimates" },
+  "mobileCta": { "text": "📞 Free Siding Estimate — {phone}" },
+
+  "serviceAreas": ["Houston", "Katy", "Sugar Land", "The Woodlands", "Pearland", "Cypress", "Spring", "League City"],
+
+  "_servicesNote": "Every service sits under the /services/ hub (parent), which sets breadcrumbs and the hub's service grid; URLs stay at the root as briefed.",
+  "services": [
+    {
+      "slug": "services",
+      "icon": "🏠",
+      "title": "Siding Services",
+      "headline": "Siding Services",
+      "seoName": "Siding Services",
+      "shortDesc": "Installation, replacement and repair of vinyl, fiber cement and wood siding, plus soffit and fascia.",
+      "heroSub": "New siding, full replacements and repairs in vinyl, fiber cement and wood, plus the soffit and fascia that finish the job. Built for Gulf Coast heat, humidity and storms.",
+      "metaDescription": "Siding services in {city}: installation, replacement and repair of vinyl, fiber cement and wood siding, plus soffit and fascia. Free estimates: {phone}.",
+      "formServiceType": "Not sure yet",
+      "related": [],
+      "faqs": [
+        { "q": "Which siding material is best for Houston?", "a": "There isn't a single answer. Fiber cement resists rot, termites and fire and holds paint well. Vinyl is affordable and needs almost no upkeep. Wood offers a classic look but needs the most maintenance in a humid climate. We'll go through the trade-offs for your home during the free estimate." },
+        { "q": "Do you only do whole-house siding jobs?", "a": "No. We handle complete installations and replacements, and also smaller jobs such as replacing storm-damaged panels, repairing rotted boards around a window or redoing the soffit and fascia." },
+        { "q": "Is the estimate really free?", "a": "Yes. We inspect your siding, talk through the options and give you a written estimate at no charge and with no obligation." },
+        { "q": "Can you match my existing siding for a repair?", "a": "Often, yes, especially with common vinyl profiles and paintable fiber cement or wood. Older or discontinued vinyl colors can be harder to match; we'll show you the closest options and suggest where a repair will blend in best." },
+        { "q": "Does new siding help with heat?", "a": "Siding on its own isn't a major insulator, but a replacement is the right moment to add insulated siding or a foam underlayment, seal air leaks and install a proper weather barrier, all of which help the house stay cooler and drier." }
+      ]
+    },
+    {
+      "slug": "siding-installation",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🔨",
+      "title": "Siding Installation",
+      "seoName": "Siding Installation",
+      "shortDesc": "New siding for new builds, additions and homes changing materials, installed over a proper weather barrier.",
+      "heroSub": "New siding for additions, new construction and homes switching materials, installed over a correctly lapped weather barrier with careful flashing at every window, door and roofline.",
+      "metaDescription": "Siding installation in {city}, {state}: vinyl, fiber cement and wood siding for new builds, additions and upgrades. Call {phone} to plan your project.",
+      "formServiceType": "New siding installation",
+      "related": ["siding-replacement", "fiber-cement-siding", "soffit-and-fascia"],
+      "faqs": [
+        { "q": "What goes behind the siding?", "a": "Sheathing, then a weather-resistive barrier such as house wrap, lapped so water runs down and out. Flashing around windows, doors and roof intersections directs water away from openings. Siding sheds most rain, but the barrier behind it is what keeps walls dry." },
+        { "q": "Can you install siding on an addition to match the house?", "a": "Yes. We match the profile, exposure and color as closely as possible and tie the new weather barrier into the existing wall so the joint between old and new stays watertight." },
+        { "q": "How long does a siding installation take?", "a": "It depends on the size of the house, the material and the weather. Fiber cement generally takes longer than vinyl because it's heavier, cut with dust controls and painted. We give you a schedule with your estimate." },
+        { "q": "Do I need to be home during the work?", "a": "Not necessarily. We need access to the outside of the house and an outlet or two. We'll walk the property with you before work starts and again at the end." },
+        { "q": "What is kick-out flashing?", "a": "It's a small angled flashing where a roof edge meets a wall. It diverts roof runoff into the gutter instead of down the wall. When it's missing, water often rots the wall behind the siding, so we install it wherever it's needed." }
+      ]
+    },
+    {
+      "slug": "siding-replacement",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🔄",
+      "title": "Siding Replacement",
+      "seoName": "Siding Replacement",
+      "shortDesc": "Old, damaged or failing siding removed and replaced, with the walls underneath checked and repaired.",
+      "heroSub": "Tired, damaged or rotting siding stripped off and replaced, with the sheathing and framing underneath inspected and repaired before the new weather barrier and siding go on.",
+      "metaDescription": "Siding replacement in {city}, {state}: tear-off, wall repairs and new vinyl, fiber cement or wood siding. Free on-site estimates: {phone}.",
+      "formServiceType": "Siding replacement",
+      "related": ["fiber-cement-siding", "vinyl-siding", "soffit-and-fascia"],
+      "faqs": [
+        { "q": "How do I know it's time to replace my siding?", "a": "Common signs include widespread rot or soft spots, warped or buckled panels, siding pulling away from the wall, repeated paint failure, gaps that let in insects and water stains inside. A few damaged pieces can be repaired; widespread problems usually mean replacement." },
+        { "q": "Can new siding go over the old siding?", "a": "Sometimes it's possible, but we usually recommend removing it. Tearing off the old siding lets us find and fix rot, add a proper weather barrier and flash openings correctly. Covering over hides problems that keep getting worse." },
+        { "q": "What happens if you find rot under the old siding?", "a": "We show you what we found, explain the repair and price it before going further. Damaged sheathing and framing are replaced so the new siding goes onto a sound wall." },
+        { "q": "Can I change materials when replacing siding?", "a": "Yes. Many homeowners switch from aging wood or hardboard siding to fiber cement or vinyl. Changing materials may mean new trim details and flashing, which we plan as part of the estimate." },
+        { "q": "Should I replace the soffit and fascia at the same time?", "a": "It's often a good idea. The trim at the roofline takes the same weather as the walls, and replacing it during the siding job gives a consistent finish and avoids disturbing new siding later." }
+      ]
+    },
+    {
+      "slug": "siding-repair",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🛠️",
+      "title": "Siding Repair",
+      "headline": "Siding Repair & Storm Damage",
+      "seoName": "Siding Repair",
+      "shortDesc": "Cracked, loose, rotted and storm-damaged siding repaired and matched so the wall stays sealed.",
+      "heroSub": "Cracked, loose, holed or rotted siding repaired, including damage from wind, hail and falling limbs after a storm, with the wall behind it checked so water isn't left to cause hidden rot.",
+      "metaDescription": "Siding repair in {city}, {state}: storm and hail damage, cracked or loose panels and rotted boards. Call {phone} to schedule an inspection.",
+      "formServiceType": "Siding repair / storm damage",
+      "related": ["wood-siding", "siding-replacement", "vinyl-siding"],
+      "faqs": [
+        { "q": "What does hail damage to siding look like?", "a": "On vinyl, look for cracks, holes and chipped edges, often on the side of the house that faced the storm. Fiber cement may show chips or broken corners, and wood can show dents and split boards. Paint and finish damage counts too, because it exposes the material to moisture." },
+        { "q": "What should I do after a storm damages my siding?", "a": "Take photos of the damage once it's safe, cover any openings that let water into the wall if you can do it safely, and call us to inspect. If you plan to file a claim with your insurance company, contact them as well, and keep your photos and our written assessment." },
+        { "q": "Can you help with an insurance claim?", "a": "We can inspect the damage and give you a written description and estimate for the repair, which you can share with your insurer. Decisions about the claim are between you and your insurance company." },
+        { "q": "Can a few damaged pieces be replaced without redoing the wall?", "a": "Usually. Vinyl panels can be unlocked and replaced individually, and fiber cement and wood boards can be cut out and replaced. Matching color and profile is the main challenge on older siding." },
+        { "q": "Why does my siding keep coming loose?", "a": "Loose vinyl is often caused by nails driven too tight or placed incorrectly, which stops the panels expanding in the heat. Wind then catches the loosened panels. Re-hanging them correctly usually solves the problem." }
+      ]
+    },
+    {
+      "slug": "vinyl-siding",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🏘️",
+      "title": "Vinyl Siding",
+      "seoName": "Vinyl Siding",
+      "shortDesc": "Low-maintenance vinyl in a wide range of colors and profiles, installed to move with Houston's heat.",
+      "heroSub": "Affordable, low-maintenance vinyl siding in a wide choice of colors and profiles, including insulated vinyl, installed with room to expand and contract through Houston's long, hot summers.",
+      "metaDescription": "Vinyl siding installation and repair in {city}, {state}: traditional lap, Dutch lap, board and batten and insulated vinyl. Call {phone}.",
+      "formServiceType": "Vinyl siding",
+      "related": ["fiber-cement-siding", "siding-replacement", "soffit-and-fascia"],
+      "faqs": [
+        { "q": "Does vinyl siding hold up in Houston heat?", "a": "Quality vinyl handles heat well when it's installed correctly, with nails left slightly loose and gaps at the ends so panels can expand. Most heat problems we see come from installation mistakes or from sunlight reflected off nearby windows." },
+        { "q": "Why is my vinyl siding warping?", "a": "Warping usually comes from panels nailed too tight, a grill placed too close to the wall, or concentrated sunlight reflected from a neighbor's energy-efficient windows. We identify the cause before replacing panels so the problem doesn't return." },
+        { "q": "What is insulated vinyl siding?", "a": "It's vinyl siding with a rigid foam backing attached. The foam helps the panels sit flatter, makes them more impact-resistant and adds some insulation to the wall." },
+        { "q": "Does vinyl siding need painting?", "a": "No. The color runs through the material, so it never needs painting. Wash it occasionally with a soft brush and mild cleaner to remove dirt and mildew, especially on shady walls." },
+        { "q": "Can vinyl siding stand up to storms?", "a": "Many vinyl products are rated for high winds when installed to the manufacturer's instructions, with proper nailing and locked panels. Hail and flying debris can still crack vinyl, but individual panels are easy to replace." }
+      ]
+    },
+    {
+      "slug": "fiber-cement-siding",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🧱",
+      "title": "Fiber Cement Siding",
+      "seoName": "Fiber Cement Siding",
+      "shortDesc": "Durable siding that resists rot, termites and fire, in lap, panel and shingle styles that take paint well.",
+      "heroSub": "Fiber cement siding resists rot, termites and fire and holds paint well in the heat and humidity, in lap, panel, shingle and board-and-batten styles installed with careful attention to clearances and joints.",
+      "metaDescription": "Fiber cement siding in {city}, {state}: installation, replacement and repair of lap, panel and shingle styles. Call {phone} to compare options.",
+      "formServiceType": "Fiber cement siding",
+      "related": ["siding-replacement", "wood-siding", "vinyl-siding"],
+      "faqs": [
+        { "q": "What is fiber cement siding made of?", "a": "Cement, sand and cellulose fibers, pressed into boards and panels. The result is a dense, stable material that looks like painted wood but doesn't rot or attract termites." },
+        { "q": "Does fiber cement siding need painting?", "a": "It needs a finish. You can choose pre-finished boards with a factory-applied color or primed boards painted after installation. Either way, it holds paint longer than wood because it doesn't swell and shrink as much with humidity." },
+        { "q": "Is fiber cement a good choice for hurricane country?", "a": "It's a strong, heavy material that resists impact better than many alternatives, and it won't burn. Like any siding, its storm performance depends on correct fastening, so we follow the manufacturer's installation instructions closely." },
+        { "q": "Why is fiber cement installation different from vinyl?", "a": "The boards are heavy and brittle until fastened, and cutting them creates silica dust, so crews need the right tools and dust controls. Manufacturers also specify clearances from roofs, decks and the ground and how joints are handled, which affects how well the siding performs." },
+        { "q": "Can fiber cement replace my old hardboard or wood siding?", "a": "Yes. It's one of the most common upgrades for older homes with rotting wood or failing hardboard, and many profiles closely resemble traditional wood lap siding." }
+      ]
+    },
+    {
+      "slug": "wood-siding",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🌲",
+      "title": "Wood Siding",
+      "headline": "Wood Siding & Rot Repair",
+      "seoName": "Wood Siding & Rot Repair",
+      "shortDesc": "Wood siding installed and restored, with rotted and termite-damaged boards and framing repaired.",
+      "heroSub": "Classic wood siding installed, repaired and restored, including rotted boards, termite damage and the sheathing and framing behind them, finished so the repair blends in with the rest of the house.",
+      "metaDescription": "Wood siding repair and installation in {city}, {state}: rotted boards, termite damage, trim and framing repairs. Call {phone} for an inspection.",
+      "formServiceType": "Wood siding / rot repair",
+      "related": ["siding-repair", "fiber-cement-siding", "soffit-and-fascia"],
+      "faqs": [
+        { "q": "How do I check my wood siding for rot?", "a": "Press a screwdriver into the boards near the ground, around windows and doors and where roof lines meet walls. If it sinks in easily, the wood is soft. Peeling paint, dark staining and swollen board ends are other warning signs." },
+        { "q": "Can you repair termite damage to siding?", "a": "We replace termite-damaged siding, trim, sheathing and framing. Before any repair, have a pest control company treat the active infestation, otherwise the new wood will be at risk too." },
+        { "q": "Should I replace rotted wood siding with wood?", "a": "If you love the look and will keep it painted, wood is a good choice. Many homeowners use fiber cement for the lowest boards and other wet areas, or for the whole house, because it looks similar but won't rot." },
+        { "q": "How often does wood siding need painting here?", "a": "More often than in drier climates, because sun and humidity are hard on paint. Inspect it yearly and touch up cracked or peeling areas promptly, since bare wood absorbs moisture quickly." },
+        { "q": "Why does rot keep coming back in the same spot?", "a": "Recurring rot usually points to a water source: a missing kick-out flashing, a leaking window, a gutter overflowing onto the wall or siding touching soil or a roof. We find and fix the source as well as the damaged wood." }
+      ]
+    },
+    {
+      "slug": "soffit-and-fascia",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🏚️",
+      "title": "Soffit & Fascia",
+      "seoName": "Soffit & Fascia",
+      "shortDesc": "Rotted fascia and sagging or damaged soffits replaced, with attic ventilation and pest entry points addressed.",
+      "heroSub": "Rotted fascia boards and damaged or sagging soffits repaired and replaced, with attic ventilation restored and the gaps that let in birds, squirrels and other pests closed up.",
+      "metaDescription": "Soffit and fascia repair and replacement in {city}, {state}: rotted boards, vented soffits and pest-proofing at the roofline. Call {phone}.",
+      "formServiceType": "Soffit & fascia",
+      "related": ["siding-replacement", "wood-siding", "siding-repair"],
+      "faqs": [
+        { "q": "What's the difference between soffit and fascia?", "a": "Fascia is the vertical board along the edge of the roof where gutters attach. Soffit is the material on the underside of the roof overhang, between the fascia and the wall. Together they close off the roof edge." },
+        { "q": "Why is my fascia rotting?", "a": "Usually water. Clogged or leaking gutters, missing drip edge and roof runoff soak the fascia board over time, and Houston humidity slows the drying. We replace the rotted wood and address the water source." },
+        { "q": "Why do soffits need vents?", "a": "Vented soffits let air into the attic, which flows out through vents near the ridge. That airflow helps remove heat and moisture from the attic, which matters a great deal in a hot, humid climate." },
+        { "q": "Animals are getting into my attic through the eaves. Can you fix that?", "a": "Yes. Gaps and damaged soffits are a common entry point for squirrels, birds and raccoons. Once a wildlife professional has removed any animals, we replace damaged sections and close the openings with durable materials." },
+        { "q": "Can you wrap my wood fascia in aluminum?", "a": "Yes, aluminum or vinyl trim coil can cover fascia to cut down on painting. The wood underneath must be sound first, because wrapping rotted wood traps moisture and hides the damage." }
+      ]
+    }
+  ],
+
+  "areaHub": {
+    "slug": "service-area",
+    "title": "Service Area",
+    "h1Html": "Siding Across<br/><span>Greater {city}</span>",
+    "intro": "Siding installation, replacement and repair in Houston and the suburbs around it, from Katy and Cypress in the west to The Woodlands and Spring in the north and Sugar Land, Pearland and League City to the south.",
+    "metaDescription": "Siding contractor serving Houston, Katy, Sugar Land, The Woodlands, Pearland, Cypress, Spring and League City, {state}. Free estimates: {phone}.",
+    "faqs": [
+      { "q": "Do you work in towns that aren't listed?", "a": "Often, yes. The towns listed are where we work most, but we also take on projects in nearby communities. Call with your address to check." },
+      { "q": "How does the estimate work?", "a": "We visit, inspect the siding and trim, measure the house and talk through materials and colors. You get a written estimate afterward at no charge." },
+      { "q": "Does living closer to the coast change what siding I should choose?", "a": "It can. Homes nearer the Gulf and Galveston Bay see more wind and salt air, which affects material choice, fasteners and trim. We take your location into account when recommending products." }
+    ]
+  },
+  "areaPages": [
+    {
+      "slug": "service-area/houston-tx",
+      "town": "Houston",
+      "county": "Harris County",
+      "intro": "Siding work across the city of Houston, from older wood-sided bungalows in the inner neighborhoods to brick homes with siding on the upper floors and newer townhomes clad in fiber cement.",
+      "cardDesc": "Inner-loop bungalows, suburban brick-and-siding homes and newer townhomes across the city.",
+      "metaDescription": "Siding installation, replacement and repair in Houston, {state}: vinyl, fiber cement and wood siding, soffit and fascia. Call {phone}.",
+      "faqs": [
+        { "q": "Can you restore the wood siding on an older Houston bungalow?", "a": "Yes. We repair and replace individual boards and trim to match the original profile where possible, so a historic home keeps its character while the rot is removed." },
+        { "q": "My house is mostly brick. Do I still need siding work?", "a": "Many brick homes have siding on the second-story walls, gables, dormers and chimney chases. Those areas are high up, hard to see and often where rot starts, so they're worth inspecting." },
+        { "q": "Do you work on townhomes?", "a": "Yes. Tall, narrow townhomes have a lot of exposed wall and tight spaces between buildings, so we plan access, staging and protection for neighboring properties before starting." }
+      ]
+    },
+    {
+      "slug": "service-area/katy-tx",
+      "town": "Katy",
+      "county": "Fort Bend, Harris and Waller counties",
+      "intro": "Siding for Katy homes, from the older streets around Old Town Katy to the large master-planned communities that have spread across the prairie west of Houston along I-10.",
+      "cardDesc": "Master-planned subdivisions and older homes near Old Town Katy, west along I-10.",
+      "metaDescription": "Siding contractor in Katy, {state}: siding replacement, hail damage repair, fiber cement and vinyl siding, soffit and fascia. Call {phone}.",
+      "faqs": [
+        { "q": "My Katy home has brick on the first floor and siding above. Is that common?", "a": "Very. Many homes in the area's subdivisions were built that way. The upper-story siding, gables and trim take full sun and weather, so that's where we usually find failing paint, gaps and rot." },
+        { "q": "Can you check my siding after a hailstorm?", "a": "Yes. Open, flat land west of Houston leaves homes exposed to storms, and hail can crack vinyl, chip fiber cement and damage paint. We inspect and give you a written assessment." },
+        { "q": "Does my HOA need to approve new siding?", "a": "In many master-planned communities, yes, especially if you're changing the color or material. Check your community's guidelines early; we can provide product details and color samples for your application." }
+      ]
+    },
+    {
+      "slug": "service-area/sugar-land-tx",
+      "town": "Sugar Land",
+      "county": "Fort Bend County",
+      "intro": "Siding replacement and repair for Sugar Land homes in Fort Bend County, from established neighborhoods such as First Colony to newer ones such as Telfair.",
+      "cardDesc": "Established and newer master-planned neighborhoods across Fort Bend County.",
+      "metaDescription": "Siding replacement and repair in Sugar Land, {state}: fiber cement, vinyl and wood siding, rot repair, soffit and fascia. Call {phone} for an estimate.",
+      "faqs": [
+        { "q": "Our Sugar Land home still has its original siding. Should we replace it?", "a": "If it's sound and holding paint, repairs and repainting may be enough. If you're seeing widespread swelling, soft spots or repeated paint failure, replacement with fiber cement or another modern material is usually the better investment." },
+        { "q": "What is hardboard siding, and why is it failing?", "a": "Hardboard is an engineered wood siding made from wood fibers and resin that was widely used on homes built in recent decades. When water gets past the paint or into cut edges, it swells, softens and crumbles, especially at the bottom edges of boards." },
+        { "q": "Do you coordinate color choices with deed restrictions?", "a": "We can provide samples and product information for your homeowners association or deed-restriction approval, and we'll wait for approval before ordering materials." }
+      ]
+    },
+    {
+      "slug": "service-area/the-woodlands-tx",
+      "town": "The Woodlands",
+      "county": "Montgomery County",
+      "intro": "Siding work for homes in The Woodlands, a heavily wooded master-planned community north of Houston where tall pines shade houses, keep walls damp and drop limbs and needles in every storm.",
+      "cardDesc": "Shaded, wooded lots where moisture, mildew and falling limbs are part of life.",
+      "metaDescription": "Siding repair and replacement in The Woodlands, {state}: mildew-resistant materials, rot repair, storm damage and soffit and fascia. Call {phone}.",
+      "faqs": [
+        { "q": "Why does the siding on the shady side of my house look green?", "a": "Shade and humidity let mildew and algae grow, and the wooded lots in The Woodlands mean many walls rarely see full sun. Gentle washing removes it; if the siding underneath is soft or swollen, it's time for repairs." },
+        { "q": "Do trees affect which siding I should choose?", "a": "They can. Under heavy shade, materials that don't rot, such as fiber cement or vinyl, cope better with slow-drying walls. Keeping branches trimmed back from the house also helps the siding dry out after rain." },
+        { "q": "A limb hit my house in a storm. Can you repair the siding?", "a": "Yes. We replace the damaged siding and trim and check the sheathing and framing behind it. If the roof was also hit, have it inspected too, since a roof leak can soak the wall below." }
+      ]
+    },
+    {
+      "slug": "service-area/pearland-tx",
+      "town": "Pearland",
+      "county": "Brazoria County",
+      "intro": "Siding installation and repair for Pearland, the fast-growing city south of Houston along State Highway 288, from older neighborhoods to newer communities such as Shadow Creek Ranch.",
+      "cardDesc": "Fast-growing suburbs south of Houston along SH 288, old and new.",
+      "metaDescription": "Siding contractor in Pearland, {state}: siding replacement, storm damage repair, fiber cement and vinyl siding, soffit and fascia. Call {phone}.",
+      "faqs": [
+        { "q": "Pearland is closer to the coast. Does that change anything?", "a": "Being nearer the Gulf means more exposure to tropical storm winds and heavy rain. Correct fastening, sealed penetrations and good flashing matter even more, and we choose materials and trim with that in mind." },
+        { "q": "My home had water damage after heavy rain. Should the siding come off?", "a": "If water got into the walls, removing the lower siding lets us check the sheathing and framing and replace anything that's wet or damaged. Leaving wet materials sealed behind siding invites rot and mold." },
+        { "q": "Do you work in Shadow Creek Ranch?", "a": "Yes, along with the rest of Pearland. Newer homes there often need repairs to trim, caulking and paint before small issues turn into rot." }
+      ]
+    },
+    {
+      "slug": "service-area/cypress-tx",
+      "town": "Cypress",
+      "county": "Harris County",
+      "intro": "Siding for homes across Cypress in northwest Harris County, along the US 290 corridor, from established neighborhoods near Cypress Creek to newer communities such as Bridgeland and Towne Lake.",
+      "cardDesc": "Northwest Harris County along US 290, from older subdivisions to newer master-planned communities.",
+      "metaDescription": "Siding installation and replacement in Cypress, {state}: fiber cement, vinyl and wood siding, hail and storm repairs, soffit and fascia. Call {phone}.",
+      "faqs": [
+        { "q": "Is Cypress a city?", "a": "No. Cypress is an unincorporated area of northwest Harris County, made up of many subdivisions and master-planned communities, each with its own homeowners association rules." },
+        { "q": "Which parts of a newer home's siding fail first?", "a": "Usually the lowest boards near the ground or roof lines, joints that were never caulked or painted well, and trim around windows. Catching those early keeps a small repair from becoming a rotted wall." },
+        { "q": "Can you replace siding on just one side of my house?", "a": "Yes, if the damage is limited to one elevation, as often happens after a storm. We'll match the product and color as closely as we can and tell you honestly how well it will blend." }
+      ]
+    },
+    {
+      "slug": "service-area/spring-tx",
+      "town": "Spring",
+      "county": "Harris County",
+      "intro": "Siding repair and replacement in Spring, north of Houston along I-45, from the area around Old Town Spring to the mature, tree-lined subdivisions near Spring Creek.",
+      "cardDesc": "Mature, tree-lined neighborhoods north of Houston along I-45.",
+      "metaDescription": "Siding repair and replacement in Spring, {state}: rot and termite damage, wood and fiber cement siding, soffit and fascia. Call {phone}.",
+      "faqs": [
+        { "q": "Our Spring home has older wood siding. Is it worth saving?", "a": "If most of it is sound, replacing the damaged boards and repainting can be a good value. If rot is widespread, replacement with fiber cement keeps a similar look with far less upkeep." },
+        { "q": "We found termite damage behind the siding. What now?", "a": "Have a pest control company treat the house first. Then we open up the wall, replace the damaged siding, sheathing and framing and close it up with a proper weather barrier." },
+        { "q": "Do mature trees cause siding problems?", "a": "They can. Overhanging branches keep walls damp, drop debris into gutters and can scrape or puncture siding in high winds. Trimming them back protects both the siding and the roof." }
+      ]
+    },
+    {
+      "slug": "service-area/league-city-tx",
+      "town": "League City",
+      "county": "Galveston County",
+      "intro": "Siding for League City homes in Galveston County, between Houston and Galveston near Clear Lake and Galveston Bay, where wind, salt air and tropical storms are a bigger factor than further inland.",
+      "cardDesc": "Galveston County near Clear Lake and the bay, with more wind and salt air.",
+      "metaDescription": "Siding contractor in League City, {state}: storm-resistant siding, hurricane damage repair, fiber cement and vinyl, soffit and fascia. Call {phone}.",
+      "faqs": [
+        { "q": "What siding holds up best near Galveston Bay?", "a": "Materials that don't rot and resist impact, such as fiber cement, are a strong choice, along with corrosion-resistant fasteners and trim suited to salt air. Correct installation for high winds matters as much as the material itself." },
+        { "q": "Can you repair siding after a hurricane or tropical storm?", "a": "Yes. We inspect for missing and damaged siding, wind-driven water behind the walls and damaged soffits and fascia, then give you a written assessment and repair plan." },
+        { "q": "Does salt air damage siding?", "a": "Salt air speeds up corrosion of fasteners, flashing and metal trim and can wear on paint. Choosing the right fasteners and keeping the siding washed helps it last." }
+      ]
+    }
+  ],
+
+  "areaPage": {
+    "defaultH1Html": "Siding Contractor<br/><span>in {town}, {state}</span>",
+    "otherTownsTitle": "Other Areas We Serve",
+    "servicesLabel": "Services in {town}",
+    "servicesTitleHtml": "Siding Work in {town}",
+    "serviceSlugs": ["siding-installation", "siding-replacement", "siding-repair", "vinyl-siding", "fiber-cement-siding", "wood-siding", "soffit-and-fascia"],
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "{town}<br/>Questions, Answered.",
+    "hubTownsLabel": "Areas We Serve",
+    "hubTownsTitleHtml": "Find Your Town",
+    "hubFaqTitleHtml": "Service Area<br/>Questions, Answered.",
+    "cardLinkText": "View Area →"
+  },
+
+  "reviews": [],
+  "reviewSummary": { "rating": "", "count": "" },
+  "team": [],
+  "certifications": [],
+
+  "home": {
+    "heroBadge": "Siding Contractor in Greater {city}",
+    "heroBadgeLive": false,
+    "heroHeadlineHtml": "Siding Built for<br/><span>Gulf Coast</span><br/>Weather.",
+    "heroSub": "Siding installation, replacement and repair across Houston and its suburbs. Vinyl, fiber cement and wood, plus soffit and fascia, chosen and installed to handle heat, humidity and storms.",
+    "heroFeatures": [
+      "Free on-site siding estimates",
+      "Vinyl, fiber cement and wood siding",
+      "Storm and hail damage repairs",
+      "Rot and termite damage repaired",
+      "Soffit and fascia replacement"
+    ],
+    "heroCta": "📋 Get a Free Siding Estimate",
+
+    "trustItems": [
+      { "icon": "🏠", "label": "Siding Installation" },
+      { "icon": "🌀", "label": "Storm Damage Repair" },
+      { "icon": "🧱", "label": "Fiber Cement & Vinyl" },
+      { "icon": "📋", "label": "Free Written Estimates" },
+      { "icon": "📍", "label": "Greater {city}" }
+    ],
+
+    "why": {
+      "label": "Why Homeowners Call Us",
+      "titleHtml": "Siding That Handles<br/>Houston Weather.",
+      "sub": "Heat, humidity and storms are hard on a house. We focus on what's behind the siding as much as the siding itself.",
+      "cards": [
+        { "icon": "💧", "number": "Dry", "label": "Walls Behind", "desc": "Weather barriers and flashing done properly, so water stays out of the wall." },
+        { "icon": "🔍", "number": "Honest", "label": "Inspections", "desc": "We show you what we find, including hidden rot, before quoting the fix." },
+        { "icon": "📋", "number": "Free", "label": "Estimates", "desc": "Written estimates with materials and scope spelled out clearly." },
+        { "icon": "🧹", "number": "Clean", "label": "Job Sites", "desc": "Debris and nails cleaned up daily, with landscaping protected." }
+      ]
+    },
+
+    "services": {
+      "label": "Our Services",
+      "titleHtml": "Siding, Soffit and<br/>Fascia, Done Right.",
+      "sub": "From a few storm-damaged panels to a complete re-side, in the material that suits your home.",
+      "linkText": "Learn More →",
+      "columns": 4,
+      "allLinkText": "See All Siding Services →",
+      "allHref": "/services/"
+    },
+
+    "process": {
+      "label": "How It Works",
+      "title": "From Estimate to Finished Walls.",
+      "sub": "A clear process with no surprises.",
+      "steps": [
+        { "title": "Free Estimate", "desc": "We inspect your siding and trim, measure and talk through options." },
+        { "title": "Choose Materials", "desc": "Pick the siding type, profile and color that suit your home." },
+        { "title": "Written Quote", "desc": "Scope, materials and schedule in writing before work is booked." },
+        { "title": "Installation", "desc": "Old siding removed, walls repaired, barrier and siding installed." },
+        { "title": "Final Walkthrough", "desc": "We walk the house with you and leave the site clean." }
+      ]
+    },
+
+    "reviewsSection": { "label": "What Homeowners Say", "titleHtml": "Real {city} Homes.", "sub": "" },
+
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "Before You Re-Side,<br/>Questions, Answered.",
+    "faqs": [
+      { "q": "Is the siding estimate really free?", "a": "Yes. We come out, inspect the siding and trim, measure the house and give you a written estimate with no charge and no obligation." },
+      { "q": "Which areas do you serve?", "a": "Houston, Katy, Sugar Land, The Woodlands, Pearland, Cypress, Spring and League City, plus nearby communities. Call with your address if you're unsure." },
+      { "q": "Do you repair siding or only replace it?", "a": "Both. If the damage is limited, a repair is often the sensible choice, and we'll tell you so. Replacement makes sense when problems are widespread or the material is failing across the house." },
+      { "q": "When is the best time of year to replace siding?", "a": "Siding can be installed year-round here. Heavy rain causes some delays, and many homeowners like to have work done before the peak of hurricane season, so booking early in the year helps." }
+    ],
+
+    "coverage": {
+      "label": "Service Area",
+      "titleHtml": "Serving {city}<br/>and Its Suburbs",
+      "sub": "Siding work across Greater Houston. Don't see your town? Call and ask.",
+      "linkText": "See Our Service Area →"
+    },
+
+    "finalCta": {
+      "titleHtml": "Get a Free<br/>Siding Estimate",
+      "text": "Call to set up a visit, or send the form and we'll call you back.",
+      "buttonText": "Or Request a Free Quote →"
+    }
+  },
+
+  "servicePage": {
+    "breadcrumbHome": "Home",
+    "breadcrumbServices": "",
+    "defaultH1Html": "{serviceTitle}<br/><span>in {city}, {state}</span>",
+    "sidebarServicesTitle": "Other Services",
+    "childrenLabel": "{serviceTitle}",
+    "childrenTitleHtml": "Everything We Do",
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "{serviceTitle}<br/>Questions, Answered.",
+    "areasLabel": "Areas We Serve",
+    "areasTitleHtml": "Serving {city}<br/>and Its Suburbs",
+    "areasLinkText": "See Our Service Area →",
+    "relatedLabel": "Related Services",
+    "relatedTitleHtml": "You May Also Need",
+    "finalCta": {
+      "titleHtml": "Get Your Free<br/>Siding Estimate",
+      "text": "Call now, or send the form and we'll call you to set up a time.",
+      "buttonText": "Or Request a Free Quote →"
+    }
+  },
+
+  "leadForm": {
+    "title": "Get a Free Quote",
+    "subtitle": "Tell us about your siding — we'll call to set up an estimate",
+    "labels": { "name": "Your Name", "phone": "Phone Number", "address": "Property Address", "type": "What Do You Need?", "notes": "Details" },
+    "namePlaceholder": "Jane Smith",
+    "phonePlaceholder": "(713) 555-0000",
+    "addressPlaceholder": "Street address or zip code",
+    "serviceTypes": [
+      "New siding installation", "Siding replacement", "Siding repair / storm damage", "Vinyl siding",
+      "Fiber cement siding", "Wood siding / rot repair", "Soffit & fascia", "Not sure yet"
+    ],
+    "notesPlaceholder": "Current siding type, what's wrong, which sides of the house...",
+    "submitText": "Request My Free Quote →",
+    "note": "🔒 Your info is private. No spam, ever.",
+    "successText": "✅ Thanks! We'll call you shortly to set up your estimate.",
+    "errorText": "Sorry, we couldn't send your request. Please call us:"
+  },
+
+  "footer": {
+    "serviceLine": "Serving {city} and surrounding communities, {state}",
+    "disclaimers": [
+      "This site is a free service to assist homeowners in connecting with local service contractors. All contractors are independent, and this site makes no promises about any work performed.",
+      "Homeowners are responsible for checking that the contractor they hire holds the credentials and coverage required for the work being performed. All persons depicted in a photo or video are actors or models and not contractors listed on this site."
+    ]
+  },
+
+  "seo": {
+    "pages": {
+      "home": {
+        "title": "Siding Contractor {city}, {state} | Free Estimates",
+        "description": "Siding installation, replacement and repair in {city} and its suburbs: vinyl, fiber cement and wood siding, storm damage, soffit and fascia. Call {phone}."
+      },
+      "service": {
+        "title": "{seoName} {city}, {state} | {phone}",
+        "description": "{serviceTitle} in {city}, {state}. Call {phone} for a free siding estimate."
+      },
+      "area": {
+        "title": "Siding Contractor {town}, {state} | {phone}",
+        "description": "Siding installation, replacement and repair in {town}, {state}. Call {phone} for a free estimate."
+      },
+      "service-area": { "title": "Service Area: Greater {city}, {state} | {phone}", "description": "Siding contractor serving Greater {city}, {state}. Call {phone}." },
+      "privacy": { "title": "Privacy Policy | {businessName}", "description": "" }
+    },
+    "schema": {
+      "type": "HomeAndConstructionBusiness",
+      "name": "{businessName}",
+      "description": "Siding installation, replacement and repair in {city}, {state} and surrounding communities.",
+      "priceRange": "",
+      "openingHours": "",
+      "streetAddress": "",
+      "postalCode": "",
+      "geo": { "latitude": "", "longitude": "" }
+    }
+  },
+
+  "contentRules": {
+    "bannedWords": [
+      "24/7", "emergency", "same-day", "same day", "certified", "certification", "licensed", "license", "insured", "bonded",
+      "guarantee", "guaranteed", "warranty", "warranties", "warrant", "lifetime", "years in business", "family-owned",
+      "award-winning", "top-rated", "best-rated", "preferred installer", "Hardie", "HardiePlank", "SmartSide", "R-value"
+    ],
+    "bannedPatterns": [
+      "\\d+\\s?%",
+      "\\$\\s?\\d",
+      "\\d+\\+?\\s+years",
+      "\\d+\\s?-?\\s?year",
+      "\\bR-?\\d",
+      "\\d[\\d,]*\\+?\\s+(jobs|homes|customers|projects|houses)",
+      "\\b(reviews?|stars?|ratings?)\\b"
+    ],
+    "linkCheck": { "strict": true, "allowMissing": ["/privacy/"] }
+  }
+}

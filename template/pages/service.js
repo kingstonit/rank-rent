@@ -72,7 +72,7 @@ ${sidebarLinks}
 </section>${subServices}
 ${faqs}
 ${areasStrip(ctx, { label: sp.areasLabel, titleHtml: sp.areasTitleHtml, linkText: sp.areasLinkText })}
-
+${related.length ? `
 <!-- RELATED SERVICES -->
 <section class="section services-section">
   <div class="section-inner">
@@ -83,5 +83,5 @@ ${serviceCards(ctx, related)}
     </div>
   </div>
 </section>
-${finalCta(ctx, sp.finalCta)}`;
+` : ''}${finalCta(ctx, sp.finalCta)}`;
 };

@@ -15,7 +15,11 @@ module.exports = (ctx) => {
   const townLinks = otherTowns
     .map((o) => `          <li><a href="/${o.slug}/">📍 ${esc(o.town)}</a></li>`)
     .join('\n');
-  const topLevel = cfg.services.filter((s) => !s.parent);
+  // Services shown on a town page: areaPage.serviceSlugs if set (e.g. when
+  // every service sits under one hub), else the top-level services.
+  const topLevel = ap.serviceSlugs
+    ? ap.serviceSlugs.map((slug) => cfg.services.find((s) => s.slug === slug)).filter(Boolean)
+    : cfg.services.filter((s) => !s.parent);
 
   return `${hero(ctx, {
     breadcrumbHtml: breadcrumb(ctx),
