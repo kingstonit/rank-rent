@@ -1,0 +1,403 @@
+{
+  "_comment": "tallahasseekitchencrafters.com. Original copy and design; nothing taken from the old site or from kitchencrafters.net (a different company). Tokens: {city} {state} {phone} {phoneHref} {businessName} {niche}.",
+
+  "_status": {
+    "operator": null,
+    "beforeLaunch": [
+      "Confirm the services the operator actually offers (cabinet refacing, countertop fabrication, accessible bathrooms especially). Delete the rest.",
+      "Confirm the neighborhoods in serviceAreas are inside the operator's territory.",
+      "Confirm the old site's .html paths. The legacyPath values are assumed from the new folder names; the research JSON was not supplied.",
+      "Replace the placeholder phone with the tracking number and set leadFormEndpoint."
+    ]
+  },
+
+  "domain": "tallahasseekitchencrafters.com",
+  "businessName": "Tallahassee Kitchen Crafters",
+  "niche": "Kitchen & Bathroom Remodeling",
+  "city": "Tallahassee",
+  "state": "FL",
+  "phone": "(850) 555-0199",
+  "phoneHref": "+18505550199",
+  "responseTimePromise": "",
+  "leadFormEndpoint": "",
+  "noindex": false,
+
+  "_themeNote": "Espresso/walnut browns with a sage accent (buttons, header) and brass highlights. White text on every brown and on both sages passes WCAG AA; see the build notes.",
+  "theme": {
+    "brandDark": "#2a1d15",
+    "brandMid": "#3a2a1f",
+    "brandEnd": "#4d3727",
+    "brandShadow": "rgba(42,29,21,0.25)",
+    "accent": "#4a6b4f",
+    "accentDark": "#36513b",
+    "accentLight": "#d4b06a",
+    "accentGlow": "rgba(74,107,79,0.45)",
+    "accentSoft": "rgba(74,107,79,0.3)",
+    "highlight": "#c9a45c",
+    "offWhite": "#f7f3ee",
+    "border": "#e7ded3"
+  },
+
+  "brand": {
+    "logoMain": "Tallahassee Kitchen Crafters",
+    "logoSub": "Kitchen · Bath · Design",
+    "footerName": "{businessName}"
+  },
+
+  "topBar": { "enabled": false, "text": "", "linkText": "" },
+  "header": { "phoneLabel": "Free Design Consultation" },
+  "mobileCta": { "text": "📞 Free Design Consultation — {phone}" },
+
+  "_serviceAreasNote": "Tallahassee only. Neighborhoods, not separate towns; shown as tags and on the /service-area/ hub.",
+  "serviceAreas": ["Midtown", "Betton Hills", "Los Robles", "Myers Park", "Lafayette Park", "Indianhead Acres", "Frenchtown", "Killearn Estates", "Golden Eagle", "SouthWood", "Canopy"],
+
+  "_servicesNote": "Folder URLs from the brief. parent sets the breadcrumb trail and the sub-service grid on hub pages; it does not change the URL. legacyPath values are assumed (old pages = new folder name + .html).",
+  "services": [
+    {
+      "slug": "tallahassee-kitchen-bathroom-remodel-services",
+      "legacyPath": "/tallahassee-kitchen-bathroom-remodel-services.html",
+      "icon": "🛠️",
+      "title": "Remodeling Services",
+      "headline": "Kitchen & Bath Remodeling Services",
+      "seoName": "Remodeling Services",
+      "shortDesc": "Everything we do, from full kitchen and bathroom remodels to cabinets, countertops, tile and showers.",
+      "heroSub": "Full kitchen and bathroom remodels, plus the individual upgrades that make them: cabinets, countertops, tile, flooring and walk-in showers. Designed with you, built carefully, explained clearly.",
+      "metaDescription": "Kitchen and bathroom remodeling services in {city}: cabinets, countertops, tile, flooring and walk-in showers. Call {phone} to plan your project.",
+      "formServiceType": "Not sure yet",
+      "related": ["kitchen-cabinets", "countertops", "walk-in-showers"],
+      "faqs": [
+        { "q": "Do you handle the whole project or just parts of it?", "a": "Both. We take on complete kitchen and bathroom remodels from design to final walkthrough, and we also do single upgrades such as new countertops, a tile floor or a tub-to-shower conversion." },
+        { "q": "What happens at the free design consultation?", "a": "We visit your home, measure the space, talk through how you use it and what bothers you about it now, and look at style ideas together. You come away with a clear sense of the options and the next steps toward a written quote." },
+        { "q": "Can I live at home during a remodel?", "a": "Almost always. For a kitchen, we help you set up a temporary kitchen elsewhere in the house. For a bathroom, it helps to have a second bathroom available. We keep the work area closed off and tidy at the end of each day." },
+        { "q": "How do I decide between remodeling the kitchen or a bathroom first?", "a": "Start with the room that causes the most daily frustration or has a problem that's getting worse, such as a leaking shower. If both are equal, many homeowners do the kitchen first because it gets the most use." },
+        { "q": "Do you help with choosing materials and finishes?", "a": "Yes. Selecting cabinets, countertops, tile, fixtures and hardware is part of the design process, and we help you narrow the choices so the pieces work together and fit your budget." }
+      ]
+    },
+    {
+      "slug": "tallahassee-kitchen-remodel",
+      "parent": "tallahassee-kitchen-bathroom-remodel-services",
+      "legacyPath": "/tallahassee-kitchen-remodel.html",
+      "showOnHome": true,
+      "icon": "🍳",
+      "title": "Kitchen Remodeling",
+      "seoName": "Kitchen Remodeling",
+      "shortDesc": "Layouts that work, storage that fits and finishes you'll enjoy, from a refreshed kitchen to a complete rebuild.",
+      "heroSub": "A kitchen planned around how your household actually cooks, gathers and stores things, with cabinets, countertops, lighting and flooring that work together as one design.",
+      "metaDescription": "Kitchen remodeling in {city}, {state}: layout design, cabinets, countertops, lighting and flooring. Call {phone} for a free in-home consultation.",
+      "formServiceType": "Kitchen remodel",
+      "related": ["kitchen-cabinets", "countertops", "tile-and-flooring"],
+      "faqs": [
+        { "q": "How long does a kitchen remodel take?", "a": "It depends on the scope. A cosmetic update with new countertops and fixtures moves quickly, while a full remodel that changes the layout takes longer, and much of the timeline is set by cabinet lead times. We give you a schedule with your quote and keep you updated as the work progresses." },
+        { "q": "Can you move the sink or add an island?", "a": "Usually, yes. Many Tallahassee homes are built on a concrete slab, so moving a sink or adding island plumbing may mean cutting the slab to reroute drain lines. It's common work; we'll explain what's involved for your kitchen during the design stage." },
+        { "q": "Can we take out a wall to open up the kitchen?", "a": "Often. First we find out whether the wall is load-bearing and what runs through it, such as plumbing, wiring or ductwork. A bearing wall can still come out with the right beam and engineering, which adds cost and time to the project." },
+        { "q": "What should I spend the most on in a kitchen?", "a": "Put money into the things you touch every day and that are hard to change later: the layout, cabinet construction and the countertop. Decorative items such as lighting fixtures and hardware are easier to upgrade down the road." },
+        { "q": "Do I need new appliances as part of the remodel?", "a": "Not necessarily. If your appliances are in good shape, we design around their sizes. If you plan to replace them, choose models early, because their dimensions affect the cabinet plan." }
+      ]
+    },
+    {
+      "slug": "tallahassee-bathroom-remodel",
+      "parent": "tallahassee-kitchen-bathroom-remodel-services",
+      "legacyPath": "/tallahassee-bathroom-remodel.html",
+      "showOnHome": true,
+      "icon": "🛁",
+      "title": "Bathroom Remodeling",
+      "seoName": "Bathroom Remodeling",
+      "shortDesc": "Primary suites, hall baths and accessible, aging-in-place bathrooms designed for comfort and easy upkeep.",
+      "heroSub": "Bathrooms that are easier to use, easier to clean and built to handle Florida humidity, including accessible and aging-in-place designs that let you stay safely in the home you love.",
+      "metaDescription": "Bathroom remodeling in {city}, {state}: primary suites, hall baths, walk-in showers and accessible aging-in-place design. Free consultation: {phone}.",
+      "formServiceType": "Bathroom remodel",
+      "related": ["walk-in-showers", "tile-and-flooring", "countertops"],
+      "faqs": [
+        { "q": "What is an aging-in-place bathroom?", "a": "It's a bathroom designed so you can keep using it safely as your needs change: a low or curbless shower entry, grab bars, a shower seat, a comfort-height toilet, good lighting and slip-resistant flooring. Done well, it looks like a stylish modern bathroom, not a hospital room." },
+        { "q": "Can you add grab bars that look good?", "a": "Yes. Grab bars now come in finishes that match faucets and towel bars, and some double as towel bars or shelves. What matters most is that they're anchored into solid blocking in the wall, which we add during the remodel." },
+        { "q": "How do you prevent mold in a remodeled bathroom?", "a": "Moisture control starts behind the tile with a proper waterproofing system, then continues with a correctly sized exhaust fan vented outdoors, not into the attic. In a climate as humid as Tallahassee's, good ventilation makes a real difference." },
+        { "q": "Can a small bathroom feel bigger?", "a": "It can. A glass shower enclosure instead of a curtain, a wall-hung or narrower vanity, larger tiles, better lighting and a mirror sized to the wall all make a compact bathroom feel more open." },
+        { "q": "Should I keep a bathtub?", "a": "If it's the only tub in the house and you have young children, keeping one is usually wise. If another bathroom has a tub, many homeowners replace the primary bath tub with a larger walk-in shower they'll use every day." }
+      ]
+    },
+    {
+      "slug": "kitchen-cabinets",
+      "parent": "tallahassee-kitchen-remodel",
+      "showOnHome": true,
+      "icon": "🗄️",
+      "title": "Kitchen Cabinets",
+      "seoName": "Kitchen Cabinets",
+      "shortDesc": "New cabinets, refacing or a fresh finish, with interiors planned around what you actually store.",
+      "heroSub": "New cabinets designed around your kitchen and the way you store things, or refacing and refinishing when the boxes are sound and only the look needs to change.",
+      "metaDescription": "Kitchen cabinets in {city}, {state}: new cabinet design and installation, refacing and storage upgrades. Free quotes: {phone}.",
+      "formServiceType": "Cabinets",
+      "related": ["countertops", "tallahassee-kitchen-remodel", "tile-and-flooring"],
+      "faqs": [
+        { "q": "What's the difference between stock, semi-custom and custom cabinets?", "a": "Stock cabinets come in set sizes and styles and arrive quickly. Semi-custom lines offer more sizes, finishes and interior options. Custom cabinets are built to your exact dimensions and design. Many kitchens mix them, using custom pieces only where a standard size won't fit." },
+        { "q": "Should I reface or replace my cabinets?", "a": "Refacing makes sense when the cabinet boxes are solid, the layout works and you mainly want a new look. If the boxes are damaged by water, the layout is awkward or you want different storage, replacement is the better choice." },
+        { "q": "What cabinet material holds up best in humid weather?", "a": "Plywood boxes resist moisture and hold screws well, which helps in a humid climate and around the sink. Good-quality engineered panels can also perform well when sealed properly. We'll show you the construction of each line we suggest." },
+        { "q": "Can you add storage without making the kitchen bigger?", "a": "Usually. Full-height pantry cabinets, deep drawers instead of base cabinet shelves, corner pull-outs, tray dividers and cabinets that run to the ceiling all add usable storage within the same footprint." },
+        { "q": "How long do new cabinets take to arrive?", "a": "Lead times vary by manufacturer and line, and they change through the year. We confirm the timing when you choose your cabinets and plan the rest of the schedule around it." }
+      ]
+    },
+    {
+      "slug": "countertops",
+      "parent": "tallahassee-kitchen-remodel",
+      "showOnHome": true,
+      "icon": "💎",
+      "title": "Countertops",
+      "seoName": "Countertops",
+      "shortDesc": "Quartz, granite, solid surface and more for kitchens and vanities, measured, fabricated and installed to fit.",
+      "heroSub": "Quartz, granite and other surfaces for kitchens, islands and bathroom vanities, chosen for how you cook and clean, then measured precisely and installed with clean seams and edges.",
+      "metaDescription": "Countertops in {city}, {state}: quartz, granite, quartzite, solid surface and butcher block for kitchens and vanities. Call {phone} for a free quote.",
+      "formServiceType": "Countertops",
+      "related": ["kitchen-cabinets", "tallahassee-kitchen-remodel", "tallahassee-bathroom-remodel"],
+      "faqs": [
+        { "q": "Is quartz or granite better?", "a": "Both are durable. Quartz is engineered, consistent in color and doesn't need sealing, but it can be damaged by very hot pans. Granite is natural stone with one-of-a-kind patterns and handles heat well, but it benefits from periodic sealing. The right choice depends on how you use your kitchen and the look you want." },
+        { "q": "Can you replace countertops without replacing the cabinets?", "a": "Yes, as long as the cabinets are level, solid and in good condition. Heavier stone tops need sturdy boxes, so we check the cabinets before measuring. A new sink and faucet are often installed at the same time." },
+        { "q": "How are stone countertops measured?", "a": "After the cabinets are installed, the countertops are templated with precise measurements of every wall, corner, sink and cooktop opening. The slabs are fabricated from that template, so the cabinets need to be in place first." },
+        { "q": "Will there be seams?", "a": "Long runs, L-shapes and large islands may need seams because slabs come in limited sizes. A good seam is tight, color-matched and placed where it's least noticeable, and we'll discuss seam locations before fabrication." },
+        { "q": "What's the most low-maintenance countertop?", "a": "Quartz and solid surface are the easiest day to day: no sealing, and they wipe clean with mild soap. Marble and butcher block are beautiful but need more care, so they suit homeowners who don't mind some patina." }
+      ]
+    },
+    {
+      "slug": "tile-and-flooring",
+      "parent": "tallahassee-kitchen-bathroom-remodel-services",
+      "showOnHome": true,
+      "icon": "🧱",
+      "title": "Tile & Flooring",
+      "seoName": "Tile & Flooring",
+      "shortDesc": "Porcelain and ceramic tile, backsplashes and luxury vinyl plank flooring suited to Florida humidity.",
+      "heroSub": "Tile floors, shower walls and backsplashes, plus luxury vinyl plank and other flooring for kitchens and baths, installed over a properly prepared base so it stays flat and sound.",
+      "metaDescription": "Tile and flooring in {city}, {state}: porcelain tile, backsplashes, shower tile and luxury vinyl plank for kitchens and baths. Call {phone}.",
+      "formServiceType": "Tile & flooring",
+      "related": ["walk-in-showers", "tallahassee-bathroom-remodel", "tallahassee-kitchen-remodel"],
+      "faqs": [
+        { "q": "What flooring works best in a Florida kitchen or bathroom?", "a": "Porcelain tile and luxury vinyl plank both handle humidity and spills well. Porcelain is extremely hard-wearing; luxury vinyl plank is softer and warmer underfoot and quieter. Solid hardwood is a riskier choice in wet rooms here." },
+        { "q": "Is porcelain different from ceramic tile?", "a": "Porcelain is denser and absorbs less water, which makes it the better choice for floors, showers and high-traffic areas. Ceramic is fine for many walls and backsplashes and is often less expensive." },
+        { "q": "Can you install new flooring over my old tile?", "a": "Sometimes. If the old tile is flat, firmly stuck down and the extra height won't cause problems at doors and appliances, some floors can go over it. Loose or cracked tile has to come up first." },
+        { "q": "Why does floor preparation matter so much?", "a": "Large tiles and vinyl plank show every dip in the subfloor. Leveling the slab or subfloor, and using an uncoupling or crack-isolation layer where needed, is what keeps tile from cracking and grout from failing later." },
+        { "q": "What grout should I choose?", "a": "Standard cement grout is fine with regular sealing. Stain-resistant and urethane or epoxy-based grouts cost more but resist staining and are a good choice for kitchen floors and showers. Grout color also changes the whole look of the tile." }
+      ]
+    },
+    {
+      "slug": "walk-in-showers",
+      "parent": "tallahassee-bathroom-remodel",
+      "showOnHome": true,
+      "icon": "🚿",
+      "title": "Walk-In Showers",
+      "seoName": "Walk-In Showers",
+      "shortDesc": "Tub-to-shower conversions, curbless entries, benches and glass, waterproofed properly behind the tile.",
+      "heroSub": "Tub-to-shower conversions, low-threshold and curbless showers, built-in benches and niches and frameless glass, all waterproofed properly behind the tile so the shower stays sound for the long haul.",
+      "metaDescription": "Walk-in showers in {city}, {state}: tub-to-shower conversions, curbless and accessible showers, benches and glass. Call {phone} to get started.",
+      "formServiceType": "Walk-in shower",
+      "related": ["tallahassee-bathroom-remodel", "tile-and-flooring", "countertops"],
+      "faqs": [
+        { "q": "Can you turn my bathtub into a walk-in shower?", "a": "Yes. Tub-to-shower conversions are one of our most common bathroom projects. The tub comes out, the drain and valve are adjusted, the area is waterproofed and the new shower is built in the same space or a slightly larger one." },
+        { "q": "What is a curbless shower?", "a": "A curbless shower has no step at the entry: the bathroom floor continues straight into the shower, which slopes gently to a drain. It's easier to use for anyone with limited mobility and suits wheelchairs or shower chairs. On a slab, the floor may need to be recessed to create the slope." },
+        { "q": "How do you keep a tile shower from leaking?", "a": "The tile and grout aren't the waterproof layer. Behind them we install a continuous waterproofing membrane on the walls and floor, sealed at seams, corners, niches and the drain, and we flood-test the pan before tiling." },
+        { "q": "Do I need a glass door?", "a": "Not always. A large walk-in shower can work with a fixed glass panel and an open entry. Smaller showers usually need a door to keep water in. Frameless glass looks cleaner and is easier to keep clean than framed enclosures." },
+        { "q": "What shower features are worth adding?", "a": "A built-in bench or fold-down seat, a recessed niche for bottles, a handheld shower on a slide bar and a valve that holds the water temperature steady are all practical upgrades that people use every day." }
+      ]
+    }
+  ],
+
+  "_areaHubNote": "Tallahassee only. No town pages; the hub lists neighborhoods (serviceAreas) and describes the housing across the city.",
+  "areaHub": {
+    "slug": "service-area",
+    "title": "Service Area",
+    "h1Html": "Remodeling Across<br/><span>{city}</span>",
+    "intro": "Kitchen and bathroom remodeling for homes throughout Tallahassee, from mid-century houses near downtown to newer homes on the city's east and south sides.",
+    "metaDescription": "Kitchen and bathroom remodeling across {city}: Midtown, Betton Hills, Killearn Estates, SouthWood and more. Free design consultation: {phone}.",
+    "faqs": [
+      { "q": "Do you work outside Tallahassee?", "a": "For now we focus on Tallahassee itself. If you're just outside the city, call with your address and we'll tell you whether we can take on your project." },
+      { "q": "My neighborhood isn't listed. Can you still help?", "a": "Very likely. The neighborhoods listed are examples, not the full list. If you have a Tallahassee address, give us a call." },
+      { "q": "Do you remodel older homes?", "a": "Yes. Older homes often have plumbing, wiring and framing surprises behind the walls, and we plan for that by inspecting carefully before the quote and explaining any findings as the work opens up." }
+    ]
+  },
+  "areaPages": [],
+
+  "areaPage": {
+    "hubTownsLabel": "Neighborhoods",
+    "hubTownsTitleHtml": "Where We Work in<br/>{city}",
+    "faqLabel": "Common Questions",
+    "hubFaqTitleHtml": "Service Area<br/>Questions, Answered."
+  },
+
+  "_legacyPending": {
+    "note": "Old pages not rebuilt, left as 404s by request (no redirect to the homepage). Paths unknown until the research JSON is supplied.",
+    "paths": []
+  },
+
+  "reviews": [],
+  "reviewSummary": { "rating": "", "count": "" },
+  "team": [],
+  "certifications": [],
+
+  "home": {
+    "heroBadge": "Kitchen & Bath Remodeling in {city}",
+    "heroBadgeLive": false,
+    "heroHeadlineHtml": "Kitchens & Baths<br/><span>Designed Around</span><br/>Your Home.",
+    "heroSub": "Kitchen and bathroom remodeling in {city}, from first sketch to final walkthrough. Start with a free design consultation at your home, then get a clear written quote.",
+    "heroFeatures": [
+      "Free in-home design consultation",
+      "Full kitchen and bathroom remodels",
+      "Cabinets, countertops and tile",
+      "Walk-in showers and accessible bathrooms",
+      "Clear written quotes before work starts"
+    ],
+    "heroCta": "📅 Book a Free Design Consultation",
+
+    "trustItems": [
+      { "icon": "🍳", "label": "Kitchen Remodeling" },
+      { "icon": "🛁", "label": "Bathroom Remodeling" },
+      { "icon": "📐", "label": "Free Design Consultations" },
+      { "icon": "♿", "label": "Accessible Design" },
+      { "icon": "📍", "label": "{city}, {state}" }
+    ],
+
+    "why": {
+      "label": "Why Homeowners Call Us",
+      "titleHtml": "Planned Carefully.<br/>Built to Last.",
+      "sub": "A remodel is a big decision. We make it easier with good design, honest planning and a tidy, well-run job site.",
+      "cards": [
+        { "icon": "📐", "number": "Design", "label": "Before Demolition", "desc": "Layout, storage and finishes are settled on paper before anything is torn out." },
+        { "icon": "📋", "number": "Clear", "label": "Written Quotes", "desc": "A detailed quote that spells out what's included, so there are no surprises." },
+        { "icon": "🧹", "number": "Tidy", "label": "Job Sites", "desc": "Work areas closed off, dust controlled and cleaned up at the end of each day." },
+        { "icon": "♿", "number": "Access", "label": "For Every Age", "desc": "Curbless showers, grab bars and smart layouts for aging in place." }
+      ]
+    },
+
+    "services": {
+      "label": "What We Do",
+      "titleHtml": "Kitchens, Baths and<br/>the Details in Between.",
+      "sub": "Complete remodels or single upgrades, designed to fit your home and the way you live.",
+      "linkText": "Learn More →",
+      "columns": 3
+    },
+
+    "process": {
+      "label": "How It Works",
+      "title": "From First Idea to Finished Room.",
+      "sub": "A clear process, so you always know what happens next.",
+      "steps": [
+        { "title": "Design Consultation", "desc": "We visit, measure and talk through what you want from the space. It's free." },
+        { "title": "Design & Selections", "desc": "Layout, cabinets, countertops, tile and fixtures chosen together." },
+        { "title": "Written Quote", "desc": "A detailed quote and schedule before any work is booked." },
+        { "title": "The Build", "desc": "Demolition through finishing, with your home protected and kept tidy." },
+        { "title": "Final Walkthrough", "desc": "We go over every detail with you and fix anything that isn't right." }
+      ]
+    },
+
+    "reviewsSection": { "label": "What Homeowners Say", "titleHtml": "Real {city} Projects.", "sub": "" },
+
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "Before You Remodel,<br/>Questions, Answered.",
+    "faqs": [
+      { "q": "Is the design consultation really free?", "a": "Yes. We come to your home, measure the space and talk through your ideas and priorities at no charge and with no obligation." },
+      { "q": "What should I have ready for the consultation?", "a": "Photos or saved ideas you like, a list of what frustrates you about the current room and a rough sense of your budget. If you're not sure about any of it, that's fine; working it out is part of the conversation." },
+      { "q": "Do you only do full remodels?", "a": "No. Alongside full kitchen and bathroom remodels, we take on focused projects such as new countertops, a tile backsplash, new flooring or converting a tub to a walk-in shower." },
+      { "q": "Which parts of Tallahassee do you serve?", "a": "Homes throughout the city, including Midtown, Betton Hills, Killearn Estates, SouthWood and the neighborhoods in between. Call with your address if you'd like to confirm." }
+    ],
+
+    "coverage": {
+      "label": "Service Area",
+      "titleHtml": "Remodeling Homes<br/>Across {city}",
+      "sub": "Kitchen and bathroom remodeling in neighborhoods throughout the city. Don't see yours? Call and ask.",
+      "linkText": "See Our Service Area →"
+    },
+
+    "finalCta": {
+      "titleHtml": "Start With a<br/>Free Design Consultation",
+      "text": "Call to book a visit, or send the form and we'll call you to set up a time.",
+      "buttonText": "Or Request a Free Quote →"
+    }
+  },
+
+  "servicePage": {
+    "breadcrumbHome": "Home",
+    "breadcrumbServices": "",
+    "defaultH1Html": "{serviceTitle}<br/><span>in {city}, {state}</span>",
+    "sidebarServicesTitle": "Other Services",
+    "childrenLabel": "{serviceTitle}",
+    "childrenTitleHtml": "Explore the Details",
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "{serviceTitle}<br/>Questions, Answered.",
+    "areasLabel": "Service Area",
+    "areasTitleHtml": "Remodeling Homes<br/>Across {city}",
+    "areasLinkText": "See Our Service Area →",
+    "relatedLabel": "Related Services",
+    "relatedTitleHtml": "You May Also Like",
+    "finalCta": {
+      "titleHtml": "Book Your Free<br/>Design Consultation",
+      "text": "Call now, or send the form and we'll call you to find a time that suits you.",
+      "buttonText": "Or Request a Free Quote →"
+    }
+  },
+
+  "leadForm": {
+    "title": "Get a Free Quote",
+    "subtitle": "Tell us about your project — we'll call to set up a design consultation",
+    "labels": { "name": "Your Name", "phone": "Phone Number", "address": "Property Address", "type": "Project Type", "notes": "About Your Project" },
+    "namePlaceholder": "Jane Smith",
+    "phonePlaceholder": "(850) 555-0000",
+    "addressPlaceholder": "Street address or zip code",
+    "serviceTypes": [
+      "Kitchen remodel", "Bathroom remodel", "Accessible / aging-in-place bathroom", "Cabinets", "Countertops",
+      "Tile & flooring", "Walk-in shower", "Not sure yet"
+    ],
+    "notesPlaceholder": "What you'd like to change, rough timing, anything you've already chosen...",
+    "submitText": "Request My Free Quote →",
+    "note": "🔒 Your info is private. No spam, ever.",
+    "successText": "✅ Thanks! We'll call you shortly to set up your consultation.",
+    "errorText": "Sorry, we couldn't send your request. Please call us:"
+  },
+
+  "footer": {
+    "serviceLine": "Serving {city}, {state}",
+    "disclaimers": [
+      "This site is a free service to assist homeowners in connecting with local service contractors. All contractors are independent, and this site makes no promises about any work performed.",
+      "Homeowners are responsible for checking that the contractor they hire holds the credentials and coverage required for the work being performed. All persons depicted in a photo or video are actors or models and not contractors listed on this site."
+    ]
+  },
+
+  "seo": {
+    "pages": {
+      "home": {
+        "title": "Kitchen & Bath Remodeling {city}, {state} | {phone}",
+        "description": "Kitchen and bathroom remodeling in {city}, {state}: cabinets, countertops, tile, walk-in showers and accessible design. Book a free design consultation."
+      },
+      "service": {
+        "title": "{seoName} {city}, {state} | {phone}",
+        "description": "{serviceTitle} in {city}, {state}. Call {phone} to book a free design consultation."
+      },
+      "area": {
+        "title": "Remodeling {town}, {state} | {phone}",
+        "description": "Kitchen and bathroom remodeling in {town}, {state}. Call {phone}."
+      },
+      "service-area": { "title": "Service Area: {city}, {state} | {businessName}", "description": "Kitchen and bathroom remodeling across {city}, {state}. Call {phone}." },
+      "privacy": { "title": "Privacy Policy | {businessName}", "description": "" }
+    },
+    "schema": {
+      "type": "HomeAndConstructionBusiness",
+      "name": "{businessName}",
+      "description": "Kitchen and bathroom remodeling in {city}, {state}.",
+      "priceRange": "",
+      "openingHours": "",
+      "streetAddress": "",
+      "postalCode": "",
+      "geo": { "latitude": "", "longitude": "" }
+    }
+  },
+
+  "contentRules": {
+    "bannedWords": [
+      "24/7", "emergency", "same-day", "same day", "certified", "certification", "licensed", "license", "insured", "bonded",
+      "guarantee", "guaranteed", "warranty", "warranties", "warrant", "years in business", "family-owned",
+      "award-winning", "top-rated", "best-rated", "ADA-compliant"
+    ],
+    "bannedPatterns": [
+      "\\d+\\s?%",
+      "\\$\\s?\\d",
+      "\\d+\\+?\\s+years",
+      "\\d[\\d,]*\\+?\\s+(jobs|homes|customers|projects|kitchens|bathrooms|remodels)",
+      "\\b(reviews?|stars?|ratings?)\\b"
+    ],
+    "linkCheck": { "strict": true, "allowMissing": ["/privacy/"] }
+  }
+}

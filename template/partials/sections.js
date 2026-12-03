@@ -69,6 +69,14 @@ function serviceCards(ctx, services) {
 }
 
 // "Serving all of {city}" neighbourhood tags.
+// Optional link to the service-area hub under the area tags. Renders only
+// when linkText is set in config, so sites without it are unchanged.
+function hubLink(ctx, linkText) {
+  const { cfg, t } = ctx;
+  if (!linkText || !cfg.areaHub) return '';
+  return `    <p class="section-sub"><a class="service-link" href="/${cfg.areaHub.slug}/">${t(linkText)}</a></p>\n`;
+}
+
 function coverage(ctx) {
   const { cfg, t, raw, esc } = ctx;
   const c = cfg.home.coverage;
@@ -82,7 +90,7 @@ function coverage(ctx) {
     <div class="neighborhoods">
 ${cfg.serviceAreas.map((a) => `      <span class="neighborhood-tag">${esc(a)}</span>`).join('\n')}
     </div>
-  </div>
+${hubLink(ctx, c.linkText)}  </div>
 </section>`;
 }
 
@@ -139,7 +147,7 @@ function breadcrumb(ctx) {
 }
 
 // Compact "Areas we serve" strip (plain tags; area pages come later).
-function areasStrip(ctx, { label, titleHtml }) {
+function areasStrip(ctx, { label, titleHtml, linkText }) {
   const { cfg, t, raw, esc } = ctx;
   return `
 <!-- AREAS -->
@@ -150,7 +158,7 @@ function areasStrip(ctx, { label, titleHtml }) {
     <div class="neighborhoods">
 ${cfg.serviceAreas.map((a) => `      <span class="neighborhood-tag">${esc(a)}</span>`).join('\n')}
     </div>
-  </div>
+${hubLink(ctx, linkText)}  </div>
 </section>`;
 }
 

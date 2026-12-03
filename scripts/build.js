@@ -69,7 +69,10 @@ for (const a of cfg.areaPages || []) {
   });
 }
 if (cfg.areaHub) {
-  if (pages.some((p) => p.type === 'area')) {
+  // With town pages: built once one exists. Without any (areaPages empty):
+  // a standalone hub listing neighborhoods, built once its copy exists.
+  const standalone = !(cfg.areaPages || []).length && cfg.areaHub.bodyHtml;
+  if (pages.some((p) => p.type === 'area') || standalone) {
     pages.push({ type: 'service-area', template: 'area-hub', path: `/${cfg.areaHub.slug}/`, legacyPath: cfg.areaHub.legacyPath, hub: cfg.areaHub });
   } else {
     skipped.push(cfg.areaHub.slug);
@@ -147,6 +150,10 @@ function validateConfig(c) {
   }
   for (const s of c.services) {
     if (s.parent && !c.services.some((p) => p.slug === s.parent)) fail(`service "${s.slug}": parent "${s.parent}" is not a service slug`);
+    for (let p = s, seen = new Set(); p && p.parent; p = c.services.find((o) => o.slug === p.parent)) {
+      if (seen.has(p.slug)) fail(`service "${s.slug}": parent chain loops back on itself`);
+      seen.add(p.slug);
+    }
   }
   if (c.areaPages) {
     if (!Array.isArray(c.areaPages)) fail('config.json: "areaPages" must be an array');
@@ -252,10 +259,13 @@ function crumbsFor(page, fill) {
     const s = page.service;
     const trail = [home];
     if (sp.breadcrumbServices) trail.push({ name: fill(sp.breadcrumbServices), href: sp.servicesHref || '/' });
-    if (s.parent) {
-      const parent = cfg.services.find((p) => p.slug === s.parent);
-      trail.push({ name: fill(parent.title), href: `/${parent.slug}/` });
+    // Every ancestor, outermost first (Services hub › Kitchen › Countertops).
+    const ancestors = [];
+    for (let p = s; p.parent; ) {
+      p = cfg.services.find((o) => o.slug === p.parent);
+      ancestors.unshift(p);
     }
+    for (const parent of ancestors) trail.push({ name: fill(parent.title), href: `/${parent.slug}/` });
     trail.push({ name: fill('{serviceTitle}'), href: page.path });
     return trail;
   }
@@ -349,14 +359,14 @@ function runContentChecks() {
   const errors = [];
   const warnings = [];
 
-  // 1. Banned wording: title, meta description and the visible page, minus
-  //    the footer (its legal disclaimer mentions licences and guarantees).
+  // 1. Banned wording: title, meta description and the whole visible page,
+  //    footer included.
   const banned = [
     ...(rules.bannedWords || []).map((w) => ({ label: w, re: new RegExp(`(^|[^a-z0-9])${w.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}($|[^a-z0-9])`, 'i') })),
     ...(rules.bannedPatterns || []).map((p) => ({ label: p, re: new RegExp(p, 'i') })),
   ];
   for (const b of built) {
-    const text = [b.title, b.description, visibleText(b.html.replace(/<footer[\s\S]*?<\/footer>/i, ''))].join(' \n ');
+    const text = [b.title, b.description, visibleText(b.html)].join(' \n ');
     for (const { label, re } of banned) {
       const m = text.match(re);
       if (m) {

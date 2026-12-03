@@ -43,10 +43,10 @@ ${trustBar(ctx)}${body}
 <section class="section services-section">
   <div class="section-inner">
     <div class="section-label">${t(ap.hubTownsLabel || 'Areas We Serve')}</div>
-    <h2 class="section-title">${raw(ap.hubTownsTitleHtml || 'Find Your Town')}</h2>
+    <h2 class="section-title">${raw(ap.hubTownsTitleHtml || 'Find Your Town')}</h2>${cards ? `
     <div class="services-grid">
 ${cards}
-    </div>
+    </div>` : ''}
     <div class="neighborhoods">
 ${cfg.serviceAreas.map((a) => `      <span class="neighborhood-tag">${esc(a)}</span>`).join('\n')}
     </div>

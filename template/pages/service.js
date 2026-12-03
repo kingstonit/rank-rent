@@ -71,7 +71,7 @@ ${sidebarLinks}
   </div>
 </section>${subServices}
 ${faqs}
-${areasStrip(ctx, { label: sp.areasLabel, titleHtml: sp.areasTitleHtml })}
+${areasStrip(ctx, { label: sp.areasLabel, titleHtml: sp.areasTitleHtml, linkText: sp.areasLinkText })}
 
 <!-- RELATED SERVICES -->
 <section class="section services-section">

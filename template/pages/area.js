@@ -54,6 +54,6 @@ ${serviceCards(ctx, topLevel)}
   </div>
 </section>
 ${faqSection(ctx, { label: ap.faqLabel || 'Common Questions', titleHtml: ap.faqTitleHtml || '{town}<br/>Questions, Answered.', faqs: a.faqs })}
-${areasStrip(ctx, { label: sp.areasLabel || 'Areas We Serve', titleHtml: sp.areasTitleHtml || 'Serving {city}' })}
+${areasStrip(ctx, { label: sp.areasLabel || 'Areas We Serve', titleHtml: sp.areasTitleHtml || 'Serving {city}', linkText: sp.areasLinkText })}
 ${finalCta(ctx, sp.finalCta)}`;
 };
