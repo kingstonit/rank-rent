@@ -41,7 +41,7 @@
       "shortDesc": "{city} basements flood — especially after heavy rains or sump pump failure. We remove water, dry the structure, and prevent mold.",
       "heroSub": "Every hour water sits in your basement, it soaks deeper into drywall, framing and flooring. We pump it out, dry it out and stop mold before it starts — 24/7 across {city}.",
       "metaDescription": "Flooded basement in {city}? 24/7 water extraction, drying and cleanup. We respond within {responseTime}. Call {phone} now.",
-      "formDamageType": "Flooded basement",
+      "formServiceType": "Flooded basement",
       "bodyHtml": [
         "<h2>Water in Your Basement? Do This Right Now</h2>",
         "<div class='callout'><ol>",
@@ -131,11 +131,17 @@
   "team": [],
   "certifications": [],
 
+  "topBar": {
+    "enabled": true,
+    "text": "⚡ Emergency Water Damage? We Respond in {responseMinutes} Minutes or Less —",
+    "linkText": "Call {phone} Now"
+  },
+  "header": { "phoneLabel": "Available 24/7 — We Answer Every Call" },
+  "mobileCta": { "text": "⚡ Call Now — {phone} — Available 24/7" },
+
   "home": {
-    "topbarText": "⚡ Emergency Water Damage? We Respond in {responseMinutes} Minutes or Less —",
-    "topbarLinkText": "Call {phone} Now",
-    "phoneLabel": "Available 24/7 — We Answer Every Call",
     "heroBadge": "Responding Now in {city}",
+    "heroBadgeLive": true,
     "heroHeadlineHtml": "Water Damage?<br/><span>We're There</span><br/>in {responseMinutes} Min.",
     "heroSub": "{city}'s fastest emergency water damage restoration. One call stops the clock on damage — 24 hours a day, 7 days a week, including holidays.",
     "heroFeatures": [
@@ -207,17 +213,17 @@
 
   "servicePage": {
     "breadcrumbHome": "Home",
+    "breadcrumbServices": "Services",
+    "servicesHref": "/#services",
     "defaultH1Html": "{serviceTitle}<br/><span>in {city}</span>",
-    "sidebar": {
-      "title": "Need Help Right Now?",
-      "text": "Call now and a team is dispatched immediately. We respond within {responseMinutes} minutes, 24/7.",
-      "buttonText": "☎ Call Now",
-      "note": "Free assessment · We work with your insurance"
-    },
+    "sidebarServicesTitle": "Other Services",
     "faqLabel": "Common Questions",
     "faqTitleHtml": "{serviceTitle}<br/>Questions, Answered.",
-    "otherLabel": "Other Services",
-    "otherTitleHtml": "More Ways We Help<br/>{city} Homeowners."
+    "areasLabel": "Areas We Serve",
+    "areasTitleHtml": "Serving All of {city}<br/>and Surrounding Areas",
+    "relatedLabel": "Related Services",
+    "relatedTitleHtml": "More Ways We Help<br/>{city} Homeowners.",
+    "finalCta": {}
   },
 
   "leadForm": {
@@ -226,7 +232,14 @@
     "namePlaceholder": "John Smith",
     "phonePlaceholder": "(313) 555-0000",
     "addressPlaceholder": "{city} address or zip code",
-    "damageTypes": [
+    "labels": {
+      "name": "Your Name",
+      "phone": "Phone Number",
+      "address": "Property Address",
+      "type": "Type of Damage",
+      "notes": "Anything else?"
+    },
+    "serviceTypes": [
       "Flooded basement", "Burst pipe", "Sewage backup", "Roof leak / ceiling damage",
       "Appliance overflow", "Storm damage", "Mold remediation", "Other"
     ],

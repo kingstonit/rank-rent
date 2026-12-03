@@ -8,7 +8,7 @@ module.exports = ({ cfg, t, tel }) => `
     </a>
     <div class="header-cta">
       <a class="phone-number" href="${tel}">${t('{phone}')}</a>
-      <span class="phone-label">${t(cfg.home.phoneLabel)}</span>
+      <span class="phone-label">${t(cfg.header.phoneLabel)}</span>
     </div>
   </div>
 </header>`;

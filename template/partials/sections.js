@@ -1,31 +1,35 @@
 // Page sections shared by home and service pages.
 const leadForm = require('./lead-form');
 
-// Hero: badge, H1, sub, ticked features, call button, lead form card.
-// opts: { headlineHtml, sub, breadcrumbHtml, formSelected }
+// Hero: breadcrumb (optional), badge, H1, sub, ticked features, call button,
+// and the lead form card on the right.
+// opts: { headlineHtml, sub, breadcrumbHtml, formSelected,
+//         withForm = true, withFeatures = true }
 function hero(ctx, opts) {
   const { cfg, t, raw, tel } = ctx;
   const h = cfg.home;
-  const features = h.heroFeatures
-    .map((f) => `        <div class="hero-feature"><div class="check">✓</div> ${t(f)}</div>`)
-    .join('\n');
+  const withForm = opts.withForm !== false;
+  const features = opts.withFeatures === false
+    ? ''
+    : `
+      <div class="hero-features">
+${h.heroFeatures.map((f) => `        <div class="hero-feature"><div class="check">✓</div> ${t(f)}</div>`).join('\n')}
+      </div>`;
+  const form = withForm ? `
+    <!-- LEAD FORM -->${leadForm(ctx, { selected: opts.formSelected })}` : '';
   return `
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-inner">
+  <div class="hero-inner${withForm ? '' : ' hero-inner--solo'}">
     <div class="hero-content">${opts.breadcrumbHtml || ''}
       <div class="hero-badge">
-        <span class="dot"></span>
+        ${h.heroBadgeLive ? '<span class="dot"></span>' : ''}
         ${t(h.heroBadge)}
       </div>
       <h1>${raw(opts.headlineHtml)}</h1>
-      <p class="hero-sub">${t(opts.sub)}</p>
-      <div class="hero-features">
-${features}
-      </div>
+      <p class="hero-sub">${t(opts.sub)}</p>${features}
       <a class="cta-btn-large" href="${tel}">${t(h.heroCta)}</a>
-    </div>
-    <!-- LEAD FORM -->${leadForm(ctx, { selected: opts.formSelected })}
+    </div>${form}
   </div>
 </section>`;
 }
@@ -82,10 +86,11 @@ ${cfg.serviceAreas.map((a) => `      <span class="neighborhood-tag">${esc(a)}</s
 </section>`;
 }
 
-// Red closing CTA: big phone number + callback button.
-function finalCta(ctx) {
+// Accent-coloured closing CTA: big phone number + button to the form.
+// override: { titleHtml, text, buttonText } replaces the homepage wording.
+function finalCta(ctx, override) {
   const { cfg, t, raw, tel } = ctx;
-  const f = cfg.home.finalCta;
+  const f = { ...cfg.home.finalCta, ...(override || {}) };
   return `
 <!-- FINAL CTA -->
 <section class="final-cta">
@@ -96,4 +101,20 @@ function finalCta(ctx) {
 </section>`;
 }
 
-module.exports = { hero, trustBar, serviceCards, coverage, finalCta };
+// Compact "Areas we serve" strip (plain tags; area pages come later).
+function areasStrip(ctx, { label, titleHtml }) {
+  const { cfg, t, raw, esc } = ctx;
+  return `
+<!-- AREAS -->
+<section class="section areas-strip">
+  <div class="section-inner">
+    <div class="section-label">${t(label)}</div>
+    <h2 class="section-title">${raw(titleHtml)}</h2>
+    <div class="neighborhoods">
+${cfg.serviceAreas.map((a) => `      <span class="neighborhood-tag">${esc(a)}</span>`).join('\n')}
+    </div>
+  </div>
+</section>`;
+}
+
+module.exports = { hero, trustBar, serviceCards, coverage, finalCta, areasStrip };

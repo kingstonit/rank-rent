@@ -33,7 +33,7 @@ module.exports = (ctx) => {
 <!-- TESTIMONIALS -->
 <section class="section testimonials-section">
   <div class="section-inner">
-    <div class="section-label" style="color:var(--gold);">${t(h.reviewsSection.label)}</div>
+    <div class="section-label" style="color:var(--highlight);">${t(h.reviewsSection.label)}</div>
     <h2 class="section-title">${raw(h.reviewsSection.titleHtml)}</h2>
     ${h.reviewsSection.sub ? `<p class="section-sub">${t(h.reviewsSection.sub)}</p>` : ''}
     <div class="reviews-grid">
@@ -68,12 +68,12 @@ ${whyCards}
 </section>
 
 <!-- SERVICES -->
-<section class="section services-section">
+<section class="section services-section" id="services">
   <div class="section-inner">
     <div class="section-label">${t(h.services.label)}</div>
     <h2 class="section-title">${raw(h.services.titleHtml)}</h2>
     <p class="section-sub">${t(h.services.sub)}</p>
-    <div class="services-grid">
+    <div class="services-grid${h.services.columns === 4 ? ' services-grid--4' : ''}">
 ${serviceCards(ctx, cfg.services)}
     </div>
   </div>

@@ -1,14 +1,22 @@
-// Service page (/<slug>/). Same hero, trust bar, coverage and closing CTA as
-// the homepage, plus: breadcrumb, long-form body with a sticky call card,
-// FAQ accordion (hidden if no faqs) and links to the other services.
-const { hero, trustBar, serviceCards, coverage, finalCta } = require('../partials/sections');
+// Service page (/<slug>/).
+// Hero (breadcrumb, H1, intro, call button) → trust bar → body copy with a
+// sidebar (quote form + other services) → FAQ accordion → areas strip →
+// related services → closing quote band.
+// On mobile the sidebar stacks under the body copy.
+const { hero, trustBar, serviceCards, finalCta, areasStrip } = require('../partials/sections');
+const leadForm = require('../partials/lead-form');
 
 module.exports = (ctx) => {
-  const { cfg, t, raw, esc, tel, service: s } = ctx;
+  const { cfg, t, raw, esc, service: s } = ctx;
   const sp = cfg.servicePage;
+  const others = cfg.services.filter((o) => o.slug !== s.slug);
 
   const breadcrumb = `
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">${t(sp.breadcrumbHome)}</a><span class="sep">›</span>${t('{serviceTitle}')}</nav>`;
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">${t(sp.breadcrumbHome)}</a><span class="sep">›</span><a href="${esc(sp.servicesHref)}">${t(sp.breadcrumbServices)}</a><span class="sep">›</span><span aria-current="page">${t('{serviceTitle}')}</span></nav>`;
+
+  const sidebarLinks = others
+    .map((o) => `          <li><a href="/${o.slug}/">${esc(o.icon || '')} ${t(o.title)}</a></li>`)
+    .join('\n');
 
   const faqs = s.faqs.length
     ? `
@@ -31,13 +39,19 @@ ${s.faqs
 </section>`
     : '';
 
-  const others = cfg.services.filter((o) => o.slug !== s.slug);
+  // Related: config list of slugs, else the next three services in order.
+  const bySlug = Object.fromEntries(cfg.services.map((o) => [o.slug, o]));
+  const related = (s.related && s.related.length
+    ? s.related.map((slug) => bySlug[slug])
+    : others.slice(0, 3)
+  ).slice(0, 3);
 
   return `${hero(ctx, {
     breadcrumbHtml: breadcrumb,
     headlineHtml: s.h1Html || sp.defaultH1Html,
     sub: s.heroSub || s.shortDesc,
-    formSelected: s.formDamageType,
+    withForm: false,
+    withFeatures: false,
   })}
 ${trustBar(ctx)}
 
@@ -47,29 +61,28 @@ ${trustBar(ctx)}
     <article class="prose">
 ${raw(s.bodyHtml)}
     </article>
-    <aside class="sidebar">
-      <div class="sidebar-card">
-        <h3>${t(sp.sidebar.title)}</h3>
-        <p>${t(sp.sidebar.text)}</p>
-        <a class="sidebar-phone" href="${tel}">${t('{phone}')}</a>
-        <a class="cta-btn-large" href="${tel}">${t(sp.sidebar.buttonText)}</a>
-        <p class="sidebar-note">${t(sp.sidebar.note)}</p>
+    <aside class="sidebar">${leadForm(ctx, { selected: s.formServiceType })}
+      <div class="sidebar-links">
+        <h3>${t(sp.sidebarServicesTitle)}</h3>
+        <ul>
+${sidebarLinks}
+        </ul>
       </div>
     </aside>
   </div>
 </section>
 ${faqs}
+${areasStrip(ctx, { label: sp.areasLabel, titleHtml: sp.areasTitleHtml })}
 
-<!-- OTHER SERVICES -->
-<section class="section">
+<!-- RELATED SERVICES -->
+<section class="section services-section">
   <div class="section-inner">
-    <div class="section-label">${t(sp.otherLabel)}</div>
-    <h2 class="section-title">${raw(sp.otherTitleHtml)}</h2>
+    <div class="section-label">${t(sp.relatedLabel)}</div>
+    <h2 class="section-title">${raw(sp.relatedTitleHtml)}</h2>
     <div class="services-grid">
-${serviceCards(ctx, others)}
+${serviceCards(ctx, related)}
     </div>
   </div>
 </section>
-${coverage(ctx)}
-${finalCta(ctx)}`;
+${finalCta(ctx, sp.finalCta)}`;
 };

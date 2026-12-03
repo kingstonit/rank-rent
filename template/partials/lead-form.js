@@ -2,10 +2,11 @@
 // If leadFormEndpoint is set, the form POSTs JSON to it. If it is empty, the
 // form shows the "please call" message instead of faking a success, so a
 // lead is never silently dropped.
-// opts.selected: a damageTypes entry to pre-select (used on service pages).
+// opts.selected: a serviceTypes entry to pre-select (used on service pages).
 module.exports = ({ cfg, t, tel, esc, page }, opts = {}) => {
   const f = cfg.leadForm;
-  const options = f.damageTypes
+  const L = f.labels;
+  const options = f.serviceTypes
     .map((d) => `<option${d === opts.selected ? ' selected' : ''}>${t(d)}</option>`)
     .join('\n            ');
   return `
@@ -16,26 +17,26 @@ module.exports = ({ cfg, t, tel, esc, page }, opts = {}) => {
       </div>
       <form id="lead-form" data-endpoint="${esc(cfg.leadFormEndpoint || '')}" data-site="${esc(cfg.domain)}" data-page="${esc(page.path)}">
         <div class="form-group">
-          <label for="lf-name">Your Name</label>
+          <label for="lf-name">${t(L.name)}</label>
           <input id="lf-name" type="text" name="name" placeholder="${t(f.namePlaceholder)}" autocomplete="name" required/>
         </div>
         <div class="form-group">
-          <label for="lf-phone">Phone Number</label>
+          <label for="lf-phone">${t(L.phone)}</label>
           <input id="lf-phone" type="tel" name="phone" placeholder="${t(f.phonePlaceholder)}" autocomplete="tel" required/>
         </div>
         <div class="form-group">
-          <label for="lf-address">Property Address</label>
+          <label for="lf-address">${t(L.address)}</label>
           <input id="lf-address" type="text" name="address" placeholder="${t(f.addressPlaceholder)}" autocomplete="street-address" required/>
         </div>
         <div class="form-group">
-          <label for="lf-type">Type of Damage</label>
-          <select id="lf-type" name="damage_type">
+          <label for="lf-type">${t(L.type)}</label>
+          <select id="lf-type" name="service_type">
             <option value="">— Select one —</option>
             ${options}
           </select>
         </div>
         <div class="form-group">
-          <label for="lf-notes">Anything else?</label>
+          <label for="lf-notes">${t(L.notes)}</label>
           <textarea id="lf-notes" name="notes" placeholder="${t(f.notesPlaceholder)}"></textarea>
         </div>
         <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;"/>

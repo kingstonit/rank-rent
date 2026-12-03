@@ -1,0 +1,348 @@
+{
+  "_comment": "Copy strings may use tokens: {city} {state} {phone} {phoneHref} {businessName} {niche}. responseTimePromise is empty, so {responseTime}/{responseMinutes} are not available. Empty arrays/strings hide their section.",
+
+  "domain": "atlantasprayfoaminsulationpros.com",
+  "businessName": "Atlanta Spray Foam Insulation Pros",
+  "niche": "Spray Foam Insulation",
+  "city": "Atlanta",
+  "state": "GA",
+  "phone": "(404) 555-0199",
+  "phoneHref": "+14045550199",
+  "responseTimePromise": "",
+  "leadFormEndpoint": "",
+
+  "theme": {
+    "brandDark": "#14231c",
+    "brandMid": "#1d3a2c",
+    "brandEnd": "#28503c",
+    "brandShadow": "rgba(20,35,28,0.25)",
+    "accent": "#c2410c",
+    "accentDark": "#9a3412",
+    "accentLight": "#fb923c",
+    "accentGlow": "rgba(194,65,12,0.45)",
+    "accentSoft": "rgba(194,65,12,0.3)",
+    "highlight": "#f5b82e",
+    "offWhite": "#f6f5f1",
+    "border": "#e4e2dc"
+  },
+
+  "brand": {
+    "logoMain": "{city} Spray Foam",
+    "logoSub": "Insulation Pros",
+    "footerName": "{businessName}"
+  },
+
+  "topBar": { "enabled": false, "text": "", "linkText": "" },
+  "header": { "phoneLabel": "Call for a Free Estimate" },
+  "mobileCta": { "text": "📞 Get a Free Quote — {phone}" },
+
+  "serviceAreas": [
+    "Atlanta", "Marietta", "Alpharetta", "Roswell", "Sandy Springs",
+    "Decatur", "Smyrna", "Kennesaw", "Duluth", "Lawrenceville"
+  ],
+
+  "services": [
+    {
+      "slug": "open-cell-spray-foam",
+      "icon": "🏠",
+      "title": "Open-Cell Spray Foam",
+      "seoName": "Open-Cell Foam",
+      "shortDesc": "Lightweight foam that expands to fill every gap and crack. A strong air seal for attics and interior walls at a lower cost per inch.",
+      "heroSub": "Soft, expanding foam that seals the gaps and cracks where your cooled air escapes. A cost-effective way to insulate attics and interior walls in {city} homes.",
+      "metaDescription": "Open-cell spray foam insulation in {city}, {state}. Seals air leaks in attics and walls at a lower cost than closed-cell foam. Free quotes: {phone}.",
+      "formServiceType": "",
+      "related": ["closed-cell-spray-foam", "attic-insulation", "wall-insulation"],
+      "faqs": [
+        { "q": "What is the difference between open-cell and closed-cell spray foam?", "a": "Open-cell foam is lighter and softer, with tiny cells left open, so it costs less and stays slightly flexible. Closed-cell foam is denser and rigid, insulates more per inch and also resists moisture. Many homes use both, each where it fits best." },
+        { "q": "Is open-cell spray foam a good choice for an Atlanta attic?", "a": "Often, yes. Sprayed on the underside of the roof deck, it creates a sealed attic that stays much closer to indoor temperature, which helps when your ductwork and air handler sit up there. We confirm ventilation and code requirements for your home before recommending it." },
+        { "q": "Does open-cell foam stop moisture?", "a": "Not on its own. It blocks air movement, which cuts down on humid air getting in, but water vapor can still pass through it slowly. Where a true moisture barrier is needed, such as a crawl space, closed-cell foam is usually the better fit." },
+        { "q": "Will open-cell foam make my house quieter?", "a": "It tends to help. Its soft, spongy structure absorbs sound, so homeowners often notice less outside noise and quieter interior walls once it's in." },
+        { "q": "How long before we can go back into the house?", "a": "Plan to stay out while the foam is sprayed and for the re-entry period the manufacturer sets, which is often about a day. We'll give you the exact timing for the product used on your job." }
+      ]
+    },
+    {
+      "slug": "closed-cell-spray-foam",
+      "icon": "🧱",
+      "title": "Closed-Cell Spray Foam",
+      "seoName": "Closed-Cell Foam",
+      "shortDesc": "Dense, rigid foam with a higher R-value per inch that also blocks moisture. Ideal for crawl spaces, basements and metal buildings.",
+      "heroSub": "Dense, rigid foam that insulates, air-seals and resists moisture in a single layer. The go-to choice for crawl spaces, rim joists, basements and metal buildings.",
+      "metaDescription": "Closed-cell spray foam in {city}, {state}: rigid insulation that also resists moisture. For crawl spaces, rim joists and metal buildings. Free quotes: {phone}.",
+      "formServiceType": "",
+      "related": ["crawl-space-insulation", "commercial-spray-foam", "open-cell-spray-foam"],
+      "faqs": [
+        { "q": "Why does closed-cell foam cost more than open-cell?", "a": "It takes more material to fill the same space, because the foam is much denser. In return you get more insulating value per inch, a moisture-resistant layer and a harder, more durable surface." },
+        { "q": "Can closed-cell foam be used where it might get wet?", "a": "It holds up far better than most insulation. Its closed cells resist absorbing water, which is why it's common on crawl space and basement walls. It doesn't replace fixing a leak or a drainage problem, though." },
+        { "q": "Does closed-cell foam make walls stronger?", "a": "Because it cures rigid and bonds to the framing, it can add some stiffness to walls and roof decks. Treat that as a bonus, not a structural repair, and never rely on it in place of proper framing." },
+        { "q": "Where in my house does closed-cell make the most sense?", "a": "Places where moisture or limited depth is the issue: crawl space walls, rim joists, basement walls, and shallow wall or roof cavities where you need the most insulation in the least space." },
+        { "q": "Is closed-cell foam safe once it has cured?", "a": "Once fully cured it is generally considered inert. Occupants should stay out during spraying and for the curing time the manufacturer specifies, and the crew wears protective equipment while applying it." }
+      ]
+    },
+    {
+      "slug": "attic-insulation",
+      "icon": "🔥",
+      "title": "Attic Insulation",
+      "shortDesc": "Atlanta attics bake in summer. Foaming the roof deck brings the attic inside your home's envelope and takes load off your AC.",
+      "heroSub": "When the sun beats down on your roof, an unsealed attic pushes heat straight into the rooms below. Spray foam stops it at the roof line so your AC isn't fighting a losing battle.",
+      "metaDescription": "Attic spray foam insulation in {city}, {state}. Keep summer heat out, cool down upstairs rooms and protect attic ductwork. Free, no-obligation quotes: {phone}.",
+      "formServiceType": "Attic insulation",
+      "related": ["open-cell-spray-foam", "insulation-removal", "closed-cell-spray-foam"],
+      "faqs": [
+        { "q": "Should the foam go on the roof deck or the attic floor?", "a": "It depends on what's in your attic. If your air handler and ducts are up there, foaming the roof deck brings them inside the insulated space. If the attic is empty, insulating the floor can be the simpler option. We look at your setup and explain both before you decide." },
+        { "q": "Will a sealed attic cause moisture problems?", "a": "Done correctly, no, but sealing changes how the attic behaves, so the details matter. We check for roof leaks, bath fans venting into the attic and fuel-burning equipment that needs combustion air, and we follow local code for sealed attics." },
+        { "q": "Do I need to remove my old attic insulation first?", "a": "When foaming the roof deck, old insulation on the attic floor can sometimes stay. If it's damp, moldy or contaminated by pests, or if we're insulating the floor itself, removal is usually the better move." },
+        { "q": "Why are my upstairs rooms so much hotter than downstairs?", "a": "Rising heat plays a part, but the bigger culprit is usually a hot attic. Leaky ceilings and ducts running through a baking attic both push heat into upstairs rooms, and sealing the attic deals with both." },
+        { "q": "Can you insulate an attic with a finished bonus room?", "a": "Usually. Bonus rooms have knee walls, sloped ceilings and small attic pockets that are often poorly insulated. Spray foam is well suited to sealing those awkward areas, and we'll check access during the inspection." }
+      ]
+    },
+    {
+      "slug": "crawl-space-insulation",
+      "icon": "💧",
+      "title": "Crawl Space Insulation & Encapsulation",
+      "seoName": "Crawl Space Foam",
+      "shortDesc": "Georgia humidity turns crawl spaces into a source of damp, musty air and cold floors. We seal and insulate to keep it dry.",
+      "heroSub": "Humid air pouring through crawl space vents leads to damp wood, musty smells and cold floors. Sealing and insulating the crawl space keeps the area under your home dry and stable.",
+      "metaDescription": "Crawl space insulation and encapsulation in {city}, {state}. Control humidity, musty odors and cold floors with a sealed, insulated crawl space. Free quotes: {phone}.",
+      "formServiceType": "Crawl space insulation / encapsulation",
+      "related": ["closed-cell-spray-foam", "insulation-removal", "attic-insulation"],
+      "faqs": [
+        { "q": "What is crawl space encapsulation?", "a": "It means sealing the crawl space off from outside air: a heavy vapor barrier over the ground and up the walls, closed vents and sealed gaps, plus a way to keep the air dry, such as a dehumidifier. The space is then insulated, often with spray foam on the walls and rim joist." },
+        { "q": "Aren't crawl space vents supposed to stay open?", "a": "Vents were meant to dry crawl spaces out, but in a humid summer they often let in moist air that condenses on the cooler surfaces under the house. That's why many homes in humid climates do better with a sealed crawl space. Local code still applies, and we follow it." },
+        { "q": "Why is the fiberglass under my floor falling down?", "a": "Batts under the floor soak up moisture from humid crawl space air, get heavy and sag or drop. Once wet, they also stop insulating well. A sealed, insulated crawl space fixes the root problem instead of replacing the batts again." },
+        { "q": "Do I need a dehumidifier after encapsulation?", "a": "Most sealed crawl spaces need some way to control humidity, either a dedicated dehumidifier or a small supply of conditioned air, depending on the home and local code. We'll recommend the right option for yours." },
+        { "q": "What about termites?", "a": "Termite inspection access matters in Georgia. Before insulating crawl space walls, we talk through how to keep inspection areas visible and check that the work fits the terms of your termite protection plan." },
+        { "q": "What if water is getting into my crawl space?", "a": "Standing water or regular flooding has to be fixed first with grading, gutters or drainage. Encapsulation controls humidity and air movement; it is not a substitute for keeping liquid water out." }
+      ]
+    },
+    {
+      "slug": "wall-insulation",
+      "icon": "📐",
+      "title": "Wall Insulation",
+      "shortDesc": "Spray foam in new-build and renovation walls stops the drafts and air leaks that standard batts leave behind.",
+      "heroSub": "Building, adding on or taking a room down to the studs? That's the moment to get your walls right. Spray foam fills each cavity, seals around outlets and framing, and stops drafts for good.",
+      "metaDescription": "Spray foam wall insulation in {city}, {state} for new builds, additions and remodels. Seal drafts and air leaks in every stud bay. Free quotes: {phone}.",
+      "formServiceType": "Wall insulation",
+      "related": ["open-cell-spray-foam", "closed-cell-spray-foam", "attic-insulation"],
+      "faqs": [
+        { "q": "Can you spray foam into my existing finished walls?", "a": "Standard spray foam needs open stud cavities, so it's best done during new construction, an addition or a remodel when the drywall is off. If your walls are finished, ask about your options during the estimate." },
+        { "q": "Open-cell or closed-cell for walls?", "a": "Open-cell is a cost-effective, sound-dampening choice for most walls. Closed-cell earns its place where cavities are shallow and you need more insulation per inch, or where moisture is a concern." },
+        { "q": "When in a build should the foam go in?", "a": "After framing, rough plumbing, electrical and HVAC are done and inspected, and before drywall. We coordinate with your builder so the walls are ready and nothing gets covered too early." },
+        { "q": "Does foam in the walls need to be covered?", "a": "Yes. In living spaces, building codes generally require foam to sit behind a thermal barrier such as drywall. In new construction and remodels that happens naturally when the walls are finished." },
+        { "q": "Is spray foam worth it for interior walls?", "a": "For bathrooms, bedrooms, home offices and media rooms, open-cell foam can noticeably cut sound passing between rooms. Interior walls don't change energy use much, so this is mainly a comfort and privacy choice." }
+      ]
+    },
+    {
+      "slug": "commercial-spray-foam",
+      "icon": "🏭",
+      "title": "Commercial Spray Foam",
+      "seoName": "Commercial Foam",
+      "shortDesc": "Warehouses, metal buildings, offices and new construction. Spray foam that cuts energy costs and controls condensation.",
+      "heroSub": "Warehouses, workshops, metal buildings, offices and new construction. Spray foam trims heating and cooling costs, stops condensation drip and seals out dust across large spaces.",
+      "metaDescription": "Commercial spray foam in {city}, {state} for metal buildings, warehouses and offices. Control condensation and energy costs. Free quotes: {phone}.",
+      "formServiceType": "Commercial building",
+      "related": ["closed-cell-spray-foam", "open-cell-spray-foam", "insulation-removal"],
+      "faqs": [
+        { "q": "Why does my metal building drip water inside?", "a": "Warm, humid air touches the cool underside of the metal roof or walls and condenses, especially on muggy mornings. Closed-cell foam applied directly to the metal keeps that surface warmer and blocks the moist air, which stops the dripping." },
+        { "q": "Can you work around our business hours?", "a": "We plan commercial jobs around your operations where we can, for example by working in sections, after hours or on weekends, and we agree a schedule with you before work starts." },
+        { "q": "Do you work with general contractors on new builds?", "a": "Yes. We can price from plans, coordinate with your schedule and the other trades, and insulate once the building is ready for it." },
+        { "q": "What types of commercial buildings can be sprayed?", "a": "Metal buildings, warehouses, workshops, agricultural buildings, offices, retail spaces, churches and multifamily projects, among others. We walk the site and look at the structure, roof and use of the space before quoting." },
+        { "q": "Does spray foam need a coating in a commercial building?", "a": "Often, yes. Depending on the space and how it's used, codes may require foam to be covered with a thermal barrier or an ignition barrier coating. We explain what applies to your building in the quote." }
+      ]
+    },
+    {
+      "slug": "insulation-removal",
+      "icon": "🧹",
+      "title": "Old Insulation Removal",
+      "seoName": "Insulation Removal",
+      "shortDesc": "Damaged, compressed or pest-contaminated insulation removed and hauled away before new foam goes in.",
+      "heroSub": "Flattened, damp or rodent-soiled insulation doesn't do its job, and spraying foam over it isn't the answer. We clear it out, clean up and leave the space ready for new insulation.",
+      "metaDescription": "Old insulation removal in {city}, {state}. Damaged, wet or pest-contaminated attic and crawl space insulation removed and hauled away. Free quotes: {phone}.",
+      "formServiceType": "Old insulation removal",
+      "related": ["attic-insulation", "crawl-space-insulation", "open-cell-spray-foam"],
+      "faqs": [
+        { "q": "How do I know if my insulation needs to come out?", "a": "Common signs are insulation that's flattened, wet or stained, droppings or nests from rodents or other pests, a musty smell, or loose fill that's been disturbed and left uneven. We check it during the free assessment." },
+        { "q": "Can you remove vermiculite insulation?", "a": "Vermiculite is a pebbly, gray-brown loose fill, and some of it may contain asbestos. Don't disturb it. It needs to be tested first, and if asbestos is present it must be handled by an asbestos abatement specialist rather than an insulation crew." },
+        { "q": "How is old insulation removed?", "a": "Loose fill is pulled out through a large hose by a powerful vacuum and collected in bags outside, while batts are taken down and bagged by hand. The area is then cleaned before anything new goes in." },
+        { "q": "Will removal make a mess in my house?", "a": "The work happens in the attic or crawl space and the material leaves through the hose or in sealed bags, so very little passes through your living space. We protect the access path and clean up when we're done." },
+        { "q": "Should I remove old insulation before adding spray foam?", "a": "Not always. If it's clean and dry and the foam is going on the roof deck, it can sometimes stay. If it's contaminated, wet or in the spot where the foam is going, it should come out first." }
+      ]
+    }
+  ],
+
+  "reviews": [],
+  "reviewSummary": { "rating": "", "count": "" },
+  "team": [],
+  "certifications": [],
+
+  "home": {
+    "heroBadge": "Free Estimates Across Metro {city}",
+    "heroBadgeLive": false,
+    "heroHeadlineHtml": "Lower Bills.<br/><span>Cooler Summers.</span><br/>Spray Foam Done Right.",
+    "heroSub": "Spray foam insulation for {city} homes and businesses. Seal out the heat, humidity and drafts, take the strain off your AC, and feel the difference in every room.",
+    "heroFeatures": [
+      "Free in-home estimate, no obligation",
+      "Lower heating and cooling bills",
+      "Seals out {city} heat and humidity",
+      "Air sealing and insulation in one step",
+      "Open-cell and closed-cell options"
+    ],
+    "heroCta": "☎ Get a Free Quote",
+
+    "trustItems": [
+      { "icon": "📋", "label": "Free Written Estimates" },
+      { "icon": "🏠", "label": "Residential & Commercial" },
+      { "icon": "🧪", "label": "Open & Closed-Cell Foam" },
+      { "icon": "🔧", "label": "Attics, Walls & Crawl Spaces" },
+      { "icon": "📍", "label": "Serving Metro {city}" }
+    ],
+
+    "why": {
+      "label": "Why Spray Foam",
+      "titleHtml": "{city} Summers Are Brutal.<br/>Your Attic Shouldn't Be.",
+      "sub": "Most homes lose conditioned air through gaps that ordinary insulation never seals. Spray foam insulates and air-seals in one step, so your AC stops working overtime.",
+      "cards": [
+        { "icon": "💰", "number": "Lower", "label": "Energy Bills", "desc": "Sealing air leaks and insulating means your heating and cooling run less, all year round." },
+        { "icon": "🌡️", "number": "Cooler", "label": "Summer Comfort", "desc": "Keep attic heat out of your living space and end the hot upstairs rooms." },
+        { "icon": "💧", "number": "Sealed", "label": "Air & Moisture", "desc": "Foam blocks humid outside air, drafts and dust, and closed-cell adds a moisture barrier." },
+        { "icon": "📋", "number": "Free", "label": "Estimate", "desc": "We inspect, recommend the right foam for each area and give you a written quote. No obligation." }
+      ]
+    },
+
+    "services": {
+      "label": "Our Services",
+      "titleHtml": "Spray Foam for Every<br/>Part of Your Building.",
+      "sub": "From attics and crawl spaces to commercial metal buildings — the right foam, applied the right way.",
+      "linkText": "Learn More →",
+      "columns": 4
+    },
+
+    "process": {
+      "label": "How It Works",
+      "title": "From Quote to Comfort in 5 Steps.",
+      "sub": "A simple, no-pressure process from your first call to a better-insulated home.",
+      "steps": [
+        { "title": "Call or Request a Quote", "desc": "Call or fill out the form and tell us about your home or building." },
+        { "title": "Free Assessment", "desc": "We inspect your attic, walls or crawl space and find where you're losing air." },
+        { "title": "Written Estimate", "desc": "You get a clear quote with the recommended foam type and thickness for each area." },
+        { "title": "Professional Install", "desc": "Prep, spray and cleanup, with the work area protected throughout." },
+        { "title": "Enjoy the Difference", "desc": "A quieter, more comfortable home that's easier and cheaper to heat and cool." }
+      ]
+    },
+
+    "reviewsSection": {
+      "label": "What Customers Say",
+      "titleHtml": "Real {city} Customers.",
+      "sub": ""
+    },
+
+    "coverage": {
+      "label": "Service Area",
+      "titleHtml": "Serving {city}<br/>and the Metro Area",
+      "sub": "We install spray foam insulation across metro {city}. Don't see your town? Call and ask."
+    },
+
+    "finalCta": {
+      "titleHtml": "Stop Paying to Cool<br/>the Outside.",
+      "text": "Get a free, no-obligation estimate and find out what spray foam could do for your home or building.",
+      "buttonText": "Or Request a Free Quote →"
+    }
+  },
+
+  "servicePage": {
+    "breadcrumbHome": "Home",
+    "breadcrumbServices": "Services",
+    "servicesHref": "/#services",
+    "defaultH1Html": "{serviceTitle}<br/><span>in {city}, {state}</span>",
+    "sidebarServicesTitle": "Other Services",
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "{serviceTitle}<br/>Questions, Answered.",
+    "areasLabel": "Areas We Serve",
+    "areasTitleHtml": "Serving {city}<br/>and the Metro Area",
+    "relatedLabel": "Related Services",
+    "relatedTitleHtml": "You May Also Need",
+    "finalCta": {
+      "titleHtml": "Get Your Free Quote",
+      "text": "Tell us about your project and get a free, no-obligation estimate for your home or building.",
+      "buttonText": "Or Request a Free Quote →"
+    }
+  },
+
+  "contentRules": {
+    "bannedWords": [
+      "24/7", "emergency", "certified", "certification", "licensed", "license", "insured",
+      "guarantee", "guaranteed", "years in business", "award-winning", "top-rated", "best-rated"
+    ],
+    "bannedPatterns": [
+      "\\d+\\s?%",
+      "\\$\\s?\\d",
+      "\\bR-\\d",
+      "\\d+\\+?\\s+years",
+      "\\d[\\d,]*\\+?\\s+(jobs|homes|customers|projects|installs)",
+      "\\b(reviews?|stars?|rating)\\b"
+    ],
+    "linkCheck": {
+      "strict": true,
+      "allowMissing": ["/privacy/", "/contact/", "/about/"]
+    }
+  },
+
+  "leadForm": {
+    "title": "Get Your Free Quote",
+    "subtitle": "Tell us about your project — we'll call you back with a free estimate",
+    "labels": {
+      "name": "Your Name",
+      "phone": "Phone Number",
+      "address": "Property Address",
+      "type": "Project Type",
+      "notes": "Project details"
+    },
+    "namePlaceholder": "Jane Smith",
+    "phonePlaceholder": "(404) 555-0000",
+    "addressPlaceholder": "{city}-area address or zip code",
+    "serviceTypes": [
+      "Attic insulation", "Wall insulation", "Crawl space insulation / encapsulation",
+      "New construction", "Commercial building", "Old insulation removal", "Not sure / Other"
+    ],
+    "notesPlaceholder": "Home size, age, current insulation, any problem rooms...",
+    "submitText": "Get My Free Quote →",
+    "note": "🔒 Your info is private. No spam, ever.",
+    "successText": "✅ Thanks! We'll call you shortly to set up your free estimate.",
+    "errorText": "Sorry, we couldn't send your request. Please call us:"
+  },
+
+  "footer": {
+    "serviceLine": "Serving {city}, {state} and surrounding communities",
+    "disclaimers": [
+      "This site is a free service to assist homeowners in connecting with local service contractors. All contractors are independent and this site does not warrant or guarantee any work performed.",
+      "It is the responsibility of the homeowner to verify that the hired contractor furnishes the necessary license and insurance required for the work being performed. All persons depicted in a photo or video are actors or models and not contractors listed on this site."
+    ]
+  },
+
+  "seo": {
+    "pages": {
+      "home": {
+        "title": "{niche} {city}, {state} | Free Quotes | {phone}",
+        "description": "Spray foam insulation in {city}. Lower energy bills, cooler summers and a sealed attic or crawl space. Free estimates. Call {phone}."
+      },
+      "service": {
+        "title": "{seoName} {city}, {state} | Free Quotes | {phone}",
+        "description": "{serviceTitle} in {city}, {state}. Free, no-obligation estimates. Call {phone}."
+      },
+      "about":        { "title": "About Us | {businessName}", "description": "" },
+      "reviews":      { "title": "Reviews | {businessName}", "description": "" },
+      "service-area": { "title": "Service Area | {niche} {city}, {state}", "description": "" },
+      "contact":      { "title": "Contact | {businessName} | {phone}", "description": "" },
+      "privacy":      { "title": "Privacy Policy | {businessName}", "description": "" }
+    },
+    "schema": {
+      "type": "LocalBusiness",
+      "name": "{businessName}",
+      "description": "Spray foam insulation for homes and businesses in {city}, {state}.",
+      "priceRange": "",
+      "openingHours": "",
+      "streetAddress": "",
+      "postalCode": "",
+      "geo": { "latitude": "", "longitude": "" }
+    }
+  }
+}

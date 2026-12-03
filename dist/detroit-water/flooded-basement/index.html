@@ -25,12 +25,16 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --navy: #0a1628;
-  --navy-mid: #132240;
-  --red: #d42b2b;
-  --red-dark: #a81e1e;
-  --red-light: #f04040;
-  --gold: #f5a623;
+  --brand-dark: #0a1628;
+  --brand-mid: #132240;
+  --brand-end: #1a3358;
+  --brand-shadow: rgba(10,22,40,0.25);
+  --accent: #d42b2b;
+  --accent-dark: #a81e1e;
+  --accent-light: #f04040;
+  --accent-glow: rgba(212,43,43,0.5);
+  --accent-soft: rgba(212,43,43,0.3);
+  --highlight: #f5a623;
   --white: #ffffff;
   --off-white: #f4f6f9;
   --text-dark: #1a1a2e;
@@ -51,7 +55,7 @@ body {
 
 /* ── TOP BAR ── */
 .topbar {
-  background: var(--navy);
+  background: var(--brand-dark);
   color: var(--white);
   text-align: center;
   padding: 10px 20px;
@@ -59,11 +63,11 @@ body {
   font-weight: 600;
   letter-spacing: 0.5px;
 }
-.topbar a { color: var(--gold); text-decoration: none; }
+.topbar a { color: var(--highlight); text-decoration: none; }
 
 /* ── HEADER ── */
 header {
-  background: var(--red);
+  background: var(--accent);
   padding: 0;
   position: sticky;
   top: 0;
@@ -124,7 +128,7 @@ header {
 
 /* ── HERO ── */
 .hero {
-  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 60%, #1a3358 100%);
+  background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand-mid) 60%, var(--brand-end) 100%);
   padding: 60px 24px 50px;
   position: relative;
   overflow: hidden;
@@ -149,7 +153,7 @@ header {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--red);
+  background: var(--accent);
   color: var(--white);
   font-size: 12px;
   font-weight: 700;
@@ -179,7 +183,7 @@ header {
   letter-spacing: 1px;
   margin-bottom: 16px;
 }
-.hero h1 span { color: var(--red-light); }
+.hero h1 span { color: var(--accent-light); }
 .hero-sub {
   font-size: 18px;
   color: rgba(255,255,255,0.82);
@@ -213,7 +217,7 @@ header {
 }
 .cta-btn-large {
   display: inline-block;
-  background: var(--red);
+  background: var(--accent);
   color: var(--white);
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 22px;
@@ -225,9 +229,9 @@ header {
   border-radius: 4px;
   border: 3px solid rgba(255,255,255,0.2);
   transition: background 0.2s, transform 0.15s;
-  box-shadow: 0 4px 16px rgba(212,43,43,0.5);
+  box-shadow: 0 4px 16px var(--accent-glow);
 }
-.cta-btn-large:hover { background: var(--red-dark); transform: translateY(-1px); }
+.cta-btn-large:hover { background: var(--accent-dark); transform: translateY(-1px); }
 
 /* ── FORM CARD ── */
 .form-card {
@@ -237,7 +241,7 @@ header {
   box-shadow: 0 8px 40px rgba(0,0,0,0.4);
 }
 .form-card-header {
-  background: var(--red);
+  background: var(--accent);
   color: var(--white);
   margin: -28px -24px 20px;
   padding: 16px 24px;
@@ -284,12 +288,12 @@ header {
 .form-group select:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: var(--red);
+  border-color: var(--accent);
 }
 .form-group textarea { resize: vertical; min-height: 80px; }
 .form-submit {
   width: 100%;
-  background: var(--red);
+  background: var(--accent);
   color: var(--white);
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 20px;
@@ -303,7 +307,7 @@ header {
   transition: background 0.2s;
   margin-top: 4px;
 }
-.form-submit:hover { background: var(--red-dark); }
+.form-submit:hover { background: var(--accent-dark); }
 .form-note {
   text-align: center;
   font-size: 12px;
@@ -314,7 +318,7 @@ header {
 /* ── TRUST BAR ── */
 .trust-bar {
   background: var(--off-white);
-  border-top: 3px solid var(--red);
+  border-top: 3px solid var(--accent);
   padding: 24px;
 }
 .trust-bar-inner {
@@ -351,7 +355,7 @@ header {
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--accent);
   margin-bottom: 8px;
 }
 .section-title {
@@ -359,7 +363,7 @@ header {
   font-size: 40px;
   font-weight: 900;
   text-transform: uppercase;
-  color: var(--navy);
+  color: var(--brand-dark);
   line-height: 1.1;
   margin-bottom: 16px;
 }
@@ -385,7 +389,7 @@ header {
   text-align: center;
   transition: border-color 0.2s, transform 0.2s;
 }
-.why-card:hover { border-color: var(--red); transform: translateY(-3px); }
+.why-card:hover { border-color: var(--accent); transform: translateY(-3px); }
 .why-icon {
   font-size: 36px;
   margin-bottom: 12px;
@@ -394,7 +398,7 @@ header {
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 42px;
   font-weight: 900;
-  color: var(--red);
+  color: var(--accent);
   line-height: 1;
   margin-bottom: 4px;
 }
@@ -424,7 +428,7 @@ header {
   background: var(--white);
   border-radius: 8px;
   padding: 28px 24px;
-  border-left: 4px solid var(--red);
+  border-left: 4px solid var(--accent);
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 .service-title {
@@ -432,7 +436,7 @@ header {
   font-size: 22px;
   font-weight: 900;
   text-transform: uppercase;
-  color: var(--navy);
+  color: var(--brand-dark);
   margin-bottom: 10px;
 }
 .service-desc {
@@ -444,7 +448,7 @@ header {
 .service-link {
   font-size: 13px;
   font-weight: 700;
-  color: var(--red);
+  color: var(--accent);
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: 0.5px;
@@ -465,7 +469,7 @@ header {
 }
 .step-num {
   width: 52px; height: 52px;
-  background: var(--red);
+  background: var(--accent);
   color: var(--white);
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 26px;
@@ -479,7 +483,7 @@ header {
   font-size: 18px;
   font-weight: 900;
   text-transform: uppercase;
-  color: var(--navy);
+  color: var(--brand-dark);
   margin-bottom: 8px;
 }
 .step-desc {
@@ -489,7 +493,7 @@ header {
 }
 
 /* ── TESTIMONIALS ── */
-.testimonials-section { background: var(--navy); }
+.testimonials-section { background: var(--brand-dark); }
 .testimonials-section .section-title { color: var(--white); }
 .testimonials-section .section-sub { color: rgba(255,255,255,0.7); }
 .reviews-grid {
@@ -505,7 +509,7 @@ header {
   padding: 24px;
 }
 .stars {
-  color: var(--gold);
+  color: var(--highlight);
   font-size: 16px;
   margin-bottom: 10px;
   letter-spacing: 2px;
@@ -547,7 +551,7 @@ header {
 
 /* ── FINAL CTA ── */
 .final-cta {
-  background: var(--red);
+  background: var(--accent);
   padding: 60px 24px;
   text-align: center;
 }
@@ -581,7 +585,7 @@ header {
 .btn-white {
   display: inline-block;
   background: var(--white);
-  color: var(--red);
+  color: var(--accent);
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 20px;
   font-weight: 900;
@@ -596,7 +600,7 @@ header {
 
 /* ── FOOTER ── */
 footer {
-  background: var(--navy);
+  background: var(--brand-dark);
   color: rgba(255,255,255,0.5);
   padding: 30px 24px;
   text-align: center;
@@ -610,7 +614,7 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
   display: none;
   position: fixed;
   bottom: 0; left: 0; right: 0;
-  background: var(--red);
+  background: var(--accent);
   padding: 12px 16px;
   z-index: 200;
   text-align: center;
@@ -653,16 +657,16 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
 .form-error {
   display: none;
   background: #fdecec;
-  border: 1.5px solid var(--red);
+  border: 1.5px solid var(--accent);
   border-radius: 6px;
   padding: 14px;
   text-align: center;
-  color: var(--red-dark);
+  color: var(--accent-dark);
   font-weight: 600;
   font-size: 14px;
   margin-top: 10px;
 }
-.form-error a { color: var(--red-dark); }
+.form-error a { color: var(--accent-dark); }
 
 /* Mobile: keep the fixed call bar from covering the end of the footer.
    The bar wraps to two lines on phones (~88px), so the footer gets that much
@@ -684,7 +688,7 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
 
 .content-grid {
   display: grid;
-  grid-template-columns: 1fr 320px;
+  grid-template-columns: minmax(0, 1fr) 360px;
   gap: 48px;
   align-items: start;
 }
@@ -695,7 +699,7 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
   font-size: 32px;
   font-weight: 900;
   text-transform: uppercase;
-  color: var(--navy);
+  color: var(--brand-dark);
   line-height: 1.1;
   margin: 40px 0 14px;
 }
@@ -705,13 +709,13 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
   font-size: 22px;
   font-weight: 900;
   text-transform: uppercase;
-  color: var(--navy);
+  color: var(--brand-dark);
   margin: 24px 0 10px;
 }
 .prose p { color: var(--text-mid); line-height: 1.7; margin-bottom: 16px; }
 .prose strong { color: var(--text-dark); font-weight: 600; }
-.prose a { color: var(--red); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid rgba(212,43,43,0.3); }
-.prose a:hover { border-bottom-color: var(--red); }
+.prose a { color: var(--accent); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid var(--accent-soft); }
+.prose a:hover { border-bottom-color: var(--accent); }
 .prose ul { list-style: none; margin: 0 0 18px; }
 .prose ul li {
   position: relative;
@@ -747,7 +751,7 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
   position: absolute;
   left: 0; top: 0;
   width: 32px; height: 32px;
-  background: var(--red);
+  background: var(--accent);
   color: var(--white);
   border-radius: 50%;
   font-family: 'Barlow Condensed', sans-serif;
@@ -757,56 +761,53 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
 }
 .prose .callout {
   background: var(--off-white);
-  border-left: 4px solid var(--red);
+  border-left: 4px solid var(--accent);
   border-radius: 8px;
   padding: 24px 24px 10px;
   margin-bottom: 18px;
 }
 
-.sidebar { position: sticky; top: 100px; }
-.sidebar-card {
-  background: var(--navy);
+/* Sidebar: quote form + other services. Not sticky: the form is tall. */
+.sidebar { display: flex; flex-direction: column; gap: 24px; }
+.sidebar .form-card { box-shadow: 0 8px 40px var(--brand-shadow); }
+.sidebar-links {
+  background: var(--white);
+  border: 1.5px solid var(--border);
   border-radius: 8px;
-  padding: 28px 24px;
-  text-align: center;
-  box-shadow: 0 8px 40px rgba(10,22,40,0.25);
-  border-top: 4px solid var(--red);
+  padding: 22px 22px 14px;
 }
-.sidebar-card h3 {
+.sidebar-links h3 {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 26px;
+  font-size: 22px;
   font-weight: 900;
   text-transform: uppercase;
-  color: var(--white);
-  line-height: 1.1;
+  color: var(--brand-dark);
   margin-bottom: 10px;
 }
-.sidebar-card p {
+.sidebar-links ul { list-style: none; }
+.sidebar-links li { border-top: 1px solid var(--border); }
+.sidebar-links a {
+  display: block;
+  padding: 10px 0;
   font-size: 14px;
-  color: rgba(255,255,255,0.75);
-  margin-bottom: 18px;
-}
-.sidebar-phone {
-  display: block;
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 36px;
-  font-weight: 900;
-  color: var(--white);
+  font-weight: 600;
+  color: var(--text-mid);
   text-decoration: none;
-  letter-spacing: 1px;
-  line-height: 1;
-  margin-bottom: 18px;
 }
-.sidebar-card .cta-btn-large {
-  display: block;
-  font-size: 19px;
-  padding: 14px 16px;
-}
-.sidebar-note {
-  font-size: 12px !important;
-  color: rgba(255,255,255,0.55) !important;
-  margin: 14px 0 0 !important;
-}
+.sidebar-links a:hover { color: var(--accent); }
+
+/* Hero without the form card (service pages) */
+.hero-inner--solo { grid-template-columns: 1fr; }
+.hero-inner--solo .hero-sub { max-width: 640px; }
+
+/* Areas strip on service pages */
+.areas-strip { padding-top: 48px; padding-bottom: 48px; }
+.areas-strip .neighborhoods { margin-top: 16px; }
+
+/* Homepage service cards: 4 columns desktop, 2 tablet, 1 phone */
+.services-grid--4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1024px) { .services-grid--4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px)  { .services-grid--4 { grid-template-columns: 1fr; } }
 
 .faq-section { background: var(--off-white); }
 .faq-list { max-width: 800px; margin-top: 32px; }
@@ -816,7 +817,7 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
   border-radius: 8px;
   margin-bottom: 12px;
 }
-.faq-item[open] { border-color: var(--red); }
+.faq-item[open] { border-color: var(--accent); }
 .faq-item summary {
   list-style: none;
   cursor: pointer;
@@ -824,7 +825,7 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
   position: relative;
   font-size: 17px;
   font-weight: 600;
-  color: var(--navy);
+  color: var(--brand-dark);
 }
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item summary::after {
@@ -835,7 +836,7 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 28px;
   font-weight: 900;
-  color: var(--red);
+  color: var(--accent);
   line-height: 1;
 }
 .faq-item[open] summary::after { content: '−'; }
@@ -847,8 +848,17 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
 
 @media (max-width: 768px) {
   .content-grid { grid-template-columns: 1fr; gap: 36px; }
-  .sidebar { position: static; }
+
   .prose h2 { font-size: 27px; }
+}
+
+/* Small phones: keep the header phone number on one line. */
+@media (max-width: 480px) {
+  .header-inner { padding: 12px 16px; gap: 12px; }
+  .logo-main { font-size: 18px; }
+  .logo-sub { font-size: 10px; letter-spacing: 1.5px; }
+  .phone-number { font-size: 24px; white-space: nowrap; }
+  .phone-label { font-size: 10px; letter-spacing: 1px; text-align: right; }
 }
 </style>
 <script type="application/ld+json">
@@ -983,6 +993,12 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Services",
+          "item": "https://waterdamagerestorationdetroit.com/#services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Flooded Basement Cleanup",
           "item": "https://waterdamagerestorationdetroit.com/flooded-basement/"
         }
@@ -1066,70 +1082,16 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-inner">
+  <div class="hero-inner hero-inner--solo">
     <div class="hero-content">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">›</span>Flooded Basement Cleanup</nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">›</span><a href="/#services">Services</a><span class="sep">›</span><span aria-current="page">Flooded Basement Cleanup</span></nav>
       <div class="hero-badge">
         <span class="dot"></span>
         Responding Now in Detroit
       </div>
       <h1>Flooded Basement Cleanup<br/><span>in Detroit</span></h1>
       <p class="hero-sub">Every hour water sits in your basement, it soaks deeper into drywall, framing and flooring. We pump it out, dry it out and stop mold before it starts — 24/7 across Detroit.</p>
-      <div class="hero-features">
-        <div class="hero-feature"><div class="check">✓</div> Response within 60 minutes, 24/7</div>
-        <div class="hero-feature"><div class="check">✓</div> Free damage assessment, no obligation</div>
-        <div class="hero-feature"><div class="check">✓</div> We work directly with your insurance</div>
-        <div class="hero-feature"><div class="check">✓</div> Industrial drying equipment on every truck</div>
-      </div>
       <a class="cta-btn-large" href="tel:+13135550199">☎ Call Now — Free Assessment</a>
-    </div>
-    <!-- LEAD FORM -->
-    <div class="form-card">
-      <div class="form-card-header">
-        <h3>Get Help Within 60 Minutes</h3>
-        <p>Fill out the form — we'll call you back immediately</p>
-      </div>
-      <form id="lead-form" data-endpoint="" data-site="waterdamagerestorationdetroit.com" data-page="/flooded-basement/">
-        <div class="form-group">
-          <label for="lf-name">Your Name</label>
-          <input id="lf-name" type="text" name="name" placeholder="John Smith" autocomplete="name" required/>
-        </div>
-        <div class="form-group">
-          <label for="lf-phone">Phone Number</label>
-          <input id="lf-phone" type="tel" name="phone" placeholder="(313) 555-0000" autocomplete="tel" required/>
-        </div>
-        <div class="form-group">
-          <label for="lf-address">Property Address</label>
-          <input id="lf-address" type="text" name="address" placeholder="Detroit address or zip code" autocomplete="street-address" required/>
-        </div>
-        <div class="form-group">
-          <label for="lf-type">Type of Damage</label>
-          <select id="lf-type" name="damage_type">
-            <option value="">— Select one —</option>
-            <option selected>Flooded basement</option>
-            <option>Burst pipe</option>
-            <option>Sewage backup</option>
-            <option>Roof leak / ceiling damage</option>
-            <option>Appliance overflow</option>
-            <option>Storm damage</option>
-            <option>Mold remediation</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="lf-notes">Anything else?</label>
-          <textarea id="lf-notes" name="notes" placeholder="Describe the situation briefly..."></textarea>
-        </div>
-        <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;"/>
-        <button type="submit" class="form-submit">⚡ Get Help Now — It's Free</button>
-        <p class="form-note">🔒 Your info is private. No spam, ever.</p>
-      </form>
-      <div class="success-msg" id="success-msg">
-        ✅ We received your request! Expect a call within 5 minutes.
-      </div>
-      <div class="form-error" id="form-error">
-        Sorry, we couldn't send your request. Please call us now: <a href="tel:+13135550199">(313) 555-0199</a>
-      </div>
     </div>
   </div>
 </section>
@@ -1185,12 +1147,62 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
 <p>It depends on what caused the water and what your policy says. Standard homeowners policies often cover sudden water from inside the home, like a burst pipe, but frequently exclude groundwater flooding — and sewer or drain backup usually needs a separate endorsement. We document the damage thoroughly and work directly with your insurance company, so you know where you stand early.</p>
     </article>
     <aside class="sidebar">
-      <div class="sidebar-card">
-        <h3>Need Help Right Now?</h3>
-        <p>Call now and a team is dispatched immediately. We respond within 60 minutes, 24/7.</p>
-        <a class="sidebar-phone" href="tel:+13135550199">(313) 555-0199</a>
-        <a class="cta-btn-large" href="tel:+13135550199">☎ Call Now</a>
-        <p class="sidebar-note">Free assessment · We work with your insurance</p>
+    <div class="form-card">
+      <div class="form-card-header">
+        <h3>Get Help Within 60 Minutes</h3>
+        <p>Fill out the form — we'll call you back immediately</p>
+      </div>
+      <form id="lead-form" data-endpoint="" data-site="waterdamagerestorationdetroit.com" data-page="/flooded-basement/">
+        <div class="form-group">
+          <label for="lf-name">Your Name</label>
+          <input id="lf-name" type="text" name="name" placeholder="John Smith" autocomplete="name" required/>
+        </div>
+        <div class="form-group">
+          <label for="lf-phone">Phone Number</label>
+          <input id="lf-phone" type="tel" name="phone" placeholder="(313) 555-0000" autocomplete="tel" required/>
+        </div>
+        <div class="form-group">
+          <label for="lf-address">Property Address</label>
+          <input id="lf-address" type="text" name="address" placeholder="Detroit address or zip code" autocomplete="street-address" required/>
+        </div>
+        <div class="form-group">
+          <label for="lf-type">Type of Damage</label>
+          <select id="lf-type" name="service_type">
+            <option value="">— Select one —</option>
+            <option selected>Flooded basement</option>
+            <option>Burst pipe</option>
+            <option>Sewage backup</option>
+            <option>Roof leak / ceiling damage</option>
+            <option>Appliance overflow</option>
+            <option>Storm damage</option>
+            <option>Mold remediation</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="lf-notes">Anything else?</label>
+          <textarea id="lf-notes" name="notes" placeholder="Describe the situation briefly..."></textarea>
+        </div>
+        <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;"/>
+        <button type="submit" class="form-submit">⚡ Get Help Now — It's Free</button>
+        <p class="form-note">🔒 Your info is private. No spam, ever.</p>
+      </form>
+      <div class="success-msg" id="success-msg">
+        ✅ We received your request! Expect a call within 5 minutes.
+      </div>
+      <div class="form-error" id="form-error">
+        Sorry, we couldn't send your request. Please call us now: <a href="tel:+13135550199">(313) 555-0199</a>
+      </div>
+    </div>
+      <div class="sidebar-links">
+        <h3>Other Services</h3>
+        <ul>
+          <li><a href="/emergency-water-removal/">🌊 Emergency Water Extraction</a></li>
+          <li><a href="/burst-pipe-damage/">💧 Burst Pipe Damage</a></li>
+          <li><a href="/sewage-backup-cleanup/">🚽 Sewage Backup Cleanup</a></li>
+          <li><a href="/mold-remediation/">🔬 Mold Remediation</a></li>
+          <li><a href="/structural-drying/">🌬️ Structural Drying</a></li>
+        </ul>
       </div>
     </aside>
   </div>
@@ -1230,47 +1242,11 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
   </div>
 </section>
 
-<!-- OTHER SERVICES -->
-<section class="section">
+<!-- AREAS -->
+<section class="section areas-strip">
   <div class="section-inner">
-    <div class="section-label">Other Services</div>
-    <h2 class="section-title">More Ways We Help<br/>Detroit Homeowners.</h2>
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="service-title">🌊 Emergency Water Extraction</div>
-        <p class="service-desc">Industrial pumps and truck-mounted extractors remove standing water fast. Every minute matters — we move immediately.</p>
-        <a class="service-link" href="/emergency-water-removal/">Call Now →</a>
-      </div>
-      <div class="service-card">
-        <div class="service-title">💧 Burst Pipe Damage</div>
-        <p class="service-desc">A burst pipe can dump hundreds of gallons before you find the shutoff. We respond fast to minimize structural damage and warping.</p>
-        <a class="service-link" href="/burst-pipe-damage/">Call Now →</a>
-      </div>
-      <div class="service-card">
-        <div class="service-title">🚽 Sewage Backup Cleanup</div>
-        <p class="service-desc">Sewage requires strict biohazard protocols. We safely extract, sanitize, and restore — protecting your family's health.</p>
-        <a class="service-link" href="/sewage-backup-cleanup/">Call Now →</a>
-      </div>
-      <div class="service-card">
-        <div class="service-title">🔬 Mold Remediation</div>
-        <p class="service-desc">Mold can begin growing within 24–48 hours of water exposure. We test, contain, and remove it — with proper containment protocols.</p>
-        <a class="service-link" href="/mold-remediation/">Call Now →</a>
-      </div>
-      <div class="service-card">
-        <div class="service-title">🌬️ Structural Drying</div>
-        <p class="service-desc">Industrial dehumidifiers and air movers dry walls, floors, and framing. We monitor moisture levels daily until the job is done.</p>
-        <a class="service-link" href="/structural-drying/">Call Now →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- COVERAGE -->
-<section class="section coverage-section">
-  <div class="section-inner">
-    <div class="section-label">Service Area</div>
+    <div class="section-label">Areas We Serve</div>
     <h2 class="section-title">Serving All of Detroit<br/>and Surrounding Areas</h2>
-    <p class="section-sub">Based in Detroit, we serve the metro area and can reach most locations within our 60-minute response window.</p>
     <div class="neighborhoods">
       <span class="neighborhood-tag">Downtown Detroit</span>
       <span class="neighborhood-tag">Midtown</span>
@@ -1292,6 +1268,31 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
       <span class="neighborhood-tag">Westland</span>
       <span class="neighborhood-tag">Lincoln Park</span>
       <span class="neighborhood-tag">Southgate</span>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED SERVICES -->
+<section class="section services-section">
+  <div class="section-inner">
+    <div class="section-label">Related Services</div>
+    <h2 class="section-title">More Ways We Help<br/>Detroit Homeowners.</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-title">🌊 Emergency Water Extraction</div>
+        <p class="service-desc">Industrial pumps and truck-mounted extractors remove standing water fast. Every minute matters — we move immediately.</p>
+        <a class="service-link" href="/emergency-water-removal/">Call Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-title">💧 Burst Pipe Damage</div>
+        <p class="service-desc">A burst pipe can dump hundreds of gallons before you find the shutoff. We respond fast to minimize structural damage and warping.</p>
+        <a class="service-link" href="/burst-pipe-damage/">Call Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-title">🚽 Sewage Backup Cleanup</div>
+        <p class="service-desc">Sewage requires strict biohazard protocols. We safely extract, sanitize, and restore — protecting your family's health.</p>
+        <a class="service-link" href="/sewage-backup-cleanup/">Call Now →</a>
+      </div>
     </div>
   </div>
 </section>
