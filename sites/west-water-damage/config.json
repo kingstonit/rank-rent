@@ -1,0 +1,478 @@
+{
+  "_comment": "westwaterdamage.com. Regional brand (2013 Wayback capture showed it across western states); first market Reno–Sparks, NV. Service pages sit at the root; town pages live under /service-area/<town>-<st>/ so a later market (e.g. /service-area/boise-id/) needs no URL changes. Wayback path research could not be fetched, so there are no legacy paths or redirects. Tokens: {city} {state} {phone} {phoneHref} {businessName} {niche} {market} {town} {county}.",
+
+  "_status": {
+    "operator": null,
+    "beforeLaunch": [
+      "Confirm the operator offers every service (sewage and mold especially). Delete the rest.",
+      "Confirm the operator covers all five towns and really answers 24/7. If not, turn the top bar and 24/7 wording off.",
+      "Never add a response-time promise unless the operator commits to it in writing.",
+      "Replace the placeholder phone with the tracking number and set leadFormEndpoint."
+    ]
+  },
+
+  "domain": "westwaterdamage.com",
+  "businessName": "West Water Damage",
+  "niche": "Water Damage Restoration",
+  "city": "Reno",
+  "state": "NV",
+  "phone": "(775) 555-0199",
+  "phoneHref": "+17755550199",
+  "responseTimePromise": "",
+  "leadFormEndpoint": "",
+  "noindex": false,
+
+  "tokens": { "market": "Reno–Sparks" },
+
+  "_themeNote": "Deep indigo brand with a rose accent (header, buttons) and amber highlights: a desert-dusk palette unlike the other five sites. White text on every brand and accent colour passes WCAG AA.",
+  "theme": {
+    "brandDark": "#1b1838",
+    "brandMid": "#262150",
+    "brandEnd": "#352e6b",
+    "brandShadow": "rgba(27,24,56,0.25)",
+    "accent": "#be185d",
+    "accentDark": "#9d174d",
+    "accentLight": "#fbbf24",
+    "accentGlow": "rgba(190,24,93,0.45)",
+    "accentSoft": "rgba(190,24,93,0.3)",
+    "highlight": "#fcd34d",
+    "offWhite": "#f7f5fb",
+    "border": "#e4e1ee"
+  },
+
+  "brand": {
+    "logoMain": "West Water Damage",
+    "logoSub": "Water Damage Restoration",
+    "footerName": "{businessName}"
+  },
+
+  "topBar": {
+    "enabled": true,
+    "text": "⚡ Water damage emergency? We answer 24/7 —",
+    "linkText": "Call {phone} Now"
+  },
+  "header": { "phoneLabel": "24/7 Emergency Line" },
+  "mobileCta": { "text": "📞 Call Now — {phone}" },
+
+  "serviceAreas": ["Reno", "Sparks", "Spanish Springs", "Sun Valley", "Verdi"],
+
+  "_servicesNote": "Every service sits under the /services/ hub (parent), which sets breadcrumbs and the hub's grid; URLs stay at the root as briefed.",
+  "services": [
+    {
+      "slug": "services",
+      "icon": "🏠",
+      "title": "Water Damage Services",
+      "headline": "Water Damage Services",
+      "seoName": "Water Damage Services",
+      "shortDesc": "Water removal, drying, sewage cleanup and mold remediation for homes and businesses.",
+      "heroSub": "Everything that follows a leak, flood or backup: getting the water out, drying the structure, cleaning up contamination and dealing with mold. Answering calls 24/7 across {market}.",
+      "metaDescription": "Water damage services in {market}, {state}: emergency water removal, flooded crawl spaces, burst pipes, sewage cleanup, mold and drying. Our line is open 24/7: {phone}.",
+      "formServiceType": "Not sure yet",
+      "related": [],
+      "faqs": [
+        { "q": "What should I do first when I find water damage?", "a": "Stop the source if you can do it safely, usually by closing the main water shutoff. Keep away from water near outlets or appliances, take photos, and call us. The sooner drying starts, the less material has to be removed." },
+        { "q": "Do you handle both clean water and sewage?", "a": "Yes. Clean water from a supply line, water that has picked up contaminants, and sewage each need different handling. We identify which one you have before deciding what can be dried and what has to go." },
+        { "q": "Can you help with my insurance claim?", "a": "We document the damage for your insurance claim with photos, moisture readings and a written scope of work. Whether the loss is covered, and how much, is decided by your insurance company under your policy." },
+        { "q": "Do you work on businesses as well as homes?", "a": "Yes. Offices, shops and rental units have the same problems as houses. We plan the work around keeping the unaffected parts of the building usable where possible." },
+        { "q": "Is West Water Damage only in Reno?", "a": "West Water Damage is a regional brand. Right now we serve the Reno–Sparks area, including Spanish Springs, Sun Valley and Verdi. Call with your address if you're nearby and unsure." }
+      ]
+    },
+    {
+      "slug": "emergency-water-removal",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🌊",
+      "title": "Emergency Water Removal",
+      "seoName": "Emergency Water Removal",
+      "shortDesc": "Standing water pumped and extracted from floors, carpets and crawl spaces, day or night.",
+      "heroSub": "Standing water pumped out and extracted from carpet, flooring and crawl spaces, day or night, so the drying can start before water soaks deeper into walls and framing.",
+      "metaDescription": "Emergency water removal in {market}, {state}: pumping, extraction and wet carpet and flooring, 24/7. Call {phone} as soon as you find water.",
+      "formServiceType": "Standing water / leak",
+      "related": ["structural-drying", "burst-pipe-damage", "flooded-basement"],
+      "faqs": [
+        { "q": "Do you really answer at night and on weekends?", "a": "Yes. The emergency line is answered 24/7, including holidays, because leaks and floods don't wait for office hours." },
+        { "q": "Can I use a shop vacuum instead?", "a": "For a small spill of clean water, a wet vacuum can help. It won't pull water out of carpet pad, wall cavities or subfloors, and it shouldn't be used on sewage. If water has spread across a room or into walls, extraction equipment and proper drying are needed." },
+        { "q": "Will my carpet have to be thrown away?", "a": "Not always. Carpet soaked by clean water and extracted quickly can often be dried in place, though the pad usually has to be replaced. Carpet touched by sewage or water that sat too long generally can't be saved." },
+        { "q": "Should I turn off the electricity?", "a": "Only if you can reach the breaker panel without standing in water. If water is near outlets, cords or appliances and the panel isn't safely reachable, stay out of the area and tell us when you call." },
+        { "q": "What happens after the water is removed?", "a": "Removal is the first step. We then measure moisture in walls, floors and framing and set up dehumidifiers and air movers to dry the structure, checking progress until materials are dry." }
+      ]
+    },
+    {
+      "slug": "flooded-basement",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🏚️",
+      "title": "Flooded Basement & Crawl Space",
+      "headline": "Flooded Basements & Crawl Spaces",
+      "seoName": "Flooded Basement Cleanup",
+      "shortDesc": "Water pumped out of basements and crawl spaces, wet insulation removed and the space dried.",
+      "heroSub": "Water pumped out of basements and crawl spaces, soaked insulation and vapor barrier removed, and the space dried out before moisture works its way up into the floors above.",
+      "metaDescription": "Flooded basement or crawl space in {market}? Water removal, wet insulation removal and drying, 24/7. Call {phone}.",
+      "formServiceType": "Flooded basement / crawl space",
+      "related": ["emergency-water-removal", "structural-drying", "mold-remediation"],
+      "faqs": [
+        { "q": "How do I know if my crawl space has water in it?", "a": "Signs include a musty smell inside the house, floors that feel soft or cold and damp, higher humidity indoors, or the sound of running water under the floor. Look through the access hatch with a flashlight, but don't crawl in if water is near wiring or ductwork." },
+        { "q": "Why does my crawl space flood in spring?", "a": "Melting snow and spring rain can saturate the ground around the foundation and seep in, and roof water from blocked gutters or short downspouts can pour straight down beside the house. A frozen pipe that thaws can also leak under the floor unnoticed." },
+        { "q": "Does wet crawl space insulation have to be replaced?", "a": "Usually. Wet fiberglass batts sag, hold moisture against the subfloor and lose their insulating value. We remove soaked insulation and torn or flooded vapor barrier so the space can dry, then it can be replaced." },
+        { "q": "Can a flooded crawl space cause mold upstairs?", "a": "It can. Moisture under the floor raises humidity in the house and can let mold grow on joists and the underside of the subfloor. Drying the crawl space quickly is the best prevention." },
+        { "q": "Is basement flood damage covered by insurance?", "a": "It depends on the cause and your policy. Water from a burst pipe is treated differently from groundwater or surface flooding, which typically needs separate flood coverage. We document the damage for your insurance claim; your insurer decides what's covered." }
+      ]
+    },
+    {
+      "slug": "burst-pipe-damage",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "❄️",
+      "title": "Burst & Frozen Pipe Damage",
+      "headline": "Burst & Frozen Pipe Damage",
+      "seoName": "Burst Pipe Damage",
+      "shortDesc": "Cleanup and drying after burst, frozen and leaking pipes, including water hidden in walls.",
+      "heroSub": "Cleanup after burst, frozen and leaking pipes. We find where the water went, including inside walls, ceilings and under floors, and dry it out before it turns into rot or mold.",
+      "metaDescription": "Burst or frozen pipe damage in {market}, {state}? Water removal, hidden moisture detection and drying, 24/7. Call {phone} now.",
+      "formServiceType": "Burst or frozen pipe",
+      "related": ["emergency-water-removal", "structural-drying", "mold-remediation"],
+      "faqs": [
+        { "q": "What do I do right after a pipe bursts?", "a": "Close the main water shutoff, then open a faucet at the lowest point in the house to drain the lines. Turn off the water heater if the pipes feeding it are affected. Keep away from water near electrical outlets and call us." },
+        { "q": "How can I tell if a pipe is frozen?", "a": "A faucet that gives only a trickle or nothing at all during very cold weather is the usual sign. You may also see frost on an exposed pipe. Frozen pipes are at risk of splitting, and the leak often only starts once the ice thaws." },
+        { "q": "How should I thaw a frozen pipe?", "a": "Open the faucet and apply gentle heat, such as a hair dryer or warm towels, starting nearest the faucet. Never use an open flame. If you can't reach the frozen section or suspect it has split, shut off the water and call a plumber." },
+        { "q": "Do you fix the broken pipe?", "a": "The pipe repair itself is a plumber's job. We handle the water damage: extracting water, opening up wet areas where needed and drying the structure. Get the pipe repaired before the water is turned back on." },
+        { "q": "Can water from a burst pipe be hidden?", "a": "Yes. Water runs along framing and pools inside walls, under flooring and above ceilings. We use moisture meters and thermal imaging to trace it so nothing wet is sealed up behind finished surfaces." }
+      ]
+    },
+    {
+      "slug": "sewage-backup-cleanup",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🚽",
+      "title": "Sewage Backup Cleanup",
+      "seoName": "Sewage Backup Cleanup",
+      "shortDesc": "Contaminated water removed, affected materials taken out and the area cleaned and sanitized.",
+      "heroSub": "Sewage removed safely, contaminated flooring, drywall and insulation taken out, and the area cleaned and sanitized so it's safe to rebuild and live in again.",
+      "metaDescription": "Sewage backup cleanup in {market}, {state}: safe removal, sanitizing and contaminated material removal, 24/7. Call {phone} now.",
+      "formServiceType": "Sewage backup",
+      "related": ["flooded-basement", "structural-drying", "mold-remediation"],
+      "faqs": [
+        { "q": "Is it safe to clean up a sewage backup myself?", "a": "We don't recommend it. Sewage carries bacteria, viruses and parasites, and anything porous it touches usually has to be removed. Keep children and pets away and don't run fans that spread contaminated air around the house." },
+        { "q": "What can be saved after a sewage backup?", "a": "Hard, non-porous items such as metal, glass and sealed tile can usually be cleaned and disinfected. Carpet, padding, upholstered furniture, mattresses, and drywall and insulation that got wet generally have to be discarded." },
+        { "q": "Why did my sewer back up?", "a": "Common causes include tree roots or grease blocking the sewer line, a collapsed or sagging pipe, and items flushed that shouldn't be. A plumber can inspect the line with a camera to find the cause so it doesn't happen again." },
+        { "q": "Should I keep using my toilets and sinks?", "a": "No. Until the blockage is cleared, more water going down the drains can come right back up. Stop using fixtures and appliances that drain into the affected line." },
+        { "q": "Does insurance cover sewage backup?", "a": "Many standard homeowners policies exclude sewer and drain backup unless you've added that coverage. Check your policy. We document the damage for your insurance claim either way." }
+      ]
+    },
+    {
+      "slug": "mold-remediation",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🔬",
+      "title": "Mold Remediation",
+      "seoName": "Mold Remediation",
+      "shortDesc": "Mold contained and removed, the moisture behind it found and fixed, and the area dried.",
+      "heroSub": "Mold contained so spores don't spread, affected materials removed or cleaned, and the moisture problem behind it found and fixed so it doesn't come straight back.",
+      "metaDescription": "Mold remediation in {market}, {state}: containment, removal and moisture source repair after leaks and water damage. Call {phone}.",
+      "formServiceType": "Mold",
+      "related": ["structural-drying", "flooded-basement", "burst-pipe-damage"],
+      "faqs": [
+        { "q": "Can mold grow in a dry climate like Reno's?", "a": "Yes. The outdoor air may be dry, but mold only needs moisture where it's growing. A slow leak, a damp crawl space, a dripping cooler or a wet wall that was never dried is enough." },
+        { "q": "How soon does mold start after water damage?", "a": "Mold can start growing within a day or two on materials that stay wet. That's why fast water removal and thorough drying matter so much." },
+        { "q": "Can I just spray bleach on it?", "a": "Bleach can lighten mold on hard surfaces but doesn't deal with growth inside porous materials like drywall and wood, and it does nothing about the moisture feeding it. Small patches on hard surfaces can be cleaned with detergent and water; larger or recurring growth needs proper remediation." },
+        { "q": "Why is containment needed?", "a": "Disturbing mold releases spores. Sealing off the work area with plastic sheeting and using air filtration keeps spores from spreading to clean parts of the house while materials are removed." },
+        { "q": "Will mold come back after remediation?", "a": "Not if the moisture is dealt with. Mold returns when the leak, humidity or drainage problem that caused it is left in place, so finding and fixing the source is part of every job." }
+      ]
+    },
+    {
+      "slug": "structural-drying",
+      "parent": "services",
+      "showOnHome": true,
+      "icon": "🌬️",
+      "title": "Structural Drying",
+      "seoName": "Structural Drying",
+      "shortDesc": "Walls, floors and framing dried with dehumidifiers and air movers, measured until they're dry.",
+      "heroSub": "Walls, floors, subfloors and framing dried with commercial dehumidifiers and air movers, with moisture readings taken throughout so equipment only leaves once materials are truly dry.",
+      "metaDescription": "Structural drying in {market}, {state}: dehumidifiers, air movers and daily moisture readings after water damage. Phone {phone} any time.",
+      "formServiceType": "Drying / water in walls",
+      "related": ["emergency-water-removal", "burst-pipe-damage", "mold-remediation"],
+      "faqs": [
+        { "q": "Reno air is dry. Why can't I just open the windows?", "a": "Dry outdoor air helps, but it won't pull water out of wall cavities, subfloors and framing on its own, and in winter it brings in cold air that slows drying. Controlled airflow and dehumidification dry materials evenly and faster." },
+        { "q": "How do you know when things are dry?", "a": "We take moisture readings in affected materials and compare them with unaffected areas of the same house. Equipment comes out when the readings match, not when surfaces just look or feel dry." },
+        { "q": "Do you have to tear out my walls?", "a": "Not always. Walls that got wet from clean water can often be dried in place, sometimes by drilling small holes to move air into the cavity. Drywall that is badly swollen, contaminated or has wet insulation behind it usually needs to come out." },
+        { "q": "Can hardwood floors be saved?", "a": "Sometimes. If extraction and drying start quickly, hardwood that has cupped slightly may flatten as it dries. Boards that stay wet too long, or that buckle badly, may need to be replaced." },
+        { "q": "Is the equipment noisy?", "a": "Air movers and dehumidifiers do make noise and need to run continuously. We place them to dry the structure efficiently and explain what each piece is doing and how long it's likely to stay." }
+      ]
+    }
+  ],
+
+  "areaHub": {
+    "slug": "service-area",
+    "title": "Service Area",
+    "h1Html": "Water Damage Help<br/><span>Across {market}</span>",
+    "intro": "West Water Damage currently serves the Reno–Sparks area of Washoe County: Reno, Sparks, Spanish Springs, Sun Valley and Verdi, with the emergency line answered 24/7.",
+    "metaDescription": "Water damage restoration in Reno, Sparks, Spanish Springs, Sun Valley and Verdi, {state}. Water removal, drying, sewage and mold, with calls answered 24/7.",
+    "faqs": [
+      { "q": "Do you serve towns that aren't listed?", "a": "Possibly. The listed towns are our current service area in Washoe County. Call with your address and we'll tell you straight away whether we can help." },
+      { "q": "Are you adding other areas?", "a": "West Water Damage is a regional brand and may add other western markets in the future. For now, our service area is Reno–Sparks." },
+      { "q": "Does winter weather change what you see most?", "a": "Yes. Cold snaps bring frozen and burst pipes, and thaws bring snowmelt into crawl spaces. Summer brings evaporative cooler leaks and sudden thunderstorm runoff." }
+    ]
+  },
+  "areaPages": [
+    {
+      "slug": "service-area/reno-nv",
+      "town": "Reno",
+      "county": "Washoe County",
+      "intro": "Water damage restoration across Reno, from older homes near downtown and the Truckee River to newer neighborhoods spreading into the surrounding hills and valleys.",
+      "cardDesc": "Older homes near the Truckee River and downtown, and newer neighborhoods on the edges of the valley.",
+      "metaDescription": "Water damage restoration in Reno, {state}: burst pipes, flooded crawl spaces, cooler leaks, sewage and mold. Answering 24/7 at {phone}.",
+      "faqs": [
+        { "q": "Do you come out at night in Reno?", "a": "Yes. Our emergency line is answered 24/7 for water damage anywhere in Reno." },
+        { "q": "My older Reno house has a crawl space. What should I watch for?", "a": "Musty smells, damp or cold floors, and pipes that run through an unheated crawl space. Those pipes are the ones most likely to freeze in a cold snap, and a leak down there can go unnoticed for days." },
+        { "q": "My ceiling is stained under the swamp cooler. Is that serious?", "a": "It means water has been getting into the ceiling. A stain often looks smaller than the wet area above it, and wet drywall and insulation can grow mold. Shut off the cooler's water supply and have the ceiling checked for moisture." }
+      ]
+    },
+    {
+      "slug": "service-area/sparks-nv",
+      "town": "Sparks",
+      "county": "Washoe County",
+      "intro": "Water damage restoration in Sparks, the city east of Reno along the Truckee River, from established neighborhoods near Victorian Square to newer subdivisions on the north side.",
+      "cardDesc": "Established neighborhoods near Victorian Square and newer subdivisions to the north.",
+      "metaDescription": "Water damage restoration in Sparks, {state}: water removal, frozen pipe damage, sewage cleanup, mold and drying. Day or night: {phone}.",
+      "faqs": [
+        { "q": "Do you work in both homes and businesses in Sparks?", "a": "Yes. We handle water damage in houses, apartments, offices and commercial spaces across Sparks." },
+        { "q": "Water is coming in under my garage door during storms. Can you help?", "a": "We can remove the water and dry anything affected, including drywall at the base of garage walls. To stop it recurring, look at grading, driveway drainage and the door's bottom seal." },
+        { "q": "How do I protect pipes in my garage in winter?", "a": "Keep the garage door closed during cold snaps, insulate exposed pipes and disconnect hoses from outdoor faucets. If a water line runs along an exterior garage wall, it's one of the first places to freeze." }
+      ]
+    },
+    {
+      "slug": "service-area/spanish-springs-nv",
+      "town": "Spanish Springs",
+      "seoTitle": "Water Damage Restoration Spanish Springs, NV | 24/7",
+      "county": "Washoe County",
+      "intro": "Water damage restoration in Spanish Springs, the unincorporated valley north of Sparks along Pyramid Highway, where most homes are in subdivisions built over the last few decades.",
+      "cardDesc": "Unincorporated valley north of Sparks along Pyramid Highway.",
+      "metaDescription": "Water damage restoration in Spanish Springs, {state}: burst pipes, appliance leaks, storm runoff, mold and drying. Call {phone} day or night.",
+      "faqs": [
+        { "q": "Is Spanish Springs part of Sparks?", "a": "Spanish Springs is an unincorporated area of Washoe County north of Sparks, though some nearby neighborhoods are inside Sparks city limits. We serve both." },
+        { "q": "What causes water damage in newer homes?", "a": "Usually failed supply lines to washing machines, toilets, sinks and refrigerators, water heater leaks, and pipes in exterior walls or attics freezing during a hard cold snap." },
+        { "q": "Can summer thunderstorms flood a house here?", "a": "They can. Heavy downpours on dry, hard ground run off quickly, and water can reach a house through low spots in the yard, window wells or a garage. Good grading and clear drainage paths reduce the risk." }
+      ]
+    },
+    {
+      "slug": "service-area/sun-valley-nv",
+      "town": "Sun Valley",
+      "county": "Washoe County",
+      "intro": "Water damage restoration in Sun Valley, the unincorporated community in the hills just north of Reno, with a mix of site-built houses and manufactured homes.",
+      "cardDesc": "Unincorporated community north of Reno, with site-built and manufactured homes.",
+      "metaDescription": "Water damage restoration in Sun Valley, {state}: frozen pipes, manufactured home leaks, sewage, mold and drying. 24/7 line: {phone}.",
+      "faqs": [
+        { "q": "Do you work on manufactured homes?", "a": "Yes. Water damage in a manufactured home often spreads under the floor and into the belly insulation, so we check underneath as well as inside." },
+        { "q": "What is the belly of a manufactured home, and why does it matter?", "a": "It's the covering under the floor that holds insulation and protects the plumbing. When a pipe leaks inside it, water collects there unseen and soaks the insulation, so it needs to be opened and dried." },
+        { "q": "How do I keep pipes from freezing under a manufactured home?", "a": "Make sure the skirting is intact and vents are closed for winter if your setup allows it, check that heat tape on supply lines is working, and keep the home heated even when you're away." }
+      ]
+    },
+    {
+      "slug": "service-area/verdi-nv",
+      "town": "Verdi",
+      "county": "Washoe County",
+      "intro": "Water damage restoration in Verdi, the small unincorporated community west of Reno along I-80 and the Truckee River, at the edge of the Sierra Nevada near the California line.",
+      "cardDesc": "Small community west of Reno along I-80, at the edge of the Sierra.",
+      "metaDescription": "Water damage restoration in Verdi, {state}: frozen pipes, snowmelt leaks, water removal, mold and drying. Call {phone} now.",
+      "faqs": [
+        { "q": "Do you come out to Verdi?", "a": "Yes. Verdi is part of our Reno–Sparks service area, and the emergency line is answered 24/7." },
+        { "q": "Snowmelt is leaking through my ceiling. What should I do?", "a": "Put containers under the drips, move belongings out of the way and, if the ceiling is sagging, keep clear of it. Clear snow from the roof edge only if it's safe. Then call us to find how far the water has spread and dry it out." },
+        { "q": "How do I protect a cabin or second home over winter?", "a": "Keep the heat on at a safe setting, or have the plumbing drained and winterized if the home will sit empty. Shut off the main water when you leave and have someone check the house after hard freezes." }
+      ]
+    }
+  ],
+
+  "areaPage": {
+    "defaultH1Html": "Water Damage Restoration<br/><span>in {town}, {state}</span>",
+    "otherTownsTitle": "Other Areas We Serve",
+    "servicesLabel": "Services in {town}",
+    "servicesTitleHtml": "Water Damage Help in {town}",
+    "serviceSlugs": ["emergency-water-removal", "flooded-basement", "burst-pipe-damage", "sewage-backup-cleanup", "mold-remediation", "structural-drying"],
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "{town}<br/>Questions, Answered.",
+    "hubTownsLabel": "Areas We Serve",
+    "hubTownsTitleHtml": "Find Your Town",
+    "hubFaqTitleHtml": "Service Area<br/>Questions, Answered.",
+    "cardLinkText": "View Area →"
+  },
+
+  "reviews": [],
+  "reviewSummary": { "rating": "", "count": "" },
+  "team": [],
+  "certifications": [],
+
+  "home": {
+    "heroBadge": "Answering Calls 24/7 in {market}",
+    "heroBadgeLive": true,
+    "heroHeadlineHtml": "Water Damage?<br/><span>Call Now.</span><br/>Day or Night.",
+    "heroSub": "West Water Damage handles leaks, floods, burst pipes and sewage backups across the West, now serving the {market} area. One call starts the water removal and drying.",
+    "heroFeatures": [
+      "Emergency line answered 24/7",
+      "Water removal and structural drying",
+      "Burst and frozen pipe cleanup",
+      "Damage documented for your insurance claim"
+    ],
+    "heroCta": "☎ Call Now — {phone}",
+
+    "trustItems": [
+      { "icon": "🕐", "label": "Answering 24/7" },
+      { "icon": "🌊", "label": "Water Removal" },
+      { "icon": "❄️", "label": "Frozen Pipe Damage" },
+      { "icon": "📋", "label": "Insurance Documentation" },
+      { "icon": "📍", "label": "{market}, {state}" }
+    ],
+
+    "why": {
+      "label": "Why Call Us",
+      "titleHtml": "Water Keeps Spreading.<br/>Drying Should Start Now.",
+      "sub": "The longer water sits, the more gets soaked and the more has to be torn out. We answer every hour of the day so the work can begin.",
+      "cards": [
+        { "icon": "🕐", "number": "24/7", "label": "Emergency Line", "desc": "Nights, weekends and holidays. Leaks don't keep office hours, so neither do we." },
+        { "icon": "📏", "number": "Measured", "label": "Drying", "desc": "Moisture readings decide when the job is done, not guesswork." },
+        { "icon": "📸", "number": "Documented", "label": "For Your Claim", "desc": "Photos, readings and a written scope you can give your insurer." },
+        { "icon": "💬", "number": "Clear", "label": "Explanations", "desc": "We tell you what has to be removed and why before it's removed." }
+      ]
+    },
+
+    "services": {
+      "label": "Our Services",
+      "titleHtml": "Leaks, Floods and Backups,<br/>Cleaned Up and Dried Out.",
+      "sub": "From a split pipe in the crawl space to sewage in the basement, the right equipment and approach for the job.",
+      "linkText": "Learn More →",
+      "columns": 3,
+      "allLinkText": "See All Water Damage Services →",
+      "allHref": "/services/"
+    },
+
+    "process": {
+      "label": "How It Works",
+      "title": "From the First Call to a Dry House.",
+      "sub": "Here's what happens after you call.",
+      "steps": [
+        { "title": "You Call", "desc": "Tell us what happened and where the water is. We'll talk you through making it safe." },
+        { "title": "Assessment", "desc": "We find the source, map the moisture and explain what needs to happen." },
+        { "title": "Water Removal", "desc": "Standing water extracted and unsalvageable materials removed." },
+        { "title": "Drying", "desc": "Dehumidifiers and air movers run until readings show the structure is dry." },
+        { "title": "Documentation", "desc": "Photos, readings and a written scope for your insurance claim." }
+      ]
+    },
+
+    "reviewsSection": { "label": "What Customers Say", "titleHtml": "Real {market} Homes.", "sub": "" },
+
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "Water Damage<br/>Questions, Answered.",
+    "faqs": [
+      { "q": "Is someone really there to answer 24/7?", "a": "Yes. The emergency line is answered around the clock, every day of the year, so you can report water damage the moment you find it." },
+      { "q": "Which areas do you serve?", "a": "West Water Damage currently serves the Reno–Sparks area: Reno, Sparks, Spanish Springs, Sun Valley and Verdi. Call with your address if you're nearby and not sure." },
+      { "q": "Why is a swamp cooler leaking into my house?", "a": "Evaporative coolers on the roof use a constant water supply. A stuck float valve, cracked pan, clogged drain line or worn roof seal can send water into the ceiling below. Shut off the cooler's water supply and call us to check how far it has spread." },
+      { "q": "Will my insurance pay for the damage?", "a": "That depends on your policy and what caused the water. We document the damage for your insurance claim with photos, moisture readings and a written scope, and your insurer decides what's covered." }
+    ],
+
+    "coverage": {
+      "label": "Service Area",
+      "titleHtml": "Now Serving<br/>{market}",
+      "sub": "Water damage restoration across the Reno–Sparks area of Washoe County.",
+      "linkText": "See Our Service Area →"
+    },
+
+    "finalCta": {
+      "titleHtml": "Found Water?<br/>Call Now.",
+      "text": "The sooner drying starts, the less has to be torn out. Our line is answered 24/7.",
+      "buttonText": "Or Request a Callback →"
+    }
+  },
+
+  "servicePage": {
+    "breadcrumbHome": "Home",
+    "breadcrumbServices": "",
+    "defaultH1Html": "{serviceTitle}<br/><span>in {market}</span>",
+    "sidebarServicesTitle": "Other Services",
+    "childrenLabel": "{serviceTitle}",
+    "childrenTitleHtml": "Everything We Handle",
+    "faqLabel": "Common Questions",
+    "faqTitleHtml": "{serviceTitle}<br/>Questions, Answered.",
+    "areasLabel": "Areas We Serve",
+    "areasTitleHtml": "Serving the<br/>{market} Area",
+    "areasLinkText": "See Our Service Area →",
+    "relatedLabel": "Related Services",
+    "relatedTitleHtml": "You May Also Need",
+    "finalCta": {
+      "titleHtml": "Water Damage?<br/>Call Now.",
+      "text": "Our emergency line is answered 24/7. Or send the form and we'll call you back.",
+      "buttonText": "Or Request a Callback →"
+    }
+  },
+
+  "leadForm": {
+    "title": "Request a Callback",
+    "subtitle": "Tell us what happened — we'll call you back. For active leaks, call now.",
+    "labels": { "name": "Your Name", "phone": "Phone Number", "address": "Property Address", "type": "Type of Damage", "notes": "What Happened?" },
+    "namePlaceholder": "Jane Smith",
+    "phonePlaceholder": "(775) 555-0000",
+    "addressPlaceholder": "Street address or zip code",
+    "serviceTypes": [
+      "Standing water / leak", "Flooded basement / crawl space", "Burst or frozen pipe", "Swamp cooler leak",
+      "Sewage backup", "Mold", "Drying / water in walls", "Not sure yet"
+    ],
+    "notesPlaceholder": "Where is the water, what caused it, is it still leaking...",
+    "submitText": "⚡ Request a Callback →",
+    "note": "🔒 Your info is private. No spam, ever.",
+    "successText": "✅ Thanks! We'll call you back shortly. If water is still coming in, call us now.",
+    "errorText": "Sorry, we couldn't send your request. Please call us now:"
+  },
+
+  "footer": {
+    "serviceLine": "Now serving Reno, Sparks and surrounding Washoe County communities, {state}",
+    "disclaimers": [
+      "This site is a free service to assist homeowners in connecting with local service contractors. All contractors are independent, and this site makes no promises about any work performed.",
+      "Homeowners are responsible for checking that the contractor they hire holds the credentials and coverage required for the work being performed. All persons depicted in a photo or video are actors or models and not contractors listed on this site."
+    ]
+  },
+
+  "seo": {
+    "pages": {
+      "home": {
+        "title": "Water Damage Restoration Reno–Sparks | 24/7 | {phone}",
+        "description": "24/7 water damage restoration in Reno, Sparks and nearby: water removal, burst and frozen pipes, crawl spaces, sewage cleanup, mold and drying. Call {phone}."
+      },
+      "service": {
+        "title": "{seoName} Reno–Sparks | 24/7 | {phone}",
+        "description": "{serviceTitle} in {market}, {state}. Call {phone}, 24/7."
+      },
+      "area": {
+        "title": "Water Damage Restoration {town}, {state} | {phone}",
+        "description": "Water damage restoration in {town}, {state}. Call {phone}, 24/7."
+      },
+      "service-area": { "title": "Service Area: {market}, {state} | {phone}", "description": "Water damage restoration across {market}, {state}. Call {phone}." },
+      "privacy": { "title": "Privacy Policy | {businessName}", "description": "" }
+    },
+    "schema": {
+      "type": "HomeAndConstructionBusiness",
+      "name": "{businessName}",
+      "description": "24/7 water damage restoration, currently serving the Reno–Sparks area of Nevada.",
+      "priceRange": "",
+      "openingHours": "Mo-Su 00:00-23:59",
+      "streetAddress": "",
+      "postalCode": "",
+      "geo": { "latitude": "", "longitude": "" }
+    }
+  },
+
+  "contentRules": {
+    "bannedWords": [
+      "certified", "certification", "licensed", "license", "insured", "bonded", "IICRC",
+      "guarantee", "guaranteed", "warranty", "warranties", "warrant", "lifetime", "years in business", "family-owned",
+      "award-winning", "top-rated", "best-rated", "fastest", "minutes", "within the hour", "within an hour",
+      "billing", "bill your", "direct bill", "directly with your insurance", "fully covered"
+    ],
+    "bannedPatterns": [
+      "\\d+\\s?%",
+      "\\$\\s?\\d",
+      "\\d+\\+?\\s+years",
+      "\\d+\\s?-?\\s?(minute|min|hour|hr)s?\\b",
+      "\\d[\\d,]*\\+?\\s+(jobs|homes|customers|projects|houses|gallons)",
+      "\\b(reviews?|stars?|ratings?)\\b"
+    ],
+    "linkCheck": { "strict": true, "allowMissing": ["/privacy/"] }
+  }
+}
