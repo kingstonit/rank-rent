@@ -623,7 +623,6 @@ footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
 @media (max-width: 768px) {
   .hero-inner { grid-template-columns: 1fr; }
   .hero h1 { font-size: 38px; }
-  .form-card { order: -1; }
   .trust-bar-inner { justify-content: center; gap: 14px; }
   .mobile-cta { display: block; }
   .final-cta .phone-big { font-size: 36px; }

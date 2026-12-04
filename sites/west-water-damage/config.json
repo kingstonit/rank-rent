@@ -6,6 +6,7 @@
     "beforeLaunch": [
       "Confirm the operator offers every service (sewage and mold especially). Delete the rest.",
       "Confirm the operator covers all five towns and really answers 24/7. If not, turn the top bar and 24/7 wording off.",
+      "Free damage assessment is advertised on the homepage and every service page. Confirm the operator offers it at no charge, or remove it (home.heroFeatures, home.trustItems, home.why, home.process, servicePage.finalCta.text, and the Free Damage Assessment section in each content/*.html service page).",
       "Never add a response-time promise unless the operator commits to it in writing.",
       "Replace the placeholder phone with the tracking number and set leadFormEndpoint."
     ]
@@ -308,6 +309,7 @@
     "heroSub": "West Water Damage handles leaks, floods, burst pipes and sewage backups across the West, now serving the {market} area. One call starts the water removal and drying.",
     "heroFeatures": [
       "Emergency line answered 24/7",
+      "Free damage assessment",
       "Water removal and structural drying",
       "Burst and frozen pipe cleanup",
       "Damage documented for your insurance claim"
@@ -319,7 +321,7 @@
       { "icon": "🌊", "label": "Water Removal" },
       { "icon": "❄️", "label": "Frozen Pipe Damage" },
       { "icon": "📋", "label": "Insurance Documentation" },
-      { "icon": "📍", "label": "{market}, {state}" }
+      { "icon": "🔍", "label": "Free Damage Assessment" }
     ],
 
     "why": {
@@ -330,7 +332,7 @@
         { "icon": "🕐", "number": "24/7", "label": "Emergency Line", "desc": "Nights, weekends and holidays. Leaks don't keep office hours, so neither do we." },
         { "icon": "📏", "number": "Measured", "label": "Drying", "desc": "Moisture readings decide when the job is done, not guesswork." },
         { "icon": "📸", "number": "Documented", "label": "For Your Claim", "desc": "Photos, readings and a written scope you can give your insurer." },
-        { "icon": "💬", "number": "Clear", "label": "Explanations", "desc": "We tell you what has to be removed and why before it's removed." }
+        { "icon": "🔍", "number": "Free", "label": "Damage Assessment", "desc": "We inspect, measure the moisture and explain what needs doing, at no charge." }
       ]
     },
 
@@ -350,7 +352,7 @@
       "sub": "Here's what happens after you call.",
       "steps": [
         { "title": "You Call", "desc": "Tell us what happened and where the water is. We'll talk you through making it safe." },
-        { "title": "Assessment", "desc": "We find the source, map the moisture and explain what needs to happen." },
+        { "title": "Free Assessment", "desc": "We find the source, map the moisture and explain what needs to happen." },
         { "title": "Water Removal", "desc": "Standing water extracted and unsalvageable materials removed." },
         { "title": "Drying", "desc": "Dehumidifiers and air movers run until readings show the structure is dry." },
         { "title": "Documentation", "desc": "Photos, readings and a written scope for your insurance claim." }
@@ -398,7 +400,7 @@
     "relatedTitleHtml": "You May Also Need",
     "finalCta": {
       "titleHtml": "Water Damage?<br/>Call Now.",
-      "text": "Our emergency line is answered 24/7. Or send the form and we'll call you back.",
+      "text": "Our emergency line is answered 24/7, and the damage assessment is free. Or send the form and we'll call you back.",
       "buttonText": "Or Request a Callback →"
     }
   },
