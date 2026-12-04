@@ -4,7 +4,13 @@
   "private": true,
   "description": "Static rank-and-rent local SEO sites built from one shared template",
   "scripts": {
-    "build": "node scripts/build.js"
+    "build": "node scripts/build.js",
+    "build:atlanta-spray-foam": "node scripts/build.js atlanta-spray-foam",
+    "build:detroit-water": "node scripts/build.js detroit-water",
+    "build:houston-siding": "node scripts/build.js houston-siding",
+    "build:hvac-western-pa": "node scripts/build.js hvac-western-pa",
+    "build:tallahassee-kitchen": "node scripts/build.js tallahassee-kitchen",
+    "build:west-water-damage": "node scripts/build.js west-water-damage"
   },
   "engines": {
     "node": ">=18"

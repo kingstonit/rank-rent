@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Static site builder. Zero dependencies.
 //   node scripts/build.js <site> [--draft]   e.g. node scripts/build.js detroit-water
+//   SITE=<site> npm run build                (site from the environment if no argument)
 //   --draft: broken internal links are warnings instead of errors
 // Reads sites/<site>/config.json, renders template/pages/*, inlines
 // template/styles.css into every page, writes dist/<site>/.
@@ -15,10 +16,23 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const TEMPLATE = path.join(ROOT, 'template');
 
-const site = process.argv[2];
-if (!site) fail('Usage: node scripts/build.js <site>   (a folder name under sites/)');
+// Site: the first non-flag argument, else the SITE environment variable
+// (for hosts whose build command can't take arguments, e.g. "npm run build").
+const availableSites = () => fs.readdirSync(path.join(ROOT, 'sites'), { withFileTypes: true })
+  .filter((d) => d.isDirectory() && fs.existsSync(path.join(ROOT, 'sites', d.name, 'config.json')))
+  .map((d) => d.name);
+const siteArg = process.argv.slice(2).find((a) => !a.startsWith('--'));
+const site = siteArg || (process.env.SITE || '').trim();
+if (!site) {
+  fail('No site given. Pass one as an argument or set the SITE environment variable.\n' +
+    '  node scripts/build.js <site> [--draft]   or   SITE=<site> npm run build\n' +
+    `  Available sites: ${availableSites().join(', ')}`);
+}
 const configPath = path.join(ROOT, 'sites', site, 'config.json');
-if (!fs.existsSync(configPath)) fail(`No config at ${path.relative(ROOT, configPath)}`);
+if (!fs.existsSync(configPath)) {
+  fail(`No config at ${path.relative(ROOT, configPath)} (site "${site}" from ${siteArg ? 'the command line' : 'SITE'}).\n` +
+    `  Available sites: ${availableSites().join(', ')}`);
+}
 
 const cfg = JSON.parse(fs.readFileSync(configPath, 'utf8'));
 // Service body copy comes from sites/<site>/content/<slug>.html if that file
